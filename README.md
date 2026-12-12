@@ -52,38 +52,49 @@ python -m playwright install chromium
 
 ### Use with Coding Agents
 
-InkSpec ships a single shared skill (`draw-paper-diagram`) configured for **Codex**, **Antigravity**, and **Claude Code**:
-
-#### Codex
-
-1. Open the cloned repository as a Codex workspace (registered via [`.agents/plugins/marketplace.json`](.agents/plugins/marketplace.json)).
-2. Install the local `paper-diagram-drawing` plugin or point Codex directly to [`plugins/paper-diagram-drawing/skills/draw-paper-diagram/SKILL.md`](plugins/paper-diagram-drawing/skills/draw-paper-diagram/SKILL.md).
-
-#### Antigravity
-
-- **Workspace (automatic):** Open the cloned repository in Antigravity—[`.agents/plugins.json`](.agents/plugins.json) automatically registers `plugins/paper-diagram-drawing` and loads the `draw-paper-diagram` skill.
-- **Global (optional):** Copy or symlink `plugins/paper-diagram-drawing` to `~/.gemini/config/plugins/paper-diagram-drawing`.
+`plugins/paper-diagram-drawing/` is a **self-contained plugin** (it bundles the `draw-paper-diagram` skill, all 76 vector templates, `find_templates.py`, and `lint_svg.py`), so you can use it either inside this repo or in any external paper workspace.
 
 #### Claude Code
 
-- **Local plugin session:** Run Claude Code from the repository root with `--plugin-dir`:
-  ```sh
-  claude --plugin-dir ./plugins/paper-diagram-drawing
-  ```
-- **Marketplace install:** Inside Claude Code, register this repo and install the plugin:
+- **Option 1 — Install via Marketplace (recommended, works in any project):**
+  Inside Claude Code, run:
   ```text
   /plugin marketplace add AIAI-Laboratory/ink-spec
   /plugin install paper-diagram-drawing@inkspec
   ```
-- **Standalone skill:** Copy or symlink `plugins/paper-diagram-drawing/skills/draw-paper-diagram` into `.claude/skills/` (project) or `~/.claude/skills/` (global).
+- **Option 2 — Load locally for a session:**
+  ```sh
+  claude --plugin-dir ./plugins/paper-diagram-drawing
+  ```
+  *(Pass the full path to `plugins/paper-diagram-drawing` when launching `claude` from another paper repository.)*
+
+#### Codex
+
+- **Option 1 — Local plugin marketplace:**
+  1. Open the cloned `ink-spec` repository as a Codex workspace.
+  2. Install `paper-diagram-drawing` from the local marketplace manifest ([`.agents/plugins/marketplace.json`](.agents/plugins/marketplace.json)).
+- **Option 2 — Direct skill path:**
+  Reference [`plugins/paper-diagram-drawing/skills/draw-paper-diagram/SKILL.md`](plugins/paper-diagram-drawing/skills/draw-paper-diagram/SKILL.md) directly in your Codex prompt.
+
+#### Antigravity
+
+- **Option 1 — Workspace (automatic):**
+  Open the cloned `ink-spec` repository in Antigravity. [`.agents/plugins.json`](.agents/plugins.json) automatically registers `plugins/paper-diagram-drawing` and loads the `draw-paper-diagram` skill.
+- **Option 2 — Global install (use in any paper workspace):**
+  Symlink (or copy) the self-contained plugin folder into `~/.gemini/config/plugins/`:
+  ```sh
+  mkdir -p ~/.gemini/config/plugins
+  ln -s "$(pwd)/plugins/paper-diagram-drawing" ~/.gemini/config/plugins/paper-diagram-drawing
+  ```
+  Antigravity picks up the plugin automatically on the next turn—manage it anytime from the Customizations page.
 
 #### Example Prompt
 
-Once enabled in any agent, send a prompt with your methodology or diagram description:
+Once enabled in **Claude Code**, **Codex**, or **Antigravity**, send a prompt with your methodology or diagram description:
 
 > Use the `draw-paper-diagram` skill to turn this methodology into a research diagram. Show me the reference image and its corresponding script for approval before drawing.
 
-By default, generated figures are written to `diagram-output/<figure-name>/` containing `content.md`, `draw.py`, `fig.svg`, `fig.png`, and `fig.pdf`.
+By default, generated figures are written to `diagram-output/<figure-name>/` containing `content.md`, `draw.py`, `fig.svg`, `fig.png`, `fig.pdf`, and a caption draft (checked automatically with `lint_svg.py`).
 
 ---
 
