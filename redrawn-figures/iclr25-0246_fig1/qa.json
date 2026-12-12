@@ -3,8 +3,8 @@
   "title": "Amortized Control of Continuous State Space Feynman-Kac Model for Irregular Time Series",
   "paper_url": "https://openreview.net/forum?id=8zJRon6k5v",
   "sources": {
-    "reference_svg": "figgenie-references/ung-vien-dung-truc-tiep/iclr25-0246_fig1.svg",
-    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/iclr25-0246_fig1.webp",
+    "reference_svg": "references/iclr25-0246_fig1.svg",
+    "reference_image": "references/iclr25-0246_fig1.webp",
     "image_version": "print",
     "style_template": "DiagramSkills/draw.py (mẫu dựng SVG bằng xml.etree)",
     "paper_pdf": "không dùng — SVG vector trích từ PDF đã có sẵn"

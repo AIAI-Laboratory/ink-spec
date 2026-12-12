@@ -3,8 +3,8 @@
   "title": "Revisiting the Power of Prompt for Visual Tuning",
   "paper_url": "https://proceedings.mlr.press/v235/wang24i.html",
   "sources": {
-    "reference_svg": "figgenie-references/ung-vien-dung-truc-tiep/icml24-0065_g1.svg",
-    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/icml24-0065_g1.webp",
+    "reference_svg": "references/icml24-0065_g1.svg",
+    "reference_image": "references/icml24-0065_g1.webp",
     "image_version": "print",
     "style_template": "DiagramSkills/draw.py (mẫu dựng SVG bằng xml.etree)",
     "paper_pdf": "không dùng — SVG vector trích từ PDF đã có sẵn"

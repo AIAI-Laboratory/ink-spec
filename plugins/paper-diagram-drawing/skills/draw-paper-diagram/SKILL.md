@@ -17,7 +17,7 @@ Write `content.md` in the figure directory using the [content template](referenc
 
 ## 2. Propose a reference image and script
 
-Locate the project root containing `figgenie-references/ung-vien-dung-truc-tiep/catalog.json` and `redrawn-figures/`. Use a reference library or script supplied by the user when available.
+Locate the project root containing `references/catalog.json` and `redrawn-figures/`. Use a reference library or script supplied by the user when available.
 
 Use the skill's `scripts/find_templates.py` to find existing image and script pairs. Pass the project root with `--workspace` and add `--kind`, `--variant`, or `--query` as appropriate. This command looks for an architecture with multiple branches that merge.
 

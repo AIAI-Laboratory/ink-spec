@@ -3,7 +3,7 @@
   "title": "You Only Cache Once: Decoder-Decoder Architectures for Language Models",
   "paper_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/0df38cd13520747e1e64e5b123a78ef8-Abstract-Conference.html",
   "sources": {
-    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/anh-lon/neurips24-0237_g1.jpg",
+    "reference_image": "references/anh-lon/neurips24-0237_g1.jpg",
     "reference_resolution": {
       "width": 616,
       "height": 691
@@ -13,7 +13,7 @@
       "url": "https://raw.githubusercontent.com/qwdwqfwq/topconf-paper-figure-gallery/main/images/neurips/final/neurips2024-2466.jpg"
     },
     "reference_validation": "matched_thumbnail",
-    "thumbnail": "figgenie-references/ung-vien-dung-truc-tiep/neurips24-0237_g1.webp",
+    "thumbnail": "references/neurips24-0237_g1.webp",
     "style_template": "DiagramSkills/draw.py"
   },
   "method": "Không có SVG/vector gốc: dựng lại từ ảnh raster lớn. Chữ được OCR hai lượt (phải đọc giống nhau), rồi kiểm chứng bằng cách vẽ lại với font ứng viên và so từng ký tự, khoảng trắng với ảnh gốc; chỉ chữ qua kiểm chứng mới thành <text>. Khối, viền, mũi tên, ký hiệu, công thức và chữ chưa kiểm chứng được vector hoá theo lớp màu thành <path>/<rect>. Vùng ảnh chụp/render được nhúng nguyên trạng.",

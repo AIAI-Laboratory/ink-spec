@@ -3,8 +3,8 @@
   "title": "Distilling an End-to-End Voice Assistant Without Instruction Training Data",
   "paper_url": "https://aclanthology.org/2025.acl-long.388/",
   "sources": {
-    "reference_svg": "figgenie-references/ung-vien-dung-truc-tiep/acl25-0045_fig1.svg",
-    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/acl25-0045_fig1.webp",
+    "reference_svg": "references/acl25-0045_fig1.svg",
+    "reference_image": "references/acl25-0045_fig1.webp",
     "image_version": "print",
     "style_template": "DiagramSkills/draw.py (mẫu dựng SVG bằng xml.etree)",
     "paper_pdf": "không dùng — SVG vector trích từ PDF đã có sẵn"

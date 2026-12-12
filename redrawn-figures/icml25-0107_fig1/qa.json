@@ -3,8 +3,8 @@
   "title": "Self-supervised Masked Graph Autoencoder via Structure-aware Curriculum",
   "paper_url": "https://proceedings.mlr.press/v267/li25ct.html",
   "sources": {
-    "reference_svg": "figgenie-references/ung-vien-dung-truc-tiep/icml25-0107_fig1.svg",
-    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/icml25-0107_fig1.webp",
+    "reference_svg": "references/icml25-0107_fig1.svg",
+    "reference_image": "references/icml25-0107_fig1.webp",
     "image_version": "print",
     "style_template": "DiagramSkills/draw.py (mẫu dựng SVG bằng xml.etree)",
     "paper_pdf": "không dùng — SVG vector trích từ PDF đã có sẵn"

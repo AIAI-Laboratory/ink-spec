@@ -3,8 +3,8 @@
   "title": "Alternating Gradient Descent and Mixture-of-Experts for Integrated Multimodal Perception",
   "paper_url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/fa384d5f9e85380833d523766af5941c-Abstract-Conference.html",
   "sources": {
-    "reference_svg": "figgenie-references/ung-vien-dung-truc-tiep/neurips23-0009_fig1.svg",
-    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/neurips23-0009_fig1.webp",
+    "reference_svg": "references/neurips23-0009_fig1.svg",
+    "reference_image": "references/neurips23-0009_fig1.webp",
     "image_version": "print",
     "style_template": "DiagramSkills/draw.py (mẫu dựng SVG bằng xml.etree)",
     "paper_pdf": "không dùng — SVG vector trích từ PDF đã có sẵn"

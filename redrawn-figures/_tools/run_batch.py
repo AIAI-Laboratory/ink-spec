@@ -17,10 +17,13 @@ args = ap.parse_args()
 
 catalog = json.loads((Q.REF / 'catalog.json').read_text())
 items = {i['id']: i for i in catalog}
-EXCL = set(json.loads((Q.ROOT / "_tools" / "excluded_ids.json").read_text()))
-todo = [i["id"] for i in catalog if i["svg"] and i["id"] not in EXCL]                       # ưu tiên 132 hình có SVG
+todo = [item['id'] for item in catalog if item['svg']]
 if args.ids:
-    todo = [x for x in args.ids.split(',') if x]
+    requested = [ident.strip() for ident in args.ids.split(',') if ident.strip()]
+    unavailable = set(requested) - set(todo)
+    if unavailable:
+        ap.error(f"No SVG reference for: {', '.join(sorted(unavailable))}")
+    todo = requested
 prog = Q.load_progress()
 if not args.redo:
     todo = [x for x in todo if prog.get(x, {}).get('status') not in ('EXACT', 'VISUAL_MATCH', 'NEEDS_REVIEW', 'NEEDS_SOURCE')

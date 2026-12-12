@@ -3,8 +3,8 @@
   "title": "Any2Graph: Deep End-To-End Supervised Graph Prediction With An Optimal Transport Loss",
   "paper_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/b81a352c156ca123c30c740f147a4496-Abstract-Conference.html",
   "sources": {
-    "reference_svg": "figgenie-references/ung-vien-dung-truc-tiep/neurips24-0251_fig1.svg",
-    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/neurips24-0251_fig1.webp",
+    "reference_svg": "references/neurips24-0251_fig1.svg",
+    "reference_image": "references/neurips24-0251_fig1.webp",
     "image_version": "print",
     "style_template": "DiagramSkills/draw.py (mẫu dựng SVG bằng xml.etree)",
     "paper_pdf": "không dùng — SVG vector trích từ PDF đã có sẵn"

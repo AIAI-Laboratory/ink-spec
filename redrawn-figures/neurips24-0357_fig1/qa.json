@@ -3,8 +3,8 @@
   "title": "Towards Universal Mesh Movement Networks",
   "paper_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/1b0da24d136f46bfaee78e8da907127e-Abstract-Conference.html",
   "sources": {
-    "reference_svg": "figgenie-references/ung-vien-dung-truc-tiep/neurips24-0357_fig1.svg",
-    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/neurips24-0357_fig1.webp",
+    "reference_svg": "references/neurips24-0357_fig1.svg",
+    "reference_image": "references/neurips24-0357_fig1.webp",
     "image_version": "print",
     "style_template": "DiagramSkills/draw.py (mẫu dựng SVG bằng xml.etree)",
     "paper_pdf": "không dùng — SVG vector trích từ PDF đã có sẵn"

@@ -3,8 +3,8 @@
   "title": "Hard Sample Aware Prompt-Tuning",
   "paper_url": "https://aclanthology.org/2023.acl-long.690/",
   "sources": {
-    "reference_svg": "figgenie-references/ung-vien-dung-truc-tiep/acl23-0028_fig1.svg",
-    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/acl23-0028_fig1.webp",
+    "reference_svg": "references/acl23-0028_fig1.svg",
+    "reference_image": "references/acl23-0028_fig1.webp",
     "image_version": "print",
     "style_template": "DiagramSkills/draw.py (mẫu dựng SVG bằng xml.etree)",
     "paper_pdf": "không dùng — SVG vector trích từ PDF đã có sẵn"

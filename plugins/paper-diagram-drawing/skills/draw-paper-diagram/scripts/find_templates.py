@@ -20,17 +20,10 @@ def main():
         parser.error("--limit must be at least 1")
 
     root = args.workspace.resolve()
-    library = root / "figgenie-references"
-    references = library / "ung-vien-dung-truc-tiep"
+    references = root / "references"
     catalog = references / "catalog.json"
     if not catalog.is_file():
         parser.error(f"Reference catalog not found: {catalog}")
-
-    cards_path = library / "assets" / "ai" / "cards.jsonl"
-    cards = {}
-    if cards_path.is_file():
-        with cards_path.open(encoding="utf-8") as stream:
-            cards = {card["id"]: card for card in map(json.loads, stream)}
 
     query_words = words(args.query)
     candidates = []
@@ -42,16 +35,15 @@ def main():
         if not all(path.is_file() for path in (script, preview, image)):
             continue
 
-        card = cards.get(entry["id"], {})
         kinds = entry.get("kinds") or []
         variant = entry.get("variant") or ""
         terms = " ".join([
             entry.get("title") or "",
             " ".join(kinds),
             variant,
-            card.get("what") or "",
-            " ".join(card.get("tags") or []),
-            " ".join(card.get("objects") or []),
+            entry.get("what") or "",
+            " ".join(entry.get("tags") or []),
+            " ".join(entry.get("objects") or []),
         ])
         kind_rank = 2 if kinds and args.kind == kinds[0] else int(args.kind in kinds)
         variant_rank = int(bool(args.variant) and args.variant == variant)

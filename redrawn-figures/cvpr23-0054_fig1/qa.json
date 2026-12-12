@@ -3,8 +3,8 @@
   "title": "GCFAgg: Global and Cross-View Feature Aggregation for Multi-View Clustering",
   "paper_url": "https://openaccess.thecvf.com/content/CVPR2023/html/Yan_GCFAgg_Global_and_Cross-View_Feature_Aggregation_for_Multi-View_Clustering_CVPR_2023_paper.html",
   "sources": {
-    "reference_svg": "figgenie-references/ung-vien-dung-truc-tiep/cvpr23-0054_fig1.svg",
-    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/cvpr23-0054_fig1.webp",
+    "reference_svg": "references/cvpr23-0054_fig1.svg",
+    "reference_image": "references/cvpr23-0054_fig1.webp",
     "image_version": "print",
     "style_template": "DiagramSkills/draw.py (mẫu dựng SVG bằng xml.etree)",
     "paper_pdf": "không dùng — SVG vector trích từ PDF đã có sẵn"

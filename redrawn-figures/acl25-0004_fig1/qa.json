@@ -3,8 +3,8 @@
   "title": "OZS peech: One-step Zero-shot Speech Synthesis with Learned-Prior-Conditioned Flow Matching",
   "paper_url": "https://aclanthology.org/2025.acl-long.1043/",
   "sources": {
-    "reference_svg": "figgenie-references/ung-vien-dung-truc-tiep/acl25-0004_fig1.svg",
-    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/acl25-0004_fig1.webp",
+    "reference_svg": "references/acl25-0004_fig1.svg",
+    "reference_image": "references/acl25-0004_fig1.webp",
     "image_version": "print",
     "style_template": "DiagramSkills/draw.py (mẫu dựng SVG bằng xml.etree)",
     "paper_pdf": "không dùng — SVG vector trích từ PDF đã có sẵn"

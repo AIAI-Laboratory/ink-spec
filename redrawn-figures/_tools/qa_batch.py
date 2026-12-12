@@ -22,7 +22,7 @@ from transpile import sanitize, qname, main as transpile  # noqa: E402
 import xml.etree.ElementTree as ET  # noqa: E402
 
 ROOT = TOOLS.parent                      # redrawn-figures/
-REF = ROOT.parent / 'figgenie-references' / 'ung-vien-dung-truc-tiep'
+REF = ROOT.parent / 'references'
 TOL = 2           # bán kính dung sai (px) khi so với bản in
 THR = 60          # ngưỡng mức xám
 
@@ -166,8 +166,8 @@ def process(fig_id, item, chrome, regenerate=True):
     ref_svg = REF / item['svg']
     print_path = REF / item['image']
     qa = dict(id=fig_id, title=item.get('title'), paper_url=item.get('paper_url'),
-              sources=dict(reference_svg=f"figgenie-references/ung-vien-dung-truc-tiep/{item['svg']}",
-                           reference_image=f"figgenie-references/ung-vien-dung-truc-tiep/{item['image']}",
+              sources=dict(reference_svg=ref_svg.relative_to(ROOT.parent).as_posix(),
+                           reference_image=print_path.relative_to(ROOT.parent).as_posix(),
                            image_version=item.get('image_version'),
                            style_template='DiagramSkills/draw.py (mẫu dựng SVG bằng xml.etree)',
                            paper_pdf='không dùng — SVG vector trích từ PDF đã có sẵn'),

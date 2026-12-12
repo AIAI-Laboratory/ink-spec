@@ -3,8 +3,8 @@
   "title": "A Unified Feature Mixture Framework for Joint Speech and Singing Deepfake Detection",
   "paper_url": "https://aclanthology.org/2026.findings-acl.1245/",
   "sources": {
-    "reference_svg": "figgenie-references/ung-vien-dung-truc-tiep/acl26-0033_fig1.svg",
-    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/acl26-0033_fig1.webp",
+    "reference_svg": "references/acl26-0033_fig1.svg",
+    "reference_image": "references/acl26-0033_fig1.webp",
     "image_version": "print",
     "style_template": "DiagramSkills/draw.py (mẫu dựng SVG bằng xml.etree)",
     "paper_pdf": "không dùng — SVG vector trích từ PDF đã có sẵn"

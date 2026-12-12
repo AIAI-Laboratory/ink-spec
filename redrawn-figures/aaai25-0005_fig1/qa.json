@@ -3,8 +3,8 @@
   "title": "DF-MIA: A Distribution-Free Membership Inference Attack on Fine-Tuned Large Language Models",
   "paper_url": "https://ojs.aaai.org/index.php/AAAI/article/view/32012",
   "sources": {
-    "reference_svg": "figgenie-references/ung-vien-dung-truc-tiep/aaai25-0005_fig1.svg",
-    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/aaai25-0005_fig1.webp",
+    "reference_svg": "references/aaai25-0005_fig1.svg",
+    "reference_image": "references/aaai25-0005_fig1.webp",
     "image_version": "print",
     "style_template": "DiagramSkills/draw.py (mẫu dựng SVG bằng xml.etree)",
     "paper_pdf": "không dùng — SVG vector trích từ PDF đã có sẵn"

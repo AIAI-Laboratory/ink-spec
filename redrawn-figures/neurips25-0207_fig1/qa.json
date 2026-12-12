@@ -3,8 +3,8 @@
   "title": "Vgent: Graph-based Retrieval-Reasoning-Augmented Generation For Long Video Understanding",
   "paper_url": "https://arxiv.org/abs/2510.14032",
   "sources": {
-    "reference_svg": "figgenie-references/ung-vien-dung-truc-tiep/neurips25-0207_fig1.svg",
-    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/neurips25-0207_fig1.webp",
+    "reference_svg": "references/neurips25-0207_fig1.svg",
+    "reference_image": "references/neurips25-0207_fig1.webp",
     "image_version": "print",
     "style_template": "DiagramSkills/draw.py (mẫu dựng SVG bằng xml.etree)",
     "paper_pdf": "không dùng — SVG vector trích từ PDF đã có sẵn"

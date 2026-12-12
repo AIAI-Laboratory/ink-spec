@@ -3,7 +3,7 @@
   "title": "Knowledge Context Modeling with Pre-trained Language Models for Contrastive Knowledge Graph Completion",
   "paper_url": "https://aclanthology.org/2024.findings-acl.509/",
   "sources": {
-    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/anh-lon/acl24-0050_g1.jpg",
+    "reference_image": "references/anh-lon/acl24-0050_g1.jpg",
     "reference_resolution": {
       "width": 1142,
       "height": 460
@@ -13,7 +13,7 @@
       "url": "https://raw.githubusercontent.com/qwdwqfwq/topconf-paper-figure-gallery/main/images/acl/final/acl2024-2024.findings-acl.509.jpg"
     },
     "reference_validation": "matched_thumbnail",
-    "thumbnail": "figgenie-references/ung-vien-dung-truc-tiep/acl24-0050_g1.webp",
+    "thumbnail": "references/acl24-0050_g1.webp",
     "style_template": "DiagramSkills/draw.py"
   },
   "method": "Không có SVG/vector gốc: dựng lại từ ảnh raster lớn. Chữ được OCR hai lượt (phải đọc giống nhau), rồi kiểm chứng bằng cách vẽ lại với font ứng viên và so từng ký tự, khoảng trắng với ảnh gốc; chỉ chữ qua kiểm chứng mới thành <text>. Khối, viền, mũi tên, ký hiệu, công thức và chữ chưa kiểm chứng được vector hoá theo lớp màu thành <path>/<rect>. Vùng ảnh chụp/render được nhúng nguyên trạng.",

@@ -3,8 +3,8 @@
   "title": "Watermarking Makes Language Models Radioactive",
   "paper_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/2567c95fd41459a98a73ba893775d22a-Abstract-Conference.html",
   "sources": {
-    "reference_svg": "figgenie-references/ung-vien-dung-truc-tiep/neurips24-0230_fig1.svg",
-    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/neurips24-0230_fig1.webp",
+    "reference_svg": "references/neurips24-0230_fig1.svg",
+    "reference_image": "references/neurips24-0230_fig1.webp",
     "image_version": "print",
     "style_template": "DiagramSkills/draw.py (mẫu dựng SVG bằng xml.etree)",
     "paper_pdf": "không dùng — SVG vector trích từ PDF đã có sẵn"

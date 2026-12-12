@@ -3,8 +3,8 @@
   "title": "A Deep Instance Generative Framework for MILP Solvers Under Limited Data Availability",
   "paper_url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/5297e56ac65ba2bfa70ee9fc4818c042-Abstract-Conference.html",
   "sources": {
-    "reference_svg": "figgenie-references/ung-vien-dung-truc-tiep/neurips23-0001_fig1.svg",
-    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/neurips23-0001_fig1.webp",
+    "reference_svg": "references/neurips23-0001_fig1.svg",
+    "reference_image": "references/neurips23-0001_fig1.webp",
     "image_version": "print",
     "style_template": "DiagramSkills/draw.py (mẫu dựng SVG bằng xml.etree)",
     "paper_pdf": "không dùng — SVG vector trích từ PDF đã có sẵn"

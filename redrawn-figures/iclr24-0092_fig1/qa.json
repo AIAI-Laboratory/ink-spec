@@ -3,7 +3,7 @@
   "title": "The Truth is in There: Improving Reasoning in Language Models with Layer-Selective Rank Reduction",
   "paper_url": "https://openreview.net/forum?id=ozX92bu8VA",
   "sources": {
-    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/anh-lon/iclr24-0092_fig1.png",
+    "reference_image": "references/anh-lon/iclr24-0092_fig1.png",
     "reference_resolution": {
       "width": 1683,
       "height": 672
@@ -20,7 +20,7 @@
       ]
     },
     "reference_validation": "pdf_crop_visually_checked",
-    "thumbnail": "figgenie-references/ung-vien-dung-truc-tiep/iclr24-0092_fig1.webp",
+    "thumbnail": "references/iclr24-0092_fig1.webp",
     "style_template": "DiagramSkills/draw.py"
   },
   "method": "Không có SVG/vector gốc: dựng lại từ ảnh raster lớn. Chữ được OCR hai lượt (phải đọc giống nhau), rồi kiểm chứng bằng cách vẽ lại với font ứng viên và so từng ký tự, khoảng trắng với ảnh gốc; chỉ chữ qua kiểm chứng mới thành <text>. Khối, viền, mũi tên, ký hiệu, công thức và chữ chưa kiểm chứng được vector hoá theo lớp màu thành <path>/<rect>. Vùng ảnh chụp/render được nhúng nguyên trạng.",

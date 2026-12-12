@@ -3,8 +3,8 @@
   "title": "Towards the Explainability of Temporal Graph Networks via Memory Backtracking and Topological Attribution",
   "paper_url": "https://openreview.net/forum?id=sKAgLgpujy",
   "sources": {
-    "reference_svg": "figgenie-references/ung-vien-dung-truc-tiep/icml26-0316_fig1.svg",
-    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/icml26-0316_fig1.webp",
+    "reference_svg": "references/icml26-0316_fig1.svg",
+    "reference_image": "references/icml26-0316_fig1.webp",
     "image_version": "print",
     "style_template": "DiagramSkills/draw.py (mẫu dựng SVG bằng xml.etree)",
     "paper_pdf": "không dùng — SVG vector trích từ PDF đã có sẵn"

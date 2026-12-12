@@ -3,8 +3,8 @@
   "title": "Bifurcate then Alienate: Incomplete Multi-view Clustering via Coupled Distribution Learning with Linear Overhead",
   "paper_url": "https://proceedings.mlr.press/v267/yu25b.html",
   "sources": {
-    "reference_svg": "figgenie-references/ung-vien-dung-truc-tiep/icml25-0014_fig1.svg",
-    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/icml25-0014_fig1.webp",
+    "reference_svg": "references/icml25-0014_fig1.svg",
+    "reference_image": "references/icml25-0014_fig1.webp",
     "image_version": "print",
     "style_template": "DiagramSkills/draw.py (mẫu dựng SVG bằng xml.etree)",
     "paper_pdf": "không dùng — SVG vector trích từ PDF đã có sẵn"

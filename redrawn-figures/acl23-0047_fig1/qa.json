@@ -3,7 +3,7 @@
   "title": "Operator Selection and Ordering in a Pipeline Approach to Efficiency Optimizations for Transformers",
   "paper_url": "https://aclanthology.org/2023.findings-acl.180/",
   "sources": {
-    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/anh-lon/acl23-0047_fig1.png",
+    "reference_image": "references/anh-lon/acl23-0047_fig1.png",
     "reference_resolution": {
       "width": 1796,
       "height": 622
@@ -20,7 +20,7 @@
       ]
     },
     "reference_validation": "pdf_crop_visually_checked",
-    "thumbnail": "figgenie-references/ung-vien-dung-truc-tiep/acl23-0047_fig1.webp",
+    "thumbnail": "references/acl23-0047_fig1.webp",
     "style_template": "DiagramSkills/draw.py"
   },
   "method": "Không có SVG/vector gốc: dựng lại từ ảnh raster lớn. Chữ được OCR hai lượt (phải đọc giống nhau), rồi kiểm chứng bằng cách vẽ lại với font ứng viên và so từng ký tự, khoảng trắng với ảnh gốc; chỉ chữ qua kiểm chứng mới thành <text>. Khối, viền, mũi tên, ký hiệu, công thức và chữ chưa kiểm chứng được vector hoá theo lớp màu thành <path>/<rect>. Vùng ảnh chụp/render được nhúng nguyên trạng.",

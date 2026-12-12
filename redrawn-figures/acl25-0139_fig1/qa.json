@@ -3,8 +3,8 @@
   "title": "Q-Mamba: Towards more efficient Mamba models via post-training quantization",
   "paper_url": "https://aclanthology.org/2025.findings-acl.551/",
   "sources": {
-    "reference_svg": "figgenie-references/ung-vien-dung-truc-tiep/acl25-0139_fig1.svg",
-    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/acl25-0139_fig1.webp",
+    "reference_svg": "references/acl25-0139_fig1.svg",
+    "reference_image": "references/acl25-0139_fig1.webp",
     "image_version": "print",
     "style_template": "DiagramSkills/draw.py (mẫu dựng SVG bằng xml.etree)",
     "paper_pdf": "không dùng — SVG vector trích từ PDF đã có sẵn"

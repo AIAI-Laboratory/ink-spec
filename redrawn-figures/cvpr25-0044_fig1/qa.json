@@ -3,8 +3,8 @@
   "title": "Enhancing Online Continual Learning with Plug-and-Play State Space Model and Class-Conditional Mixture of Discretization",
   "paper_url": "https://openaccess.thecvf.com/content/CVPR2025/html/Liu_Enhancing_Online_Continual_Learning_with_Plug-and-Play_State_Space_Model_and_CVPR_2025_paper.html",
   "sources": {
-    "reference_svg": "figgenie-references/ung-vien-dung-truc-tiep/cvpr25-0044_fig1.svg",
-    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/cvpr25-0044_fig1.webp",
+    "reference_svg": "references/cvpr25-0044_fig1.svg",
+    "reference_image": "references/cvpr25-0044_fig1.webp",
     "image_version": "print",
     "style_template": "DiagramSkills/draw.py (mẫu dựng SVG bằng xml.etree)",
     "paper_pdf": "không dùng — SVG vector trích từ PDF đã có sẵn"

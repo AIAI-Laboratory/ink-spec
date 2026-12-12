@@ -33,10 +33,10 @@ def process(item, chrome):
     ref = Q.REF / item['reference_image']
     src = item.get('reference_source', {})
     qa = dict(id=fid, title=item.get('title'), paper_url=item.get('paper_url'),
-              sources=dict(reference_image=f"figgenie-references/ung-vien-dung-truc-tiep/{item['reference_image']}",
+              sources=dict(reference_image=ref.relative_to(Q.ROOT.parent).as_posix(),
                            reference_resolution=item.get('reference_resolution'), reference_source=src,
                            reference_validation=item.get('reference_validation'),
-                           thumbnail=f"figgenie-references/ung-vien-dung-truc-tiep/{item['image']}",
+                           thumbnail=(Q.REF / item['image']).relative_to(Q.ROOT.parent).as_posix(),
                            style_template='DiagramSkills/draw.py'),
               method=('Không có SVG/vector gốc: dựng lại từ ảnh raster lớn. Chữ được OCR hai lượt (phải đọc giống nhau), rồi kiểm chứng '
                       'bằng cách vẽ lại với font ứng viên và so từng ký tự, khoảng trắng với ảnh gốc; chỉ chữ qua kiểm chứng mới thành <text>. '

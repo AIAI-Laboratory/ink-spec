@@ -3,8 +3,8 @@
   "title": "emotion2vec: Self-Supervised Pre-Training for Speech Emotion Representation",
   "paper_url": "https://aclanthology.org/2024.findings-acl.931/",
   "sources": {
-    "reference_svg": "figgenie-references/ung-vien-dung-truc-tiep/acl24-0074_fig1.svg",
-    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/acl24-0074_fig1.webp",
+    "reference_svg": "references/acl24-0074_fig1.svg",
+    "reference_image": "references/acl24-0074_fig1.webp",
     "image_version": "print",
     "style_template": "DiagramSkills/draw.py (mẫu dựng SVG bằng xml.etree)",
     "paper_pdf": "không dùng — SVG vector trích từ PDF đã có sẵn"

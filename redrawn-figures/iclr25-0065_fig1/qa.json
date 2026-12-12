@@ -3,8 +3,8 @@
   "title": "DiTTo-TTS: Diffusion Transformers for Scalable Text-to-Speech without Domain-Specific Factors",
   "paper_url": "https://openreview.net/forum?id=hQvX9MBowC",
   "sources": {
-    "reference_svg": "figgenie-references/ung-vien-dung-truc-tiep/iclr25-0065_fig1.svg",
-    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/iclr25-0065_fig1.webp",
+    "reference_svg": "references/iclr25-0065_fig1.svg",
+    "reference_image": "references/iclr25-0065_fig1.webp",
     "image_version": "print",
     "style_template": "DiagramSkills/draw.py (mẫu dựng SVG bằng xml.etree)",
     "paper_pdf": "không dùng — SVG vector trích từ PDF đã có sẵn"

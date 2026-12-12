@@ -3,7 +3,7 @@
   "title": "ALADE-SNN: Adaptive Logit Alignment in Dynamically Expandable Spiking Neural Networks for Class Incremental Learning",
   "paper_url": "https://ojs.aaai.org/index.php/AAAI/article/view/34171",
   "sources": {
-    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/anh-lon/aaai25-0107_fig1.jpg",
+    "reference_image": "references/anh-lon/aaai25-0107_fig1.jpg",
     "reference_resolution": {
       "width": 936,
       "height": 689
@@ -13,7 +13,7 @@
       "url": "https://raw.githubusercontent.com/qwdwqfwq/topconf-paper-figure-gallery/main/images/aaai/final/aaai2025-34171.jpg"
     },
     "reference_validation": "matched_thumbnail",
-    "thumbnail": "figgenie-references/ung-vien-dung-truc-tiep/aaai25-0107_fig1.webp",
+    "thumbnail": "references/aaai25-0107_fig1.webp",
     "style_template": "DiagramSkills/draw.py"
   },
   "method": "Không có SVG/vector gốc: dựng lại từ ảnh raster lớn. Chữ được OCR hai lượt (phải đọc giống nhau), rồi kiểm chứng bằng cách vẽ lại với font ứng viên và so từng ký tự, khoảng trắng với ảnh gốc; chỉ chữ qua kiểm chứng mới thành <text>. Khối, viền, mũi tên, ký hiệu, công thức và chữ chưa kiểm chứng được vector hoá theo lớp màu thành <path>/<rect>. Vùng ảnh chụp/render được nhúng nguyên trạng.",
