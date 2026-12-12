@@ -4,21 +4,10 @@ InkSpec is a Codex plugin for turning a paper's methodology or a plain-language 
 
 ## Workflow
 
-```mermaid
-flowchart TD
-    A["Description or methodology"] --> B["Define components, labels, and flows in content.md"]
-    B --> C["Propose a reference image and Python script"]
-    C --> D{"User confirms the template"}
-    D -->|Requests another template| C
-    D -->|Confirms| E["Adapt a copy of draw.py"]
-    E --> F["Render and check the figure"]
-    F -->|Fix needed| E
-    F -->|Ready| G["Deliver the diagram and source"]
-    G -->|User feedback| H["Update content.md if the content changes"]
-    H --> E
-```
-
-InkSpec waits for the user to approve the reference and its script before adapting or rendering the diagram. It checks the result against `content.md` and inspects the render for overlaps, clipped labels, and incorrect connectors. A different template requires a new confirmation.
+1. **Define the content.** Start with a methodology section or a plain-language description. InkSpec records the components, labels, and flows in `content.md`.
+2. **Approve a template.** InkSpec presents a reference image and its Python script. Drawing begins only after you confirm the pair.
+3. **Adapt and render.** InkSpec edits a copy of `draw.py`, renders the figure, and checks it against `content.md`. It fixes overlaps, clipped labels, and incorrect connectors, then renders again.
+4. **Review and revise.** Review the editable SVG, PNG preview, and Python source. InkSpec applies your feedback and updates `content.md` when the content changes. Switching templates requires a new approval.
 
 ## Get started
 
