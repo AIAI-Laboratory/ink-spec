@@ -1,0 +1,13 @@
+{
+  "name": "inkspec",
+  "owner": {
+    "name": "AIAI-Laboratory"
+  },
+  "plugins": [
+    {
+      "name": "paper-diagram-drawing",
+      "source": "./plugins/paper-diagram-drawing",
+      "description": "Draw editable research diagrams from a description or methodology by adapting local Python figure templates."
+    }
+  ]
+}

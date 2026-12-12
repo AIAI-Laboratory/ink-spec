@@ -1,62 +1,181 @@
 # InkSpec
 
-InkSpec is a Codex plugin for turning a paper's methodology or a plain-language description into an editable research diagram. It uses a library of **305 reference figures**, each paired with a runnable Python script.
+**Turn paper methodologies and plain-language descriptions into editable, publication-ready research diagrams.**
 
-## Workflow
+[![Templates](https://img.shields.io/badge/templates-76-blue)](plugins/paper-diagram-drawing/references/README.md)
+[![Venues](https://img.shields.io/badge/venues-NeurIPS%20%C2%B7%20ICML%20%C2%B7%20ICLR%20%C2%B7%20ACL%20%C2%B7%20AAAI%20%C2%B7%20CVPR-informational)](#template-library)
+[![Outputs](https://img.shields.io/badge/output-SVG%20%C2%B7%20PNG%20%C2%B7%20PDF-success)](#render-a-template-locally)
+[![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)](#installation)
 
-1. **Define the content.** Start with a methodology section or a plain-language description. InkSpec records the components, labels, and flows in `content.md`.
-2. **Approve a template.** InkSpec presents a reference image and its Python script. Drawing begins only after you confirm the pair.
-3. **Adapt and render.** InkSpec edits a copy of `draw.py`, renders the figure, and checks it against `content.md`. It fixes overlaps, clipped labels, and incorrect connectors, then renders again.
-4. **Review and revise.** Review the editable SVG, PNG preview, and Python source. InkSpec applies your feedback and updates `content.md` when the content changes. Switching templates requires a new approval.
+InkSpec is an agent plugin and local template library for **Codex**, **Antigravity**, and **Claude Code** that generates editable academic diagrams. Instead of drawing from scratch or producing static raster images, InkSpec matches your method against **76 curated vector figures from top AI venues (2023–2026)**—each paired with a runnable Python script—and adapts the approved template to your content.
 
-## Get started
+---
 
-Clone the repository and open it as a Codex workspace.
+## Features
+
+- **76 Curated Vector Templates** — Vector-sourced figures collected from ICML, NeurIPS, ICLR, AAAI, ACL, and CVPR (2023–2026), each paired with a standalone `draw.py` script.
+- **Approval-First Workflow** — Inspect the proposed reference figure, Python script, and style traits before any drawing begins.
+- **Editable Vector & Code Outputs** — Generates reusable Python source (`draw.py`) alongside editable `SVG`, preview `PNG`, and print-ready `PDF`.
+- **Template Search & Local Galleries** — Filter templates from the CLI by diagram kind, structural variant, and keywords, or browse visually in local HTML galleries.
+- **Built-in Visual QA & Revision Loop** — Checks rendered diagrams against `content.md` and the approved reference for overlaps, clipping, label accuracy, and style consistency.
+
+---
+
+## How It Works
+
+```text
+Methodology / Prompt ──▶ content.md ──▶ Template Proposal & Approval ──▶ Adapt draw.py & QA ──▶ SVG / PNG / PDF
+```
+
+1. **Define the content** — Provide a methodology section or plain-language description. InkSpec extracts components, roles, labels, and data flows into `content.md`.
+2. **Approve a template** — InkSpec searches the library and presents the candidate reference image, its `draw.py` script, and the visual traits to carry over. Drawing starts only after you approve.
+3. **Adapt, render, and check** — InkSpec copies and adapts `draw.py` to match `content.md`, renders the figure, and inspects it side-by-side against the approved reference to fix layout or style issues.
+4. **Review and revise** — Inspect the generated SVG, PNG, PDF, and Python source. Request edits in plain language; InkSpec updates `content.md` and re-renders. Switching templates triggers a new approval step.
+
+---
+
+## Quick Start
+
+### Installation
+
+Clone the repository and set up the Python environment with Playwright (Chromium):
 
 ```sh
 git clone https://github.com/AIAI-Laboratory/ink-spec.git
 cd ink-spec
-```
 
-Open the checkout in Codex and point it to the [`draw-paper-diagram` skill](plugins/paper-diagram-drawing/skills/draw-paper-diagram/SKILL.md). The [plugin package](plugins/paper-diagram-drawing/) is available for local installation. Try a request like this.
-
-> Use the draw-paper-diagram skill to turn this methodology into a research diagram. Show me the reference image and its corresponding script for approval before drawing.
-
-## Browse templates
-
-Open the HTML pages locally for image previews and comparisons.
-
-| Resource | Contents |
-|---|---|
-| [Reference gallery](references/index.html) | Browse all 305 figures by conference or diagram type |
-| [Comparison gallery](redrawn-figures/compare.html) | Compare each reference and redraw side by side or inspect its QA overlays |
-| [Template catalog](references/catalog.json) | Figure IDs, paper URLs, and preferred reference images |
-
-From the repository root, use the Python helper to find a template by diagram type and keywords.
-
-```sh
-python3 plugins/paper-diagram-drawing/skills/draw-paper-diagram/scripts/find_templates.py \
-  --workspace . --kind model-anatomy --query "encoder attention fusion"
-```
-
-Each result gives the reference image, the rendered preview, and the path to `draw.py`.
-
-## Render a template locally
-
-Install Python 3 and Chromium for Playwright, then run the script from its figure directory. To adapt a template, copy the script and any assets it uses into your figure directory first.
-
-```sh
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install playwright pymupdf pillow
 python -m playwright install chromium
+```
 
-cd redrawn-figures/aaai23-0023_fig1
+### Use with Coding Agents
+
+InkSpec ships a single shared skill (`draw-paper-diagram`) configured for **Codex**, **Antigravity**, and **Claude Code**:
+
+#### Codex
+
+1. Open the cloned repository as a Codex workspace (registered via [`.agents/plugins/marketplace.json`](.agents/plugins/marketplace.json)).
+2. Install the local `paper-diagram-drawing` plugin or point Codex directly to [`plugins/paper-diagram-drawing/skills/draw-paper-diagram/SKILL.md`](plugins/paper-diagram-drawing/skills/draw-paper-diagram/SKILL.md).
+
+#### Antigravity
+
+- **Workspace (automatic):** Open the cloned repository in Antigravity—[`.agents/plugins.json`](.agents/plugins.json) automatically registers `plugins/paper-diagram-drawing` and loads the `draw-paper-diagram` skill.
+- **Global (optional):** Copy or symlink `plugins/paper-diagram-drawing` to `~/.gemini/config/plugins/paper-diagram-drawing`.
+
+#### Claude Code
+
+- **Local plugin session:** Run Claude Code from the repository root with `--plugin-dir`:
+  ```sh
+  claude --plugin-dir ./plugins/paper-diagram-drawing
+  ```
+- **Marketplace install:** Inside Claude Code, register this repo and install the plugin:
+  ```text
+  /plugin marketplace add AIAI-Laboratory/ink-spec
+  /plugin install paper-diagram-drawing@inkspec
+  ```
+- **Standalone skill:** Copy or symlink `plugins/paper-diagram-drawing/skills/draw-paper-diagram` into `.claude/skills/` (project) or `~/.claude/skills/` (global).
+
+#### Example Prompt
+
+Once enabled in any agent, send a prompt with your methodology or diagram description:
+
+> Use the `draw-paper-diagram` skill to turn this methodology into a research diagram. Show me the reference image and its corresponding script for approval before drawing.
+
+By default, generated figures are written to `diagram-output/<figure-name>/` containing `content.md`, `draw.py`, `fig.svg`, `fig.png`, and `fig.pdf`.
+
+---
+
+## Template Library
+
+The library contains **76 vector figures** across six major AI conferences (2023–2026) — see the **[full visual Figure Catalog](plugins/paper-diagram-drawing/references/README.md)** for names and preview images of every template:
+
+| Venue | Count | | Diagram Kind | Count* |
+|---|---:|---|---|---:|
+| ICML | 20 | | `model-anatomy` | 56 |
+| NeurIPS | 19 | | `stage-pipeline` | 37 |
+| ICLR | 16 | | `worked-walkthrough` | 9 |
+| AAAI | 9 | | `concept-schematic` | 6 |
+| ACL | 9 | | `side-by-side-contrast` | 6 |
+| CVPR | 3 | | `actor-interaction` | 4 |
+| **Total** | **76** | | `scope-overview` | 3 |
+
+*\*Figures can be tagged with multiple diagram kinds.*
+
+### Browse Catalog & Galleries
+
+| Resource | Description |
+|---|---|
+| **[Figure Catalog (Markdown)](plugins/paper-diagram-drawing/references/README.md)** | Browse all 76 figures directly on GitHub with names, tags, preview images, and script links |
+| [Reference Gallery (HTML)](plugins/paper-diagram-drawing/references/index.html) | Local interactive gallery filtered by conference or diagram kind |
+| [Comparison Gallery (HTML)](plugins/paper-diagram-drawing/redrawn-figures/compare.html) | Local side-by-side comparison of references, redraws, and QA overlays |
+| [Template Catalog (JSON)](plugins/paper-diagram-drawing/references/catalog.json) | Machine-readable metadata: figure IDs, venues, tags, paper URLs, and reference paths |
+
+### Search Templates via CLI
+
+Query matching bundled reference image + `draw.py` pairs strictly inside the plugin folder:
+
+```sh
+python3 plugins/paper-diagram-drawing/skills/draw-paper-diagram/scripts/find_templates.py \
+  --kind model-anatomy \
+  --query "encoder attention fusion" \
+  --limit 5
+```
+
+Available flags: `--kind`, `--variant`, `--query`, and `--limit`.
+
+---
+
+## Render a Template Locally
+
+Each figure directory under `plugins/paper-diagram-drawing/redrawn-figures/` is self-contained. After installing the dependencies above, run any template directly:
+
+```sh
+cd plugins/paper-diagram-drawing/redrawn-figures/aaai23-0023_fig1
 python draw.py
 ```
 
-The script writes `fig.svg`, `fig.png`, and `fig.pdf` in that directory. See the [redrawing and QA notes](redrawn-figures/README.md) for batch tools and their dependencies.
+This generates `fig.svg`, `fig.png`, and `fig.pdf` in the current directory. When adapting a template manually, copy `draw.py` (and its `assets/` folder, if present) into your own working directory first.
 
-## Sources
+For batch regeneration and QA tooling dependencies, see [redrawn-figures/README.md](plugins/paper-diagram-drawing/redrawn-figures/README.md).
 
-InkSpec takes inspiration from FigGenie's exemplar selection and visual checks. The reference catalog records the source paper for each figure. The source papers and their figures retain their respective attribution and rights. [FigGenie Paper Diagram Skill](https://github.com/Sleepy-Avacado/FigGenie-paper-diagram-skill) · [Top-Conf Paper Figure Gallery](https://github.com/qwdwqfwq/topconf-paper-figure-gallery) · [Reference source notes](references/SOURCES.md)
+---
+
+## Repository Structure
+
+```text
+ink-spec/
+├── .agents/
+│   ├── plugins.json                      # Antigravity workspace plugin registration
+│   └── plugins/marketplace.json          # Codex local plugin marketplace manifest
+├── .claude-plugin/marketplace.json       # Claude Code plugin marketplace manifest
+└── plugins/paper-diagram-drawing/        # Self-contained plugin (Codex / Antigravity / Claude Code)
+    ├── plugin.json                       # Codex / Antigravity manifest
+    ├── .claude-plugin/plugin.json        # Claude Code manifest
+    ├── skills/draw-paper-diagram/
+    │   ├── SKILL.md                      # End-to-end diagram drawing workflow
+    │   ├── references/content-template.md
+    │   └── scripts/
+    │       ├── find_templates.py         # Bundled template search CLI (plugin-scoped)
+    │       └── lint_svg.py               # Automated Playwright SVG geometry linter
+    ├── references/                       # 76 reference images, catalog & galleries
+    │   ├── README.md                     # Visual Markdown catalog (all 76 figures + previews)
+    │   ├── catalog.json
+    │   ├── index.html
+    │   └── SOURCES.md
+    └── redrawn-figures/                  # 76 runnable Python scripts & QA outputs
+        ├── compare.html
+        ├── README.md
+        └── <figure-id>/                  # draw.py, fig.{svg,png,pdf}, qa.json, assets/
+```
+
+---
+
+## Acknowledgments & Sources
+
+InkSpec takes inspiration from **FigGenie**'s exemplar selection and visual verification workflow. Source paper metadata and attribution for every reference figure are recorded in [`references/catalog.json`](plugins/paper-diagram-drawing/references/catalog.json) and [`references/SOURCES.md`](plugins/paper-diagram-drawing/references/SOURCES.md). Original papers and figures retain their respective authors' and publishers' rights.
+
+- [FigGenie Paper Diagram Skill](https://github.com/Sleepy-Avacado/FigGenie-paper-diagram-skill)
+- [Top-Conf Paper Figure Gallery](https://github.com/qwdwqfwq/topconf-paper-figure-gallery)
+- [Reference Source Notes](plugins/paper-diagram-drawing/references/SOURCES.md)

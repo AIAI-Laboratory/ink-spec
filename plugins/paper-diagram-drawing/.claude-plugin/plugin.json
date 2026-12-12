@@ -1,0 +1,5 @@
+{
+  "name": "paper-diagram-drawing",
+  "version": "0.2.0",
+  "description": "Draw editable research diagrams from a description or methodology by adapting local Python figure templates."
+}
