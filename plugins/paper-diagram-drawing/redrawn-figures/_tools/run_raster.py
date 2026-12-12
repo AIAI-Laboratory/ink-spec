@@ -1,4 +1,4 @@
-"""Dựng + QA các hình chỉ có ảnh raster (ảnh lớn trong anh-lon/). Ghi qa.json, cập nhật progress.json.
+"""Dựng + QA các hình chỉ có ảnh raster (ảnh lớn trong full-res/). Ghi qa.json, cập nhật progress.json.
 
 python3 run_raster.py [--ids a,b] [--part k/n] [--redo]
 """

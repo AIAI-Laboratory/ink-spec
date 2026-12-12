@@ -28,7 +28,7 @@
       "texture_ratio": 0.0667,
       "measurement_error": "ParseError"
     },
-    "reference_image": "anh-lon/aaai25-0067_fig1.jpg",
+    "reference_image": "full-res/aaai25-0067_fig1.jpg",
     "reference_resolution": {
       "width": 1058,
       "height": 601
@@ -94,7 +94,7 @@
       "svg_raster_delta": 0.0,
       "visual_check": true
     },
-    "reference_image": "anh-lon/aaai23-0023_fig1.webp",
+    "reference_image": "full-res/aaai23-0023_fig1.webp",
     "reference_resolution": {
       "width": 1052,
       "height": 386
@@ -156,7 +156,7 @@
       "svg_shape_elements": 152,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/acl24-0066_fig1.jpg",
+    "reference_image": "full-res/acl24-0066_fig1.jpg",
     "reference_resolution": {
       "width": 846,
       "height": 542
@@ -220,7 +220,7 @@
       "svg_shape_elements": 78,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/acl23-0028_fig1.jpg",
+    "reference_image": "full-res/acl23-0028_fig1.jpg",
     "reference_resolution": {
       "width": 1121,
       "height": 546
@@ -289,7 +289,7 @@
       "svg_shape_elements": 272,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/acl23-0032_fig1.webp",
+    "reference_image": "full-res/acl23-0032_fig1.webp",
     "reference_resolution": {
       "width": 923,
       "height": 454
@@ -351,7 +351,7 @@
       "svg_shape_elements": 53,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/acl23-0038_fig1.jpg",
+    "reference_image": "full-res/acl23-0038_fig1.jpg",
     "reference_resolution": {
       "width": 1144,
       "height": 283
@@ -412,7 +412,7 @@
       "svg_shape_elements": 223,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/cvpr23-0059_fig1.jpg",
+    "reference_image": "full-res/cvpr23-0059_fig1.jpg",
     "reference_resolution": {
       "width": 886,
       "height": 583
@@ -474,7 +474,7 @@
       "svg_shape_elements": 443,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/iclr26-0160_fig1.jpg",
+    "reference_image": "full-res/iclr26-0160_fig1.jpg",
     "reference_resolution": {
       "width": 913,
       "height": 686
@@ -535,7 +535,7 @@
       "svg_shape_elements": 90,
       "svg_raster_delta": 0.0062
     },
-    "reference_image": "anh-lon/iclr25-0010_fig1.jpg",
+    "reference_image": "full-res/iclr25-0010_fig1.jpg",
     "reference_resolution": {
       "width": 1010,
       "height": 513
@@ -601,7 +601,7 @@
       "svg_shape_elements": 244,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/iclr25-0056_fig1.jpg",
+    "reference_image": "full-res/iclr25-0056_fig1.jpg",
     "reference_resolution": {
       "width": 1010,
       "height": 314
@@ -659,7 +659,7 @@
       "svg_shape_elements": 245,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/iclr25-0268_fig1.jpg",
+    "reference_image": "full-res/iclr25-0268_fig1.jpg",
     "reference_resolution": {
       "width": 932,
       "height": 337
@@ -722,7 +722,7 @@
       "svg_shape_elements": 351,
       "svg_raster_delta": 0.0241
     },
-    "reference_image": "anh-lon/icml25-0014_fig1.jpg",
+    "reference_image": "full-res/icml25-0014_fig1.jpg",
     "reference_resolution": {
       "width": 1227,
       "height": 524
@@ -790,7 +790,7 @@
       "svg_shape_elements": 647,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/icml25-0107_fig1.jpg",
+    "reference_image": "full-res/icml25-0107_fig1.jpg",
     "reference_resolution": {
       "width": 1231,
       "height": 806
@@ -852,7 +852,7 @@
       "svg_raster_delta": 0.0,
       "visual_check": true
     },
-    "reference_image": "anh-lon/icml24-0058_fig1.webp",
+    "reference_image": "full-res/icml24-0058_fig1.webp",
     "reference_resolution": {
       "width": 481,
       "height": 365
@@ -905,7 +905,7 @@
       "svg_shape_elements": 1369,
       "svg_raster_delta": 0.0121
     },
-    "reference_image": "anh-lon/icml24-0064_fig1.webp",
+    "reference_image": "full-res/icml24-0064_fig1.webp",
     "reference_resolution": {
       "width": 481,
       "height": 405
@@ -961,7 +961,7 @@
       "svg_shape_elements": 72,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/icml24-0083_fig1.jpg",
+    "reference_image": "full-res/icml24-0083_fig1.jpg",
     "reference_resolution": {
       "width": 591,
       "height": 341
@@ -1018,7 +1018,7 @@
       "svg_shape_elements": 377,
       "svg_raster_delta": 0.0119
     },
-    "reference_image": "anh-lon/neurips25-0265_fig1.jpg",
+    "reference_image": "full-res/neurips25-0265_fig1.jpg",
     "reference_resolution": {
       "width": 1001,
       "height": 317
@@ -1077,7 +1077,7 @@
       "svg_shape_elements": 100,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/aaai25-0005_fig1.jpg",
+    "reference_image": "full-res/aaai25-0005_fig1.jpg",
     "reference_resolution": {
       "width": 1334,
       "height": 825
@@ -1136,7 +1136,7 @@
       "svg_shape_elements": 2772,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/aaai25-0082_fig1.webp",
+    "reference_image": "full-res/aaai25-0082_fig1.webp",
     "reference_resolution": {
       "width": 998,
       "height": 404
@@ -1187,7 +1187,7 @@
       "svg_shape_elements": 778,
       "svg_raster_delta": 0.0081
     },
-    "reference_image": "anh-lon/aaai25-0086_fig1.jpg",
+    "reference_image": "full-res/aaai25-0086_fig1.jpg",
     "reference_resolution": {
       "width": 1267,
       "height": 354
@@ -1239,7 +1239,7 @@
       "svg_shape_elements": 182,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/aaai25-0117_fig1.jpg",
+    "reference_image": "full-res/aaai25-0117_fig1.jpg",
     "reference_resolution": {
       "width": 1253,
       "height": 350
@@ -1294,7 +1294,7 @@
       "svg_shape_elements": 679,
       "svg_raster_delta": 0.0132
     },
-    "reference_image": "anh-lon/aaai23-0015_fig1.jpg",
+    "reference_image": "full-res/aaai23-0015_fig1.jpg",
     "reference_resolution": {
       "width": 1375,
       "height": 613
@@ -1349,7 +1349,7 @@
       "svg_raster_delta": 0.0,
       "visual_check": true
     },
-    "reference_image": "anh-lon/acl26-0033_fig1.jpg",
+    "reference_image": "full-res/acl26-0033_fig1.jpg",
     "reference_resolution": {
       "width": 1155,
       "height": 408
@@ -1404,7 +1404,7 @@
       "svg_shape_elements": 455,
       "svg_raster_delta": 0.0281
     },
-    "reference_image": "anh-lon/acl25-0004_fig1.webp",
+    "reference_image": "full-res/acl25-0004_fig1.webp",
     "reference_resolution": {
       "width": 912,
       "height": 342
@@ -1460,7 +1460,7 @@
       "svg_shape_elements": 254,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/acl25-0045_fig1.jpg",
+    "reference_image": "full-res/acl25-0045_fig1.jpg",
     "reference_resolution": {
       "width": 1007,
       "height": 547
@@ -1516,7 +1516,7 @@
       "svg_shape_elements": 160,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/acl24-0074_fig1.jpg",
+    "reference_image": "full-res/acl24-0074_fig1.jpg",
     "reference_resolution": {
       "width": 1155,
       "height": 529
@@ -1574,7 +1574,7 @@
       "svg_raster_delta": 0.0239,
       "visual_check": true
     },
-    "reference_image": "anh-lon/cvpr25-0044_fig1.jpg",
+    "reference_image": "full-res/cvpr25-0044_fig1.jpg",
     "reference_resolution": {
       "width": 1073,
       "height": 795
@@ -1632,7 +1632,7 @@
       "svg_raster_delta": 0.1536,
       "visual_check": true
     },
-    "reference_image": "anh-lon/cvpr23-0054_fig1.jpg",
+    "reference_image": "full-res/cvpr23-0054_fig1.jpg",
     "reference_resolution": {
       "width": 1136,
       "height": 409
@@ -1688,7 +1688,7 @@
       "svg_raster_delta": 0.0947,
       "visual_check": true
     },
-    "reference_image": "anh-lon/iclr26-0087_fig1.jpg",
+    "reference_image": "full-res/iclr26-0087_fig1.jpg",
     "reference_resolution": {
       "width": 1011,
       "height": 513
@@ -1744,7 +1744,7 @@
       "svg_raster_delta": 0.0,
       "visual_check": true
     },
-    "reference_image": "anh-lon/iclr26-0141_fig1.jpg",
+    "reference_image": "full-res/iclr26-0141_fig1.jpg",
     "reference_resolution": {
       "width": 1010,
       "height": 515
@@ -1798,7 +1798,7 @@
       "svg_shape_elements": 186,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/iclr25-0065_fig1.jpg",
+    "reference_image": "full-res/iclr25-0065_fig1.jpg",
     "reference_resolution": {
       "width": 1010,
       "height": 496
@@ -1854,7 +1854,7 @@
       "svg_shape_elements": 183,
       "svg_raster_delta": 0.0198
     },
-    "reference_image": "anh-lon/iclr25-0086_fig1.webp",
+    "reference_image": "full-res/iclr25-0086_fig1.webp",
     "reference_resolution": {
       "width": 775,
       "height": 347
@@ -1907,7 +1907,7 @@
       "svg_shape_elements": 56,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/iclr25-0166_fig1.webp",
+    "reference_image": "full-res/iclr25-0166_fig1.webp",
     "reference_resolution": {
       "width": 785,
       "height": 221
@@ -1958,7 +1958,7 @@
       "svg_shape_elements": 332,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/iclr25-0246_fig1.jpg",
+    "reference_image": "full-res/iclr25-0246_fig1.jpg",
     "reference_resolution": {
       "width": 1010,
       "height": 442
@@ -2014,7 +2014,7 @@
       "svg_shape_elements": 62,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/iclr24-0079_fig1.png",
+    "reference_image": "full-res/iclr24-0079_fig1.png",
     "reference_resolution": {
       "width": 690,
       "height": 407
@@ -2076,7 +2076,7 @@
       "svg_shape_elements": 715,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/iclr24-0111_fig1.jpg",
+    "reference_image": "full-res/iclr24-0111_fig1.jpg",
     "reference_resolution": {
       "width": 1010,
       "height": 416
@@ -2132,7 +2132,7 @@
       "svg_shape_elements": 1375,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/iclr23-0019_fig1.webp",
+    "reference_image": "full-res/iclr23-0019_fig1.webp",
     "reference_resolution": {
       "width": 761,
       "height": 339
@@ -2184,7 +2184,7 @@
       "svg_shape_elements": 149,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/iclr23-0086_fig1.jpg",
+    "reference_image": "full-res/iclr23-0086_fig1.jpg",
     "reference_resolution": {
       "width": 912,
       "height": 414
@@ -2241,7 +2241,7 @@
       "svg_shape_elements": 192,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/icml26-0011_fig1.jpg",
+    "reference_image": "full-res/icml26-0011_fig1.jpg",
     "reference_resolution": {
       "width": 1125,
       "height": 354
@@ -2297,7 +2297,7 @@
       "svg_shape_elements": 129,
       "svg_raster_delta": 0.0219
     },
-    "reference_image": "anh-lon/icml26-0112_fig1.jpg",
+    "reference_image": "full-res/icml26-0112_fig1.jpg",
     "reference_resolution": {
       "width": 1236,
       "height": 572
@@ -2352,7 +2352,7 @@
       "svg_shape_elements": 99,
       "svg_raster_delta": 0.0437
     },
-    "reference_image": "anh-lon/icml26-0117_fig1.webp",
+    "reference_image": "full-res/icml26-0117_fig1.webp",
     "reference_resolution": {
       "width": 1017,
       "height": 318
@@ -2407,7 +2407,7 @@
       "svg_shape_elements": 48,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/icml26-0122_fig1.jpg",
+    "reference_image": "full-res/icml26-0122_fig1.jpg",
     "reference_resolution": {
       "width": 993,
       "height": 262
@@ -2460,7 +2460,7 @@
       "svg_shape_elements": 686,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/icml26-0162_fig1.jpg",
+    "reference_image": "full-res/icml26-0162_fig1.jpg",
     "reference_resolution": {
       "width": 1235,
       "height": 587
@@ -2514,7 +2514,7 @@
       "svg_shape_elements": 131,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/icml26-0186_fig1.jpg",
+    "reference_image": "full-res/icml26-0186_fig1.jpg",
     "reference_resolution": {
       "width": 1230,
       "height": 675
@@ -2569,7 +2569,7 @@
       "svg_shape_elements": 176,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/icml26-0214_fig1.jpg",
+    "reference_image": "full-res/icml26-0214_fig1.jpg",
     "reference_resolution": {
       "width": 646,
       "height": 433
@@ -2624,7 +2624,7 @@
       "svg_raster_delta": 0.0035,
       "visual_check": true
     },
-    "reference_image": "anh-lon/icml26-0316_fig1.jpg",
+    "reference_image": "full-res/icml26-0316_fig1.jpg",
     "reference_resolution": {
       "width": 1236,
       "height": 659
@@ -2672,7 +2672,7 @@
       "svg_shape_elements": 199,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/icml25-0204_fig1.png",
+    "reference_image": "full-res/icml25-0204_fig1.png",
     "reference_resolution": {
       "width": 847,
       "height": 654
@@ -2733,7 +2733,7 @@
       "svg_shape_elements": 297,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/icml24-0003_fig1.webp",
+    "reference_image": "full-res/icml24-0003_fig1.webp",
     "reference_resolution": {
       "width": 1019,
       "height": 338
@@ -2780,7 +2780,7 @@
       "svg_shape_elements": 217,
       "svg_raster_delta": 0.0244
     },
-    "reference_image": "anh-lon/icml24-0065_g1.webp",
+    "reference_image": "full-res/icml24-0065_g1.webp",
     "reference_resolution": {
       "width": 620,
       "height": 325
@@ -2829,7 +2829,7 @@
       "svg_shape_elements": 61,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/icml24-0066_fig1.png",
+    "reference_image": "full-res/icml24-0066_fig1.png",
     "reference_resolution": {
       "width": 862,
       "height": 464
@@ -2892,7 +2892,7 @@
       "svg_shape_elements": 172,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/icml24-0078_fig1.jpg",
+    "reference_image": "full-res/icml24-0078_fig1.jpg",
     "reference_resolution": {
       "width": 1236,
       "height": 488
@@ -2949,7 +2949,7 @@
       "svg_shape_elements": 330,
       "svg_raster_delta": 0.0065
     },
-    "reference_image": "anh-lon/icml23-0031_fig1.jpg",
+    "reference_image": "full-res/icml23-0031_fig1.jpg",
     "reference_resolution": {
       "width": 1236,
       "height": 936
@@ -3004,7 +3004,7 @@
       "svg_shape_elements": 300,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/neurips25-0007_fig1.jpg",
+    "reference_image": "full-res/neurips25-0007_fig1.jpg",
     "reference_resolution": {
       "width": 974,
       "height": 327
@@ -3057,7 +3057,7 @@
       "svg_shape_elements": 153,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/neurips25-0207_fig1.jpg",
+    "reference_image": "full-res/neurips25-0207_fig1.jpg",
     "reference_resolution": {
       "width": 1010,
       "height": 280
@@ -3112,7 +3112,7 @@
       "svg_shape_elements": 163,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/neurips25-0236_fig1.jpg",
+    "reference_image": "full-res/neurips25-0236_fig1.jpg",
     "reference_resolution": {
       "width": 1216,
       "height": 320
@@ -3164,7 +3164,7 @@
       "svg_shape_elements": 312,
       "svg_raster_delta": 0.0157
     },
-    "reference_image": "anh-lon/neurips25-0246_fig1.jpg",
+    "reference_image": "full-res/neurips25-0246_fig1.jpg",
     "reference_resolution": {
       "width": 942,
       "height": 458
@@ -3215,7 +3215,7 @@
       "svg_shape_elements": 54,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/neurips25-0285_fig1.jpg",
+    "reference_image": "full-res/neurips25-0285_fig1.jpg",
     "reference_resolution": {
       "width": 714,
       "height": 572
@@ -3273,7 +3273,7 @@
       "svg_shape_elements": 155,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/neurips24-0016_fig1.jpg",
+    "reference_image": "full-res/neurips24-0016_fig1.jpg",
     "reference_resolution": {
       "width": 1010,
       "height": 360
@@ -3330,7 +3330,7 @@
       "svg_shape_elements": 78,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/neurips24-0093_fig1.jpg",
+    "reference_image": "full-res/neurips24-0093_fig1.jpg",
     "reference_resolution": {
       "width": 1010,
       "height": 315
@@ -3381,7 +3381,7 @@
       "svg_shape_elements": 234,
       "svg_raster_delta": 0.0132
     },
-    "reference_image": "anh-lon/neurips24-0230_fig1.webp",
+    "reference_image": "full-res/neurips24-0230_fig1.webp",
     "reference_resolution": {
       "width": 828,
       "height": 156
@@ -3428,7 +3428,7 @@
       "svg_shape_elements": 311,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/neurips24-0251_fig1.webp",
+    "reference_image": "full-res/neurips24-0251_fig1.webp",
     "reference_resolution": {
       "width": 823,
       "height": 236
@@ -3480,7 +3480,7 @@
       "svg_shape_elements": 58,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/neurips24-0254_fig1.jpg",
+    "reference_image": "full-res/neurips24-0254_fig1.jpg",
     "reference_resolution": {
       "width": 1001,
       "height": 358
@@ -3536,7 +3536,7 @@
       "svg_raster_delta": 0.0293,
       "visual_check": true
     },
-    "reference_image": "anh-lon/neurips24-0256_fig1.jpg",
+    "reference_image": "full-res/neurips24-0256_fig1.jpg",
     "reference_resolution": {
       "width": 826,
       "height": 259
@@ -3590,7 +3590,7 @@
       "svg_shape_elements": 186,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/neurips24-0258_fig1.jpg",
+    "reference_image": "full-res/neurips24-0258_fig1.jpg",
     "reference_resolution": {
       "width": 930,
       "height": 367
@@ -3643,7 +3643,7 @@
       "svg_raster_delta": 0.0,
       "visual_check": true
     },
-    "reference_image": "anh-lon/neurips24-0288_fig1.jpg",
+    "reference_image": "full-res/neurips24-0288_fig1.jpg",
     "reference_resolution": {
       "width": 992,
       "height": 376
@@ -3690,7 +3690,7 @@
       "svg_shape_elements": 177,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/neurips24-0357_fig1.jpg",
+    "reference_image": "full-res/neurips24-0357_fig1.jpg",
     "reference_resolution": {
       "width": 580,
       "height": 230
@@ -3745,7 +3745,7 @@
       "svg_shape_elements": 461,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/neurips23-0001_fig1.jpg",
+    "reference_image": "full-res/neurips23-0001_fig1.jpg",
     "reference_resolution": {
       "width": 995,
       "height": 557
@@ -3800,7 +3800,7 @@
       "svg_shape_elements": 455,
       "svg_raster_delta": 0.0209
     },
-    "reference_image": "anh-lon/aaai25-0078_fig1.jpg",
+    "reference_image": "full-res/aaai25-0078_fig1.jpg",
     "reference_resolution": {
       "width": 1280,
       "height": 728
@@ -3854,7 +3854,7 @@
       "svg_shape_elements": 146,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/aaai25-0118_fig1.jpg",
+    "reference_image": "full-res/aaai25-0118_fig1.jpg",
     "reference_resolution": {
       "width": 1223,
       "height": 435
@@ -3910,7 +3910,7 @@
       "svg_shape_elements": 246,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/acl25-0139_fig1.jpg",
+    "reference_image": "full-res/acl25-0139_fig1.jpg",
     "reference_resolution": {
       "width": 1155,
       "height": 485
@@ -3966,7 +3966,7 @@
       "svg_shape_elements": 790,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/iclr25-0213_fig2.jpg",
+    "reference_image": "full-res/iclr25-0213_fig2.jpg",
     "reference_resolution": {
       "width": 962,
       "height": 330
@@ -4018,7 +4018,7 @@
       "svg_shape_elements": 254,
       "svg_raster_delta": 0.0021
     },
-    "reference_image": "anh-lon/iclr23-0089_fig1.jpg",
+    "reference_image": "full-res/iclr23-0089_fig1.jpg",
     "reference_resolution": {
       "width": 954,
       "height": 444
@@ -4070,7 +4070,7 @@
       "svg_shape_elements": 431,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/icml24-0104_fig1.webp",
+    "reference_image": "full-res/icml24-0104_fig1.webp",
     "reference_resolution": {
       "width": 971,
       "height": 500
@@ -4125,7 +4125,7 @@
       "svg_shape_elements": 113,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/neurips25-0027_fig1.jpg",
+    "reference_image": "full-res/neurips25-0027_fig1.jpg",
     "reference_resolution": {
       "width": 1010,
       "height": 351
@@ -4184,7 +4184,7 @@
       "svg_raster_delta": 0.0216,
       "visual_check": true
     },
-    "reference_image": "anh-lon/neurips23-0009_fig1.jpg",
+    "reference_image": "full-res/neurips23-0009_fig1.jpg",
     "reference_resolution": {
       "width": 1026,
       "height": 748
@@ -4236,7 +4236,7 @@
       "svg_shape_elements": 116,
       "svg_raster_delta": 0.0
     },
-    "reference_image": "anh-lon/neurips23-0080_fig2.webp",
+    "reference_image": "full-res/neurips23-0080_fig2.webp",
     "reference_resolution": {
       "width": 938,
       "height": 496
