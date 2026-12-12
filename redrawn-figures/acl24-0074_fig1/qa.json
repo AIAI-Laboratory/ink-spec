@@ -1,0 +1,200 @@
+{
+  "id": "acl24-0074_fig1",
+  "title": "emotion2vec: Self-Supervised Pre-Training for Speech Emotion Representation",
+  "paper_url": "https://aclanthology.org/2024.findings-acl.931/",
+  "sources": {
+    "reference_svg": "figgenie-references/ung-vien-dung-truc-tiep/acl24-0074_fig1.svg",
+    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/acl24-0074_fig1.webp",
+    "image_version": "print",
+    "style_template": "DiagramSkills/draw.py (mẫu dựng SVG bằng xml.etree)",
+    "paper_pdf": "không dùng — SVG vector trích từ PDF đã có sẵn"
+  },
+  "method": "Dựng lại toàn bộ phần tử vector của hình (khối, đường, mũi tên, chữ, ký hiệu) bằng phần tử SVG chỉnh sửa được; ảnh raster chỉ dùng cho vùng hình gốc vốn là ảnh.",
+  "checks": {
+    "draw_py_rerun": {
+      "ok": true,
+      "seconds": 1.02,
+      "renderer": "chrome",
+      "stdout": "wrote fig.svg, fig.pdf, fig.png (300 dpi) bằng chrome\n",
+      "stderr": ""
+    },
+    "pixel_same_conditions": {
+      "renderer": "Chrome headless",
+      "size": [
+        927,
+        421
+      ],
+      "device_scale": 2.0833,
+      "background": "white",
+      "fonts": "cùng chồng font (fonts.py) cho cả hai",
+      "same_size": true,
+      "differing_pixels": 6793,
+      "max_channel_diff": 229,
+      "diff_confined_to_corrections": true
+    },
+    "pixel_cross_check_rsvg": {
+      "differing_pixels": 5659,
+      "max_channel_diff": 230
+    },
+    "text_content": {
+      "identical": true,
+      "n_text_runs": 68,
+      "sample": [
+        "Student",
+        "Teacher",
+        "Feature",
+        "Extractor",
+        "Backbone",
+        "Network",
+        "Feature",
+        "Extractor",
+        "Backbone",
+        "Network",
+        "Frame",
+        "-",
+        "level",
+        "Loss",
+        "Utterance",
+        "-",
+        "level",
+        "Loss",
+        "EMA",
+        "Copy",
+        "😶",
+        "😄",
+        "😭",
+        "😡",
+        "😮",
+        "😱",
+        "😆",
+        "Utterance",
+        "Embedding",
+        "Unmasked",
+        "Embedding",
+        "Masked",
+        "Embedding",
+        "🔥",
+        "Trainable",
+        "❄",
+        "Frozen",
+        "//",
+        "//",
+        "Stop"
+      ],
+      "mismatches": []
+    },
+    "element_counts": {
+      "identical": true,
+      "counts": {
+        "svg": 1,
+        "style": 1,
+        "defs": 1,
+        "clipPath": 10,
+        "path": 160,
+        "mask": 11,
+        "g": 44,
+        "image": 18,
+        "use": 4,
+        "text": 68,
+        "tspan": 68
+      }
+    },
+    "colors": {
+      "identical": true,
+      "n": 12
+    },
+    "embedded_images": {
+      "identical": true,
+      "n": 18
+    },
+    "geometry_layer_order": {
+      "identical": true,
+      "n_elements": 386,
+      "first_mismatch": null,
+      "note": "So từng phần tử theo thứ tự chồng lớp: thẻ, path/toạ độ, transform, clip, màu, nét, chữ, điểm đầu/cuối mũi tên. Riêng font-family được so sau khi áp cùng chồng font."
+    },
+    "text_runs_vs_print": {
+      "n_checked": 68,
+      "n_suspect": 0,
+      "suspects": [],
+      "threshold": ">6% pixel lệch trong khung chữ (dung sai 2px)"
+    },
+    "vs_print_image_missing_regions": [],
+    "vs_print_image": {
+      "size": [
+        929,
+        421
+      ],
+      "missing_in_redraw_pct": 0.005,
+      "extra_in_redraw_pct": 0.002,
+      "strict_pct_pixels_diff_gt64": 2.998,
+      "tolerance": "2px, ngưỡng xám 60",
+      "lowres_embedded_images": [],
+      "note": "SVG tham chiếu render trong cùng điều kiện cho đúng các con số này (bản dựng trùng pixel với tham chiếu)."
+    }
+  },
+  "remaining_differences": [
+    "Khác SVG tham chiếu có chủ ý ở các mục trong corrections_vs_reference_svg (đã đối chiếu bản in).",
+    "Kiểm tra chéo rsvg-convert: {\"differing_pixels\": 5659, \"max_channel_diff\": 230}",
+    "Sai khác còn lại so với bản in: font nhúng trong PDF gốc không đi kèm SVG nên chữ được vẽ bằng font cùng loại (Times→Liberation Serif/Times New Roman, Arial→Liberation Sans, Calibri→Carlito, Cambria→Caladea, CM→Latin Modern); hình dáng nét chữ và khử răng cưa khác nhẹ, vị trí từng ký tự giữ nguyên theo PDF."
+  ],
+  "files": {
+    "diff_vs_reference_svg": "qa_diff_vs_reference_svg.png (đỏ = pixel khác; toàn xám nhạt = trùng khớp)",
+    "overlay_vs_print": "qa_overlay_vs_print.png (đen = trùng, xanh dương = chỉ có ở bản in, đỏ = chỉ có ở bản dựng)",
+    "compare_print": "qa_compare_print.png (trên: bản in; giữa: bản dựng; dưới: vùng lệch có dung sai)"
+  },
+  "checked_at": "2026-12-12T19:24:21",
+  "transpile": {
+    "corrections": [
+      {
+        "print_crop": "print_crop_1.png",
+        "box_print_px": [
+          343,
+          378,
+          473,
+          420
+        ],
+        "note": "Dạng sóng âm thanh (ảnh raster) không có trong SVG tham chiếu"
+      },
+      {
+        "print_crop": "print_crop_2.png",
+        "box_print_px": [
+          762,
+          382,
+          891,
+          414
+        ],
+        "note": "Dạng sóng âm thanh (ảnh raster) không có trong SVG tham chiếu"
+      }
+    ],
+    "n_labels": 68,
+    "n_colors": 12,
+    "n_fonts": 3,
+    "n_assets": 17,
+    "n_lines": 389
+  },
+  "corrections_vs_reference_svg": [
+    {
+      "print_crop": "print_crop_1.png",
+      "box_print_px": [
+        343,
+        378,
+        473,
+        420
+      ],
+      "note": "Dạng sóng âm thanh (ảnh raster) không có trong SVG tham chiếu"
+    },
+    {
+      "print_crop": "print_crop_2.png",
+      "box_print_px": [
+        762,
+        382,
+        891,
+        414
+      ],
+      "note": "Dạng sóng âm thanh (ảnh raster) không có trong SVG tham chiếu"
+    }
+  ],
+  "status": "VISUAL_MATCH",
+  "status_reason": "Bố cục, hình học, màu và thứ tự lớp trùng SVG tham chiếu; 2 chỗ đã sửa theo bản in vì SVG tham chiếu sai/thiếu (mã hoá font, ký hiệu, ảnh bị mất); so với bản in còn 0.01% pixel lệch sau dung sai 2px."
+}

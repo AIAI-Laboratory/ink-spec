@@ -1,0 +1,180 @@
+{
+  "id": "neurips25-0207_fig1",
+  "title": "Vgent: Graph-based Retrieval-Reasoning-Augmented Generation For Long Video Understanding",
+  "paper_url": "https://arxiv.org/abs/2510.14032",
+  "sources": {
+    "reference_svg": "figgenie-references/ung-vien-dung-truc-tiep/neurips25-0207_fig1.svg",
+    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/neurips25-0207_fig1.webp",
+    "image_version": "print",
+    "style_template": "DiagramSkills/draw.py (mẫu dựng SVG bằng xml.etree)",
+    "paper_pdf": "không dùng — SVG vector trích từ PDF đã có sẵn"
+  },
+  "method": "Dựng lại toàn bộ phần tử vector của hình (khối, đường, mũi tên, chữ, ký hiệu) bằng phần tử SVG chỉnh sửa được; ảnh raster chỉ dùng cho vùng hình gốc vốn là ảnh.",
+  "checks": {
+    "draw_py_rerun": {
+      "ok": true,
+      "seconds": 0.78,
+      "renderer": "chrome",
+      "stdout": "wrote fig.svg, fig.pdf, fig.png (300 dpi) bằng chrome\n",
+      "stderr": ""
+    },
+    "pixel_same_conditions": {
+      "renderer": "Chrome headless",
+      "size": [
+        825,
+        217
+      ],
+      "device_scale": 2.0833,
+      "background": "white",
+      "fonts": "cùng chồng font (fonts.py) cho cả hai",
+      "same_size": true,
+      "differing_pixels": 4648,
+      "max_channel_diff": 255,
+      "diff_confined_to_corrections": true
+    },
+    "pixel_cross_check_rsvg": {
+      "differing_pixels": 4388,
+      "max_channel_diff": 255
+    },
+    "text_content": {
+      "identical": true,
+      "n_text_runs": 48,
+      "sample": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "N",
+        "Clip1",
+        "Clip2",
+        "Clip3",
+        "Clip4",
+        "...",
+        "ClipN",
+        "Large Video Language Model",
+        "Query",
+        "Video Graph Construction",
+        "Reasoning",
+        "Filtered Video Clips",
+        "...",
+        "Graph",
+        "-",
+        "based Retrieval",
+        "Structured Refinement",
+        "Where was the plate before I putting a bread ",
+        "slice on it?",
+        "A. ",
+        "cabinet",
+        "B. refrigerator C. sink D. floor",
+        "Retrieval",
+        "-",
+        "Reasoning Augmented ",
+        "Generation",
+        "0",
+        "2",
+        "3",
+        "5",
+        "6",
+        "2",
+        "5",
+        "6",
+        "0",
+        "2"
+      ],
+      "mismatches": []
+    },
+    "element_counts": {
+      "identical": true,
+      "counts": {
+        "svg": 1,
+        "style": 1,
+        "defs": 1,
+        "clipPath": 15,
+        "path": 153,
+        "mask": 8,
+        "g": 45,
+        "image": 18,
+        "text": 48,
+        "tspan": 48,
+        "use": 3
+      }
+    },
+    "colors": {
+      "identical": true,
+      "n": 17
+    },
+    "embedded_images": {
+      "identical": true,
+      "n": 18
+    },
+    "geometry_layer_order": {
+      "identical": true,
+      "n_elements": 341,
+      "first_mismatch": null,
+      "note": "So từng phần tử theo thứ tự chồng lớp: thẻ, path/toạ độ, transform, clip, màu, nét, chữ, điểm đầu/cuối mũi tên. Riêng font-family được so sau khi áp cùng chồng font."
+    },
+    "text_runs_vs_print": {
+      "n_checked": 48,
+      "n_suspect": 0,
+      "suspects": [],
+      "threshold": ">6% pixel lệch trong khung chữ (dung sai 2px)"
+    },
+    "vs_print_image_missing_regions": [],
+    "vs_print_image": {
+      "size": [
+        827,
+        217
+      ],
+      "missing_in_redraw_pct": 0.047,
+      "extra_in_redraw_pct": 0.084,
+      "strict_pct_pixels_diff_gt64": 6.76,
+      "tolerance": "2px, ngưỡng xám 60",
+      "lowres_embedded_images": [],
+      "note": "SVG tham chiếu render trong cùng điều kiện cho đúng các con số này (bản dựng trùng pixel với tham chiếu)."
+    }
+  },
+  "remaining_differences": [
+    "Khác SVG tham chiếu có chủ ý ở các mục trong corrections_vs_reference_svg (đã đối chiếu bản in).",
+    "Kiểm tra chéo rsvg-convert: {\"differing_pixels\": 4388, \"max_channel_diff\": 255}",
+    "Sai khác còn lại so với bản in: font nhúng trong PDF gốc không đi kèm SVG nên chữ được vẽ bằng font cùng loại (Times→Liberation Serif/Times New Roman, Arial→Liberation Sans, Calibri→Carlito, Cambria→Caladea, CM→Latin Modern); hình dáng nét chữ và khử răng cưa khác nhẹ, vị trí từng ký tự giữ nguyên theo PDF."
+  ],
+  "files": {
+    "diff_vs_reference_svg": "qa_diff_vs_reference_svg.png (đỏ = pixel khác; toàn xám nhạt = trùng khớp)",
+    "overlay_vs_print": "qa_overlay_vs_print.png (đen = trùng, xanh dương = chỉ có ở bản in, đỏ = chỉ có ở bản dựng)",
+    "compare_print": "qa_compare_print.png (trên: bản in; giữa: bản dựng; dưới: vùng lệch có dung sai)"
+  },
+  "checked_at": "2026-12-12T19:25:06",
+  "transpile": {
+    "corrections": [
+      {
+        "print_crop": "print_crop_1.png",
+        "box_print_px": [
+          4,
+          14,
+          87,
+          71
+        ],
+        "note": "Biểu tượng video (ảnh raster) không có trong SVG tham chiếu"
+      }
+    ],
+    "n_labels": 48,
+    "n_colors": 17,
+    "n_fonts": 10,
+    "n_assets": 17,
+    "n_lines": 343
+  },
+  "corrections_vs_reference_svg": [
+    {
+      "print_crop": "print_crop_1.png",
+      "box_print_px": [
+        4,
+        14,
+        87,
+        71
+      ],
+      "note": "Biểu tượng video (ảnh raster) không có trong SVG tham chiếu"
+    }
+  ],
+  "status": "VISUAL_MATCH",
+  "status_reason": "Bố cục, hình học, màu và thứ tự lớp trùng SVG tham chiếu; 1 chỗ đã sửa theo bản in vì SVG tham chiếu sai/thiếu (mã hoá font, ký hiệu, ảnh bị mất); so với bản in còn 0.13% pixel lệch sau dung sai 2px."
+}

@@ -1,0 +1,639 @@
+{
+  "id": "aaai25-0005_fig1",
+  "title": "DF-MIA: A Distribution-Free Membership Inference Attack on Fine-Tuned Large Language Models",
+  "paper_url": "https://ojs.aaai.org/index.php/AAAI/article/view/32012",
+  "sources": {
+    "reference_svg": "figgenie-references/ung-vien-dung-truc-tiep/aaai25-0005_fig1.svg",
+    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/aaai25-0005_fig1.webp",
+    "image_version": "print",
+    "style_template": "DiagramSkills/draw.py (mẫu dựng SVG bằng xml.etree)",
+    "paper_pdf": "không dùng — SVG vector trích từ PDF đã có sẵn"
+  },
+  "method": "Dựng lại toàn bộ phần tử vector của hình (khối, đường, mũi tên, chữ, ký hiệu) bằng phần tử SVG chỉnh sửa được; ảnh raster chỉ dùng cho vùng hình gốc vốn là ảnh.",
+  "checks": {
+    "draw_py_rerun": {
+      "ok": true,
+      "seconds": 1.3,
+      "renderer": "chrome",
+      "stdout": "wrote fig.svg, fig.pdf, fig.png (300 dpi) bằng chrome\n",
+      "stderr": ""
+    },
+    "pixel_same_conditions": {
+      "renderer": "Chrome headless",
+      "size": [
+        996,
+        656
+      ],
+      "device_scale": 2.0833,
+      "background": "white",
+      "fonts": "cùng chồng font (fonts.py) cho cả hai",
+      "same_size": true,
+      "differing_pixels": 1907,
+      "max_channel_diff": 255,
+      "diff_confined_to_corrections": true
+    },
+    "pixel_cross_check_rsvg": {
+      "differing_pixels": 2054,
+      "max_channel_diff": 255
+    },
+    "text_content": {
+      "identical": true,
+      "n_text_runs": 184,
+      "sample": [
+        "Weight generation",
+        "𝑠",
+        "𝑜𝑓𝑡",
+        "𝑚𝑎𝑥",
+        "𝑃",
+        "<corrected>",
+        "𝑤",
+        "(",
+        "𝑥",
+        "<corrected>",
+        ")",
+        "𝑤",
+        "(",
+        "𝑥",
+        "<corrected>",
+        ")",
+        ".",
+        ".",
+        ".",
+        "Data augmentation",
+        "<corrected>",
+        "<corrected>",
+        "<corrected>",
+        "<corrected>",
+        "<corrected>",
+        "[",
+        "𝐴𝑢𝑔",
+        "𝑤",
+        "𝑥",
+        "<corrected>",
+        ",",
+        "𝑥",
+        "<corrected>",
+        ",",
+        "𝑚",
+        "]",
+        "Augmented Data",
+        "Sample ",
+        "𝑥",
+        "<corrected>"
+      ],
+      "mismatches": []
+    },
+    "element_counts": {
+      "identical": true,
+      "counts": {
+        "svg": 1,
+        "defs": 1,
+        "clipPath": 5,
+        "path": 100,
+        "mask": 5,
+        "g": 21,
+        "image": 10,
+        "text": 184,
+        "tspan": 184
+      }
+    },
+    "colors": {
+      "identical": true,
+      "n": 21
+    },
+    "embedded_images": {
+      "identical": true,
+      "n": 10
+    },
+    "geometry_layer_order": {
+      "identical": true,
+      "n_elements": 511,
+      "first_mismatch": null,
+      "note": "So từng phần tử theo thứ tự chồng lớp: thẻ, path/toạ độ, transform, clip, màu, nét, chữ, điểm đầu/cuối mũi tên. Riêng font-family được so sau khi áp cùng chồng font."
+    },
+    "text_runs_vs_print": {
+      "n_checked": 184,
+      "n_suspect": 5,
+      "suspects": [
+        {
+          "run": 26,
+          "label": "t0026",
+          "text": "[",
+          "mismatch": 0.243,
+          "box_print_px": [
+            451,
+            97,
+            461,
+            118
+          ]
+        },
+        {
+          "run": 21,
+          "label": "t0021",
+          "text": "⋃",
+          "mismatch": 0.13,
+          "box_print_px": [
+            431,
+            97,
+            446,
+            119
+          ]
+        },
+        {
+          "run": 23,
+          "label": "t0023",
+          "text": "=",
+          "mismatch": 0.118,
+          "box_print_px": [
+            436,
+            122,
+            445,
+            138
+          ]
+        },
+        {
+          "run": 36,
+          "label": "t0036",
+          "text": "]",
+          "mismatch": 0.077,
+          "box_print_px": [
+            573,
+            97,
+            581,
+            118
+          ]
+        },
+        {
+          "run": 24,
+          "label": "t0024",
+          "text": "1",
+          "mismatch": 0.069,
+          "box_print_px": [
+            444,
+            122,
+            453,
+            138
+          ]
+        }
+      ],
+      "threshold": ">6% pixel lệch trong khung chữ (dung sai 2px)"
+    },
+    "vs_print_image_missing_regions": [],
+    "vs_print_image": {
+      "size": [
+        997,
+        657
+      ],
+      "missing_in_redraw_pct": 0.085,
+      "extra_in_redraw_pct": 0.057,
+      "strict_pct_pixels_diff_gt64": 5.526,
+      "tolerance": "2px, ngưỡng xám 60",
+      "lowres_embedded_images": [],
+      "note": "SVG tham chiếu render trong cùng điều kiện cho đúng các con số này (bản dựng trùng pixel với tham chiếu)."
+    }
+  },
+  "remaining_differences": [
+    "Khác SVG tham chiếu có chủ ý ở các mục trong corrections_vs_reference_svg (đã đối chiếu bản in).",
+    "Kiểm tra chéo rsvg-convert: {\"differing_pixels\": 2054, \"max_channel_diff\": 255}",
+    "Sai khác còn lại so với bản in: font nhúng trong PDF gốc không đi kèm SVG nên chữ được vẽ bằng font cùng loại (Times→Liberation Serif/Times New Roman, Arial→Liberation Sans, Calibri→Carlito, Cambria→Caladea, CM→Latin Modern); hình dáng nét chữ và khử răng cưa khác nhẹ, vị trí từng ký tự giữ nguyên theo PDF."
+  ],
+  "files": {
+    "diff_vs_reference_svg": "qa_diff_vs_reference_svg.png (đỏ = pixel khác; toàn xám nhạt = trùng khớp)",
+    "overlay_vs_print": "qa_overlay_vs_print.png (đen = trùng, xanh dương = chỉ có ở bản in, đỏ = chỉ có ở bản dựng)",
+    "compare_print": "qa_compare_print.png (trên: bản in; giữa: bản dựng; dưới: vùng lệch có dung sai)"
+  },
+  "checked_at": "2026-12-12T19:24:05",
+  "transpile": {
+    "corrections": [
+      {
+        "label": "t0006",
+        "font": "CambriaMath7",
+        "reference": "!",
+        "corrected": "𝑖"
+      },
+      {
+        "label": "t0010",
+        "font": "CambriaMath6",
+        "reference": ")",
+        "corrected": "1"
+      },
+      {
+        "label": "t0015",
+        "font": "CambriaMath6",
+        "reference": "*",
+        "corrected": "𝑛"
+      },
+      {
+        "label": "t0021",
+        "font": "CambriaMath6",
+        "reference": "+",
+        "corrected": "⋃"
+      },
+      {
+        "label": "t0022",
+        "font": "CambriaMath7",
+        "reference": "!",
+        "corrected": "𝑖"
+      },
+      {
+        "label": "t0023",
+        "font": "CambriaMath7",
+        "reference": "\"",
+        "corrected": "="
+      },
+      {
+        "label": "t0024",
+        "font": "CambriaMath7",
+        "reference": "#",
+        "corrected": "1"
+      },
+      {
+        "label": "t0025",
+        "font": "CambriaMath7",
+        "reference": "$",
+        "corrected": "𝑛"
+      },
+      {
+        "label": "t0030",
+        "font": "CambriaMath7",
+        "reference": "!",
+        "corrected": "𝑖"
+      },
+      {
+        "label": "t0033",
+        "font": "CambriaMath7",
+        "reference": "!",
+        "corrected": "𝑖"
+      },
+      {
+        "label": "t0040",
+        "font": "CambriaMath2",
+        "reference": "!!",
+        "corrected": "11"
+      },
+      {
+        "label": "t0043",
+        "font": "CambriaMath2",
+        "reference": "!\"",
+        "corrected": "12"
+      },
+      {
+        "label": "t0046",
+        "font": "CambriaMath2",
+        "reference": "#$",
+        "corrected": "𝑛𝑡"
+      },
+      {
+        "label": "t0047",
+        "font": "CambriaMath2",
+        "reference": "%",
+        "corrected": "−"
+      },
+      {
+        "label": "t0048",
+        "font": "CambriaMath2",
+        "reference": "\"",
+        "corrected": "2"
+      },
+      {
+        "label": "t0054",
+        "font": "CambriaMath2",
+        "reference": "#$",
+        "corrected": "𝑛𝑡"
+      },
+      {
+        "label": "t0055",
+        "font": "CambriaMath2",
+        "reference": "%",
+        "corrected": "−"
+      },
+      {
+        "label": "t0056",
+        "font": "CambriaMath2",
+        "reference": "!",
+        "corrected": "1"
+      },
+      {
+        "label": "t0059",
+        "font": "CambriaMath2",
+        "reference": "#$",
+        "corrected": "𝑛𝑡"
+      },
+      {
+        "label": "t0083",
+        "font": "CambriaMath7",
+        "reference": "%#",
+        "corrected": "𝑗1"
+      },
+      {
+        "label": "t0086",
+        "font": "CambriaMath7",
+        "reference": "%&",
+        "corrected": "𝑗2"
+      },
+      {
+        "label": "t0099",
+        "font": "CambriaMath7",
+        "reference": "'(",
+        "corrected": "𝑘𝑡"
+      },
+      {
+        "label": "t0100",
+        "font": "CambriaMath7",
+        "reference": ")",
+        "corrected": "−"
+      },
+      {
+        "label": "t0101",
+        "font": "CambriaMath7",
+        "reference": "&",
+        "corrected": "2"
+      },
+      {
+        "label": "t0104",
+        "font": "CambriaMath7",
+        "reference": "'(",
+        "corrected": "𝑘𝑡"
+      },
+      {
+        "label": "t0105",
+        "font": "CambriaMath7",
+        "reference": ")",
+        "corrected": "−"
+      },
+      {
+        "label": "t0106",
+        "font": "CambriaMath7",
+        "reference": "#",
+        "corrected": "1"
+      },
+      {
+        "label": "t0109",
+        "font": "CambriaMath7",
+        "reference": "'(",
+        "corrected": "𝑘𝑡"
+      },
+      {
+        "label": "t0142",
+        "font": "CambriaMath6",
+        "reference": ")",
+        "corrected": "1"
+      },
+      {
+        "label": "t0148",
+        "font": "CambriaMath6",
+        "reference": "*",
+        "corrected": "𝑛"
+      },
+      {
+        "label": "t0162",
+        "font": "CambriaMath5",
+        "reference": "!\"",
+        "corrected": "𝑘𝑡"
+      },
+      {
+        "label": "t0163",
+        "font": "CambriaMath5",
+        "reference": "#",
+        "corrected": "−"
+      },
+      {
+        "label": "t0164",
+        "font": "CambriaMath5",
+        "reference": "$",
+        "corrected": "1"
+      },
+      {
+        "label": "t0172",
+        "font": "CambriaMath5",
+        "reference": "!\"",
+        "corrected": "𝑘𝑡"
+      },
+      {
+        "label": "t0184",
+        "font": "CambriaMath2",
+        "reference": "'()",
+        "corrected": "𝑟𝑎𝑤"
+      }
+    ],
+    "n_labels": 184,
+    "n_colors": 21,
+    "n_fonts": 20,
+    "n_assets": 10,
+    "n_lines": 510
+  },
+  "corrections_vs_reference_svg": [
+    {
+      "label": "t0006",
+      "font": "CambriaMath7",
+      "reference": "!",
+      "corrected": "𝑖"
+    },
+    {
+      "label": "t0010",
+      "font": "CambriaMath6",
+      "reference": ")",
+      "corrected": "1"
+    },
+    {
+      "label": "t0015",
+      "font": "CambriaMath6",
+      "reference": "*",
+      "corrected": "𝑛"
+    },
+    {
+      "label": "t0021",
+      "font": "CambriaMath6",
+      "reference": "+",
+      "corrected": "⋃"
+    },
+    {
+      "label": "t0022",
+      "font": "CambriaMath7",
+      "reference": "!",
+      "corrected": "𝑖"
+    },
+    {
+      "label": "t0023",
+      "font": "CambriaMath7",
+      "reference": "\"",
+      "corrected": "="
+    },
+    {
+      "label": "t0024",
+      "font": "CambriaMath7",
+      "reference": "#",
+      "corrected": "1"
+    },
+    {
+      "label": "t0025",
+      "font": "CambriaMath7",
+      "reference": "$",
+      "corrected": "𝑛"
+    },
+    {
+      "label": "t0030",
+      "font": "CambriaMath7",
+      "reference": "!",
+      "corrected": "𝑖"
+    },
+    {
+      "label": "t0033",
+      "font": "CambriaMath7",
+      "reference": "!",
+      "corrected": "𝑖"
+    },
+    {
+      "label": "t0040",
+      "font": "CambriaMath2",
+      "reference": "!!",
+      "corrected": "11"
+    },
+    {
+      "label": "t0043",
+      "font": "CambriaMath2",
+      "reference": "!\"",
+      "corrected": "12"
+    },
+    {
+      "label": "t0046",
+      "font": "CambriaMath2",
+      "reference": "#$",
+      "corrected": "𝑛𝑡"
+    },
+    {
+      "label": "t0047",
+      "font": "CambriaMath2",
+      "reference": "%",
+      "corrected": "−"
+    },
+    {
+      "label": "t0048",
+      "font": "CambriaMath2",
+      "reference": "\"",
+      "corrected": "2"
+    },
+    {
+      "label": "t0054",
+      "font": "CambriaMath2",
+      "reference": "#$",
+      "corrected": "𝑛𝑡"
+    },
+    {
+      "label": "t0055",
+      "font": "CambriaMath2",
+      "reference": "%",
+      "corrected": "−"
+    },
+    {
+      "label": "t0056",
+      "font": "CambriaMath2",
+      "reference": "!",
+      "corrected": "1"
+    },
+    {
+      "label": "t0059",
+      "font": "CambriaMath2",
+      "reference": "#$",
+      "corrected": "𝑛𝑡"
+    },
+    {
+      "label": "t0083",
+      "font": "CambriaMath7",
+      "reference": "%#",
+      "corrected": "𝑗1"
+    },
+    {
+      "label": "t0086",
+      "font": "CambriaMath7",
+      "reference": "%&",
+      "corrected": "𝑗2"
+    },
+    {
+      "label": "t0099",
+      "font": "CambriaMath7",
+      "reference": "'(",
+      "corrected": "𝑘𝑡"
+    },
+    {
+      "label": "t0100",
+      "font": "CambriaMath7",
+      "reference": ")",
+      "corrected": "−"
+    },
+    {
+      "label": "t0101",
+      "font": "CambriaMath7",
+      "reference": "&",
+      "corrected": "2"
+    },
+    {
+      "label": "t0104",
+      "font": "CambriaMath7",
+      "reference": "'(",
+      "corrected": "𝑘𝑡"
+    },
+    {
+      "label": "t0105",
+      "font": "CambriaMath7",
+      "reference": ")",
+      "corrected": "−"
+    },
+    {
+      "label": "t0106",
+      "font": "CambriaMath7",
+      "reference": "#",
+      "corrected": "1"
+    },
+    {
+      "label": "t0109",
+      "font": "CambriaMath7",
+      "reference": "'(",
+      "corrected": "𝑘𝑡"
+    },
+    {
+      "label": "t0142",
+      "font": "CambriaMath6",
+      "reference": ")",
+      "corrected": "1"
+    },
+    {
+      "label": "t0148",
+      "font": "CambriaMath6",
+      "reference": "*",
+      "corrected": "𝑛"
+    },
+    {
+      "label": "t0162",
+      "font": "CambriaMath5",
+      "reference": "!\"",
+      "corrected": "𝑘𝑡"
+    },
+    {
+      "label": "t0163",
+      "font": "CambriaMath5",
+      "reference": "#",
+      "corrected": "−"
+    },
+    {
+      "label": "t0164",
+      "font": "CambriaMath5",
+      "reference": "$",
+      "corrected": "1"
+    },
+    {
+      "label": "t0172",
+      "font": "CambriaMath5",
+      "reference": "!\"",
+      "corrected": "𝑘𝑡"
+    },
+    {
+      "label": "t0184",
+      "font": "CambriaMath2",
+      "reference": "'()",
+      "corrected": "𝑟𝑎𝑤"
+    }
+  ],
+  "status": "VISUAL_MATCH",
+  "status_reason": "Bố cục, hình học, màu và thứ tự lớp trùng SVG tham chiếu; 35 chỗ đã sửa theo bản in vì SVG tham chiếu sai/thiếu (mã hoá font, ký hiệu, ảnh bị mất); so với bản in còn 0.14% pixel lệch sau dung sai 2px."
+}

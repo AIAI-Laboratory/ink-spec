@@ -1,0 +1,36 @@
+{
+ "labels": {
+  "t0002": "θ",
+  "t0005": "θ",
+  "t0021": "θ",
+  "t0067": "θ",
+  "t0106": "θ",
+  "t0128": "θ",
+  "t0013": "∼",
+  "t0019": "∼",
+  "t0029": "∼",
+  "t0126": "∼",
+  "t0104": "∥",
+  "t0087": "∪",
+  "t0085": "′",
+  "t0074": "ℒ",
+  "t0094": "𝒟",
+  "t0024": "ϕ",
+  "t0116": "⋅",
+  "t0121": "⋅"
+ },
+ "add_texts": [
+  {
+   "text": "∼ 𝒯",
+   "x_print": 114,
+   "y_print": 322,
+   "size_print": 15,
+   "anchor": "start",
+   "family": "'Latin Modern Roman', 'CMU Serif', serif",
+   "note": "'∼ 𝒯' sau t1, t2 có trong bản in nhưng không có trong SVG tham chiếu"
+  }
+ ],
+ "notes": [
+  "Ký hiệu toán (font Computer Modern mất bảng mã): θ, ∼, ∥, ∪, ′, ℒ, 𝒟 bị ghi thành ✓ ⇠ k [ 0 L D; đã sửa theo bản in."
+ ]
+}

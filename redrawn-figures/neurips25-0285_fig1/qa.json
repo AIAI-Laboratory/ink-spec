@@ -1,0 +1,842 @@
+{
+  "id": "neurips25-0285_fig1",
+  "title": "Wavy Transformer",
+  "paper_url": "https://arxiv.org/abs/2508.12787",
+  "sources": {
+    "reference_svg": "figgenie-references/ung-vien-dung-truc-tiep/neurips25-0285_fig1.svg",
+    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/neurips25-0285_fig1.webp",
+    "image_version": "print",
+    "style_template": "DiagramSkills/draw.py (mẫu dựng SVG bằng xml.etree)",
+    "paper_pdf": "không dùng — SVG vector trích từ PDF đã có sẵn"
+  },
+  "method": "Dựng lại toàn bộ phần tử vector của hình (khối, đường, mũi tên, chữ, ký hiệu) bằng phần tử SVG chỉnh sửa được; ảnh raster chỉ dùng cho vùng hình gốc vốn là ảnh.",
+  "checks": {
+    "draw_py_rerun": {
+      "ok": true,
+      "seconds": 0.89,
+      "renderer": "chrome",
+      "stdout": "wrote fig.svg, fig.pdf, fig.png (300 dpi) bằng chrome\n",
+      "stderr": ""
+    },
+    "pixel_same_conditions": {
+      "renderer": "Chrome headless",
+      "size": [
+        585,
+        467
+      ],
+      "device_scale": 2.0833,
+      "background": "white",
+      "fonts": "cùng chồng font (fonts.py) cho cả hai",
+      "same_size": true,
+      "differing_pixels": 3657,
+      "max_channel_diff": 255,
+      "diff_confined_to_corrections": true
+    },
+    "pixel_cross_check_rsvg": {
+      "differing_pixels": 4078,
+      "max_channel_diff": 255
+    },
+    "text_content": {
+      "identical": true,
+      "n_text_runs": 168,
+      "sample": [
+        "Multi",
+        "-",
+        "Head",
+        "Attention",
+        "Layer ",
+        "Normalization",
+        "Feed",
+        "Forward",
+        "Layer ",
+        "Normalization",
+        "Add",
+        "Add",
+        "<latexit sha1_base64=\"OE1Bho1AEMEVAgACAvdO9Bt/QFg=\">AAACg3ichVHLSsNAFD3GV62PVt0IggRLRVHKtPhCEAQ3LtVarVQtSZzWYJqEZFqsxZ0rf8CFKwURdal/4MYfcNFPEJcKblx4mwZFRb0hM+eeuefOmRnVNnRXMFZtkBqbmltaA23B9o7OrlC4u2fVtYqOxlOaZVhOWlVcbugmTwldGDxtO1wpqAZfU3fna+trJe64umWuiLLNNwtK3tRzuqYIorLhgeHKhuB7Qs3J6YMtY0z+SNcpHcmGIyzGvJB/grgPIvBj0QpfYAPbsKChiAI4TAjCBhS49GUQB4NN3CYqxDmEdG+d4wBB0hapilOFQuwujXnKMj5rUl7r6XpqjXYx6HdIKSPKHtgle2b37Jo9srdfe1W8HjUvZZrVupbb2dBRX/L1X1WBZoGdT9WfngVymPa86uTd9pjaKbS6vrR//JycWY5WhtgZeyL/p6zK7ugEZulFO1/iyycI0gPEv1/3T7CaiMUnYxNL45G5hP8UAfRjEMN031OYwwIWkaJ9D3GFG9xKzdKolJDG66VSg6/pxZeQZt8BDwiUsg==</latexit>",
+        "(",
+        "X",
+        "l",
+        ",",
+        "Y",
+        "l",
+        ")",
+        "<latexit sha1_base64=\"jvhhT0GNwbNHlIYReRGFG4q2BNc=\">AAACi3ichVG7SgNBFD2u7/hI1EawCQZFUcJsfCIWggiWvqIRH2F3ncTFze6yOwnqkh8QewsrBRGxs9XOxh+wyCeIZQQbC282i6Ki3mFmzpy5586ZGdU2dFcwVqqRauvqGxqbmkMtrW3t4UhH56pr5R2NJzXLsJyUqrjc0E2eFLoweMp2uJJTDb6m7s1W9tcK3HF1y1wRBzbfyilZU8/omiKISkf6B7xNwfeFmommitueMSQXh6Mf1HpADaYjMRZnfkR/AjkAMQSxYEUusYkdWNCQRw4cJgRhAwpcahuQwWATtwWPOIeQ7u9zFBEibZ6yOGUoxO7RmKXVRsCatK7UdH21RqcY1B1SRtHHHtkVK7MHds2e2NuvtTy/RsXLAc1qVcvtdPioe/n1X1WOZoHdT9WfngUymPS96uTd9pnKLbSqvnB4Ul6eWurz+tk5eyb/Z6zE7ukGZuFFu1jkS6cI0QfI35/7J1hNxOXx+NjiaGwmEXxFE3rQiwF67wnMYB4LSNK5x7jBLe6kNmlEmpKmq6lSTaDpwpeQ5t4B7WyXqg==</latexit>",
+        "(",
+        "X",
+        "l",
+        "+1",
+        ",",
+        "Y",
+        "l",
+        "+1",
+        ")",
+        "Feed",
+        "-",
+        "Forward",
+        "<latexit sha1_base64=\"gX82OsVnl0eyymven2vwKXNF7BA=\">AAADA3ichZHPS9xAFMdfUtvatNa1Xgpehi4WtbJMttpKoSAVpCfxR9ddMLokcXZ3cPKDZHbBhhx78R/wIBRakFK8iVdPvfQf6ME/QTwqeOmhL9nYGsX6QjLvfd/7vLyZsXzBQ0npkaLe6bl7737vA+3ho77H/YWBJ8uh1w5sVrE94QU1ywyZ4C6rSC4Fq/kBMx1LsKq1MZPkqx0WhNxzP8hNn606ZtPlDW6bEqV64TNBi4zAIbOzc/GI4ZiyZTWiWrwmRrW3xPBb3HjHmyKXIcY4uYircV0nL/6Genw5aWFyzZCen/QIRvNYWSM5MM+VU65eKNISTY1cd/TMKUJm817hGxiwDh7Y0AYHGLgg0RdgQojPCuhAwUdtFSLUAvR4mmcQg4ZsG6sYVpiobuC3idFKproYJz3DlLbxLwLfAEkCw/QX/U5P6U+6R4/p7xt7RWmPZJZNXK0uy/x6/9bTpfNbKQdXCa1/1H9nltCAqXRWjrP7qZLswu7ynY/bp0tvFoej5/QrPcH5v9Aj+gN34HbO7N0FtrgDGl6AfvW4rzvL5ZL+qjS5MFGcLmdX0QtD8AxG8LxfwzS8h3mogK30KGPKS2VC/aTuqfvqQbdUVTJmEHKmHv4BqLXBYw==</latexit>",
+        "FFN(",
+        "X",
+        "l",
+        ")=",
+        "<corrected>",
+        "<corrected>"
+      ],
+      "mismatches": []
+    },
+    "element_counts": {
+      "identical": true,
+      "counts": {
+        "svg": 1,
+        "style": 1,
+        "defs": 1,
+        "clipPath": 12,
+        "path": 54,
+        "g": 12,
+        "text": 168,
+        "tspan": 168
+      }
+    },
+    "colors": {
+      "identical": true,
+      "n": 9
+    },
+    "embedded_images": {
+      "identical": true,
+      "n": 0
+    },
+    "geometry_layer_order": {
+      "identical": true,
+      "n_elements": 417,
+      "first_mismatch": null,
+      "note": "So từng phần tử theo thứ tự chồng lớp: thẻ, path/toạ độ, transform, clip, màu, nét, chữ, điểm đầu/cuối mũi tên. Riêng font-family được so sau khi áp cùng chồng font."
+    },
+    "text_runs_vs_print": {
+      "n_checked": 168,
+      "n_suspect": 10,
+      "suspects": [
+        {
+          "run": 153,
+          "label": "t0153",
+          "text": "j",
+          "mismatch": 0.198,
+          "box_print_px": [
+            282,
+            274,
+            294,
+            295
+          ]
+        },
+        {
+          "run": 119,
+          "label": "t0119",
+          "text": "j",
+          "mismatch": 0.167,
+          "box_print_px": [
+            282,
+            215,
+            294,
+            237
+          ]
+        },
+        {
+          "run": 74,
+          "label": "t0074",
+          "text": ")",
+          "mismatch": 0.109,
+          "box_print_px": [
+            462,
+            95,
+            482,
+            159
+          ]
+        },
+        {
+          "run": 75,
+          "label": "t0075",
+          "text": "Y",
+          "mismatch": 0.079,
+          "box_print_px": [
+            474,
+            112,
+            493,
+            142
+          ]
+        },
+        {
+          "run": 152,
+          "label": "t0152",
+          "text": ")",
+          "mismatch": 0.071,
+          "box_print_px": [
+            276,
+            249,
+            296,
+            312
+          ]
+        },
+        {
+          "run": 49,
+          "label": "t0049",
+          "text": ")",
+          "mismatch": 0.068,
+          "box_print_px": [
+            456,
+            56,
+            476,
+            120
+          ]
+        },
+        {
+          "run": 140,
+          "label": "t0140",
+          "text": "γ",
+          "mismatch": 0.067,
+          "box_print_px": [
+            426,
+            201,
+            437,
+            232
+          ]
+        },
+        {
+          "run": 118,
+          "label": "t0118",
+          "text": ")",
+          "mismatch": 0.066,
+          "box_print_px": [
+            276,
+            190,
+            295,
+            254
+          ]
+        },
+        {
+          "run": 114,
+          "label": "t0114",
+          "text": "(",
+          "mismatch": 0.062,
+          "box_print_px": [
+            250,
+            190,
+            269,
+            254
+          ]
+        },
+        {
+          "run": 167,
+          "label": "t0167",
+          "text": "γ",
+          "mismatch": 0.061,
+          "box_print_px": [
+            426,
+            260,
+            437,
+            290
+          ]
+        }
+      ],
+      "threshold": ">6% pixel lệch trong khung chữ (dung sai 2px)"
+    },
+    "vs_print_image_missing_regions": [],
+    "vs_print_image": {
+      "size": [
+        586,
+        467
+      ],
+      "missing_in_redraw_pct": 0.15,
+      "extra_in_redraw_pct": 0.164,
+      "strict_pct_pixels_diff_gt64": 7.958,
+      "tolerance": "2px, ngưỡng xám 60",
+      "lowres_embedded_images": [],
+      "note": "SVG tham chiếu render trong cùng điều kiện cho đúng các con số này (bản dựng trùng pixel với tham chiếu)."
+    }
+  },
+  "remaining_differences": [
+    "Khác SVG tham chiếu có chủ ý ở các mục trong corrections_vs_reference_svg (đã đối chiếu bản in).",
+    "Kiểm tra chéo rsvg-convert: {\"differing_pixels\": 4078, \"max_channel_diff\": 255}",
+    "Sai khác còn lại so với bản in: font nhúng trong PDF gốc không đi kèm SVG nên chữ được vẽ bằng font cùng loại (Times→Liberation Serif/Times New Roman, Arial→Liberation Sans, Calibri→Carlito, Cambria→Caladea, CM→Latin Modern); hình dáng nét chữ và khử răng cưa khác nhẹ, vị trí từng ký tự giữ nguyên theo PDF."
+  ],
+  "files": {
+    "diff_vs_reference_svg": "qa_diff_vs_reference_svg.png (đỏ = pixel khác; toàn xám nhạt = trùng khớp)",
+    "overlay_vs_print": "qa_overlay_vs_print.png (đen = trùng, xanh dương = chỉ có ở bản in, đỏ = chỉ có ở bản dựng)",
+    "compare_print": "qa_compare_print.png (trên: bản in; giữa: bản dựng; dưới: vùng lệch có dung sai)"
+  },
+  "checked_at": "2026-12-12T19:25:11",
+  "transpile": {
+    "corrections": [
+      {
+        "label": "t0039",
+        "font": "Computer Modern",
+        "reference": "ω",
+        "corrected": "ϕ"
+      },
+      {
+        "label": "t0040",
+        "font": "Computer Modern",
+        "reference": "�",
+        "corrected": "("
+      },
+      {
+        "label": "t0040",
+        "attribute": "font-size",
+        "value": "230%",
+        "note": "thuộc tính chữ chỉnh theo bản in"
+      },
+      {
+        "label": "t0040",
+        "attribute": "dy",
+        "value": "0.72em",
+        "note": "thuộc tính chữ chỉnh theo bản in"
+      },
+      {
+        "label": "t0047",
+        "font": "Computer Modern",
+        "reference": "→",
+        "corrected": "⊤"
+      },
+      {
+        "label": "t0049",
+        "font": "Computer Modern",
+        "reference": "�",
+        "corrected": ")"
+      },
+      {
+        "label": "t0049",
+        "attribute": "font-size",
+        "value": "230%",
+        "note": "thuộc tính chữ chỉnh theo bản in"
+      },
+      {
+        "label": "t0049",
+        "attribute": "dy",
+        "value": "0.72em",
+        "note": "thuộc tính chữ chỉnh theo bản in"
+      },
+      {
+        "label": "t0054",
+        "font": "Computer Modern",
+        "reference": "→",
+        "corrected": "⊤"
+      },
+      {
+        "label": "t0063",
+        "font": "Computer Modern",
+        "reference": "ω",
+        "corrected": "ϕ"
+      },
+      {
+        "label": "t0064",
+        "font": "Computer Modern",
+        "reference": "→",
+        "corrected": "′"
+      },
+      {
+        "label": "t0065",
+        "font": "Computer Modern",
+        "reference": "�",
+        "corrected": "("
+      },
+      {
+        "label": "t0065",
+        "attribute": "font-size",
+        "value": "230%",
+        "note": "thuộc tính chữ chỉnh theo bản in"
+      },
+      {
+        "label": "t0065",
+        "attribute": "dy",
+        "value": "0.72em",
+        "note": "thuộc tính chữ chỉnh theo bản in"
+      },
+      {
+        "label": "t0072",
+        "font": "Computer Modern",
+        "reference": "→",
+        "corrected": "⊤"
+      },
+      {
+        "label": "t0074",
+        "font": "Computer Modern",
+        "reference": "�",
+        "corrected": ")"
+      },
+      {
+        "label": "t0074",
+        "attribute": "font-size",
+        "value": "230%",
+        "note": "thuộc tính chữ chỉnh theo bản in"
+      },
+      {
+        "label": "t0074",
+        "attribute": "dy",
+        "value": "0.72em",
+        "note": "thuộc tính chữ chỉnh theo bản in"
+      },
+      {
+        "label": "t0087",
+        "font": "Computer Modern",
+        "reference": "ω",
+        "corrected": "τ"
+      },
+      {
+        "label": "t0090",
+        "font": "Computer Modern",
+        "reference": "→",
+        "corrected": "−"
+      },
+      {
+        "label": "t0103",
+        "font": "Computer Modern",
+        "reference": "ω",
+        "corrected": "τ"
+      },
+      {
+        "label": "t0114",
+        "font": "Computer Modern",
+        "reference": "�",
+        "corrected": "("
+      },
+      {
+        "label": "t0114",
+        "attribute": "font-size",
+        "value": "230%",
+        "note": "thuộc tính chữ chỉnh theo bản in"
+      },
+      {
+        "label": "t0114",
+        "attribute": "dy",
+        "value": "0.72em",
+        "note": "thuộc tính chữ chỉnh theo bản in"
+      },
+      {
+        "label": "t0118",
+        "font": "Computer Modern",
+        "reference": "�",
+        "corrected": ")"
+      },
+      {
+        "label": "t0118",
+        "attribute": "font-size",
+        "value": "230%",
+        "note": "thuộc tính chữ chỉnh theo bản in"
+      },
+      {
+        "label": "t0118",
+        "attribute": "dy",
+        "value": "0.72em",
+        "note": "thuộc tính chữ chỉnh theo bản in"
+      },
+      {
+        "label": "t0124",
+        "font": "Computer Modern",
+        "reference": "→",
+        "corrected": "−"
+      },
+      {
+        "label": "t0131",
+        "font": "Computer Modern",
+        "reference": "�",
+        "corrected": "√"
+      },
+      {
+        "label": "t0131",
+        "attribute": "font-size",
+        "value": "210%",
+        "note": "thuộc tính chữ chỉnh theo bản in"
+      },
+      {
+        "label": "t0131",
+        "attribute": "dy",
+        "value": "0.78em",
+        "note": "thuộc tính chữ chỉnh theo bản in"
+      },
+      {
+        "label": "t0132",
+        "font": "Computer Modern",
+        "reference": "ω",
+        "corrected": "σ"
+      },
+      {
+        "label": "t0139",
+        "font": "Computer Modern",
+        "reference": "ε",
+        "corrected": "ϵ"
+      },
+      {
+        "label": "t0140",
+        "font": "Computer Modern",
+        "reference": "ϑ",
+        "corrected": "γ"
+      },
+      {
+        "label": "t0143",
+        "font": "Computer Modern",
+        "reference": "ϖ",
+        "corrected": "β"
+      },
+      {
+        "label": "t0148",
+        "font": "Computer Modern",
+        "reference": "�",
+        "corrected": "("
+      },
+      {
+        "label": "t0148",
+        "attribute": "font-size",
+        "value": "230%",
+        "note": "thuộc tính chữ chỉnh theo bản in"
+      },
+      {
+        "label": "t0148",
+        "attribute": "dy",
+        "value": "0.72em",
+        "note": "thuộc tính chữ chỉnh theo bản in"
+      },
+      {
+        "label": "t0152",
+        "font": "Computer Modern",
+        "reference": "�",
+        "corrected": ")"
+      },
+      {
+        "label": "t0152",
+        "attribute": "font-size",
+        "value": "230%",
+        "note": "thuộc tính chữ chỉnh theo bản in"
+      },
+      {
+        "label": "t0152",
+        "attribute": "dy",
+        "value": "0.72em",
+        "note": "thuộc tính chữ chỉnh theo bản in"
+      },
+      {
+        "label": "t0158",
+        "font": "Computer Modern",
+        "reference": "�",
+        "corrected": "√"
+      },
+      {
+        "label": "t0158",
+        "attribute": "font-size",
+        "value": "210%",
+        "note": "thuộc tính chữ chỉnh theo bản in"
+      },
+      {
+        "label": "t0158",
+        "attribute": "dy",
+        "value": "0.78em",
+        "note": "thuộc tính chữ chỉnh theo bản in"
+      },
+      {
+        "label": "t0159",
+        "font": "Computer Modern",
+        "reference": "ω",
+        "corrected": "σ"
+      },
+      {
+        "label": "t0166",
+        "font": "Computer Modern",
+        "reference": "ε",
+        "corrected": "ϵ"
+      },
+      {
+        "label": "t0167",
+        "font": "Computer Modern",
+        "reference": "ϑ",
+        "corrected": "γ"
+      }
+    ],
+    "n_labels": 168,
+    "n_colors": 9,
+    "n_fonts": 9,
+    "n_assets": 0,
+    "n_lines": 416
+  },
+  "corrections_vs_reference_svg": [
+    {
+      "label": "t0039",
+      "font": "Computer Modern",
+      "reference": "ω",
+      "corrected": "ϕ"
+    },
+    {
+      "label": "t0040",
+      "font": "Computer Modern",
+      "reference": "�",
+      "corrected": "("
+    },
+    {
+      "label": "t0040",
+      "attribute": "font-size",
+      "value": "230%",
+      "note": "thuộc tính chữ chỉnh theo bản in"
+    },
+    {
+      "label": "t0040",
+      "attribute": "dy",
+      "value": "0.72em",
+      "note": "thuộc tính chữ chỉnh theo bản in"
+    },
+    {
+      "label": "t0047",
+      "font": "Computer Modern",
+      "reference": "→",
+      "corrected": "⊤"
+    },
+    {
+      "label": "t0049",
+      "font": "Computer Modern",
+      "reference": "�",
+      "corrected": ")"
+    },
+    {
+      "label": "t0049",
+      "attribute": "font-size",
+      "value": "230%",
+      "note": "thuộc tính chữ chỉnh theo bản in"
+    },
+    {
+      "label": "t0049",
+      "attribute": "dy",
+      "value": "0.72em",
+      "note": "thuộc tính chữ chỉnh theo bản in"
+    },
+    {
+      "label": "t0054",
+      "font": "Computer Modern",
+      "reference": "→",
+      "corrected": "⊤"
+    },
+    {
+      "label": "t0063",
+      "font": "Computer Modern",
+      "reference": "ω",
+      "corrected": "ϕ"
+    },
+    {
+      "label": "t0064",
+      "font": "Computer Modern",
+      "reference": "→",
+      "corrected": "′"
+    },
+    {
+      "label": "t0065",
+      "font": "Computer Modern",
+      "reference": "�",
+      "corrected": "("
+    },
+    {
+      "label": "t0065",
+      "attribute": "font-size",
+      "value": "230%",
+      "note": "thuộc tính chữ chỉnh theo bản in"
+    },
+    {
+      "label": "t0065",
+      "attribute": "dy",
+      "value": "0.72em",
+      "note": "thuộc tính chữ chỉnh theo bản in"
+    },
+    {
+      "label": "t0072",
+      "font": "Computer Modern",
+      "reference": "→",
+      "corrected": "⊤"
+    },
+    {
+      "label": "t0074",
+      "font": "Computer Modern",
+      "reference": "�",
+      "corrected": ")"
+    },
+    {
+      "label": "t0074",
+      "attribute": "font-size",
+      "value": "230%",
+      "note": "thuộc tính chữ chỉnh theo bản in"
+    },
+    {
+      "label": "t0074",
+      "attribute": "dy",
+      "value": "0.72em",
+      "note": "thuộc tính chữ chỉnh theo bản in"
+    },
+    {
+      "label": "t0087",
+      "font": "Computer Modern",
+      "reference": "ω",
+      "corrected": "τ"
+    },
+    {
+      "label": "t0090",
+      "font": "Computer Modern",
+      "reference": "→",
+      "corrected": "−"
+    },
+    {
+      "label": "t0103",
+      "font": "Computer Modern",
+      "reference": "ω",
+      "corrected": "τ"
+    },
+    {
+      "label": "t0114",
+      "font": "Computer Modern",
+      "reference": "�",
+      "corrected": "("
+    },
+    {
+      "label": "t0114",
+      "attribute": "font-size",
+      "value": "230%",
+      "note": "thuộc tính chữ chỉnh theo bản in"
+    },
+    {
+      "label": "t0114",
+      "attribute": "dy",
+      "value": "0.72em",
+      "note": "thuộc tính chữ chỉnh theo bản in"
+    },
+    {
+      "label": "t0118",
+      "font": "Computer Modern",
+      "reference": "�",
+      "corrected": ")"
+    },
+    {
+      "label": "t0118",
+      "attribute": "font-size",
+      "value": "230%",
+      "note": "thuộc tính chữ chỉnh theo bản in"
+    },
+    {
+      "label": "t0118",
+      "attribute": "dy",
+      "value": "0.72em",
+      "note": "thuộc tính chữ chỉnh theo bản in"
+    },
+    {
+      "label": "t0124",
+      "font": "Computer Modern",
+      "reference": "→",
+      "corrected": "−"
+    },
+    {
+      "label": "t0131",
+      "font": "Computer Modern",
+      "reference": "�",
+      "corrected": "√"
+    },
+    {
+      "label": "t0131",
+      "attribute": "font-size",
+      "value": "210%",
+      "note": "thuộc tính chữ chỉnh theo bản in"
+    },
+    {
+      "label": "t0131",
+      "attribute": "dy",
+      "value": "0.78em",
+      "note": "thuộc tính chữ chỉnh theo bản in"
+    },
+    {
+      "label": "t0132",
+      "font": "Computer Modern",
+      "reference": "ω",
+      "corrected": "σ"
+    },
+    {
+      "label": "t0139",
+      "font": "Computer Modern",
+      "reference": "ε",
+      "corrected": "ϵ"
+    },
+    {
+      "label": "t0140",
+      "font": "Computer Modern",
+      "reference": "ϑ",
+      "corrected": "γ"
+    },
+    {
+      "label": "t0143",
+      "font": "Computer Modern",
+      "reference": "ϖ",
+      "corrected": "β"
+    },
+    {
+      "label": "t0148",
+      "font": "Computer Modern",
+      "reference": "�",
+      "corrected": "("
+    },
+    {
+      "label": "t0148",
+      "attribute": "font-size",
+      "value": "230%",
+      "note": "thuộc tính chữ chỉnh theo bản in"
+    },
+    {
+      "label": "t0148",
+      "attribute": "dy",
+      "value": "0.72em",
+      "note": "thuộc tính chữ chỉnh theo bản in"
+    },
+    {
+      "label": "t0152",
+      "font": "Computer Modern",
+      "reference": "�",
+      "corrected": ")"
+    },
+    {
+      "label": "t0152",
+      "attribute": "font-size",
+      "value": "230%",
+      "note": "thuộc tính chữ chỉnh theo bản in"
+    },
+    {
+      "label": "t0152",
+      "attribute": "dy",
+      "value": "0.72em",
+      "note": "thuộc tính chữ chỉnh theo bản in"
+    },
+    {
+      "label": "t0158",
+      "font": "Computer Modern",
+      "reference": "�",
+      "corrected": "√"
+    },
+    {
+      "label": "t0158",
+      "attribute": "font-size",
+      "value": "210%",
+      "note": "thuộc tính chữ chỉnh theo bản in"
+    },
+    {
+      "label": "t0158",
+      "attribute": "dy",
+      "value": "0.78em",
+      "note": "thuộc tính chữ chỉnh theo bản in"
+    },
+    {
+      "label": "t0159",
+      "font": "Computer Modern",
+      "reference": "ω",
+      "corrected": "σ"
+    },
+    {
+      "label": "t0166",
+      "font": "Computer Modern",
+      "reference": "ε",
+      "corrected": "ϵ"
+    },
+    {
+      "label": "t0167",
+      "font": "Computer Modern",
+      "reference": "ϑ",
+      "corrected": "γ"
+    }
+  ],
+  "status": "VISUAL_MATCH",
+  "status_reason": "Bố cục, hình học, màu và thứ tự lớp trùng SVG tham chiếu; 47 chỗ đã sửa theo bản in vì SVG tham chiếu sai/thiếu (mã hoá font, ký hiệu, ảnh bị mất); so với bản in còn 0.31% pixel lệch sau dung sai 2px."
+}

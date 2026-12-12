@@ -1,0 +1,84 @@
+{
+  "id": "acl23-0069_fig1",
+  "title": "Denoising Enhanced Distantly Supervised Ultrafine Entity Typing",
+  "paper_url": "https://aclanthology.org/2023.findings-acl.626/",
+  "sources": {
+    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/anh-lon/acl23-0069_fig1.jpg",
+    "reference_resolution": {
+      "width": 1154,
+      "height": 298
+    },
+    "reference_source": {
+      "type": "gallery",
+      "url": "https://raw.githubusercontent.com/qwdwqfwq/topconf-paper-figure-gallery/main/images/acl/final/acl2023-2023.findings-acl.626.jpg"
+    },
+    "reference_validation": "matched_thumbnail",
+    "thumbnail": "figgenie-references/ung-vien-dung-truc-tiep/acl23-0069_fig1.webp",
+    "style_template": "DiagramSkills/draw.py"
+  },
+  "method": "Không có SVG/vector gốc: dựng lại từ ảnh raster lớn. Chữ được OCR hai lượt (phải đọc giống nhau), rồi kiểm chứng bằng cách vẽ lại với font ứng viên và so từng ký tự, khoảng trắng với ảnh gốc; chỉ chữ qua kiểm chứng mới thành <text>. Khối, viền, mũi tên, ký hiệu, công thức và chữ chưa kiểm chứng được vector hoá theo lớp màu thành <path>/<rect>. Vùng ảnh chụp/render được nhúng nguyên trạng.",
+  "checks": {
+    "draw_py_rerun": {
+      "ok": true,
+      "stdout": "wrote fig.svg, fig.pdf, fig.png (300 dpi) bằng chrome\n",
+      "stderr": ""
+    },
+    "vs_reference_image": {
+      "renderer": "Chrome headless",
+      "size": [
+        1154,
+        298
+      ],
+      "missing_in_redraw_pct": 0.044,
+      "extra_in_redraw_pct": 0.004,
+      "strict_pct_pixels_diff_gt64": 3.007,
+      "mean_abs_diff": 9.19,
+      "tolerance": "2px, ngưỡng xám 60",
+      "large_mismatch_regions": []
+    },
+    "text": {
+      "n_ocr_words_agreed": 35,
+      "n_editable_text": 24,
+      "mean_render_match": 0.978,
+      "labels": [],
+      "note": "Mỗi nhãn đã được vẽ lại và so từng ký tự với ảnh gốc (thiếu ≤20%, thừa ≤25% trong cột ký tự; khoảng trắng giữa từ phải trùng). Chữ không đạt được giữ dạng nét vector (đúng hình, chưa sửa được như chữ)."
+    },
+    "shapes": {
+      "n": 4039,
+      "n_rect": 1
+    },
+    "embedded_images": {
+      "n": 0,
+      "regions_px": []
+    },
+    "color_region_diff": {
+      "pct_area_blur_diff_gt20": 0.241,
+      "regions_px": [],
+      "note": "So ảnh làm mờ σ=2px: vùng màu/dải chuyển màu/chi tiết lệch rõ."
+    }
+  },
+  "remaining_differences": [
+    "Chữ chỉnh sửa được: 24 nhãn; phần chữ còn lại (công thức, ký hiệu, chữ nhỏ/mờ) ở dạng nét vector.",
+    "Hình học được vector hoá từ ảnh ~150 dpi nên mép khối/đường mảnh có thể lệch ≤1–2 px và hơi gợn.",
+    "Font: chọn font cùng loại khớp nhất (Arial/Liberation Sans, Times/Liberation Serif, Calibri/Carlito, Courier) — không phải font gốc của bài."
+  ],
+  "files": {
+    "compare": "qa_compare_reference.png (trên: ảnh tham chiếu; giữa: bản dựng; dưới: vùng lệch)",
+    "overlay": "qa_overlay_vs_reference.png (đen = trùng, xanh dương = chỉ ở tham chiếu, đỏ = chỉ ở bản dựng)"
+  },
+  "checked_at": "2026-12-12T21:16:15",
+  "build": {
+    "n_gradients": 0,
+    "n_repair_shapes": 201,
+    "font_family": "calibri",
+    "n_ocr_words": 35,
+    "n_text_elements": 24,
+    "n_shapes": 4039,
+    "n_rects": 1,
+    "n_images": 0,
+    "text_iou_mean": 0.978,
+    "seconds": 4.9
+  },
+  "status": "VISUAL_MATCH",
+  "status_reason": "Bố cục, khối, đường nối, màu và chữ khớp ảnh tham chiếu; còn 0.05% pixel lệch sau dung sai 2px. Không tính EXACT vì nguồn là ảnh raster, không có vector gốc để khớp từng pixel."
+}

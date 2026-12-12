@@ -1,0 +1,193 @@
+{
+  "id": "icml24-0066_fig1",
+  "title": "Robust Optimization in Protein Fitness Landscapes Using Reinforcement Learning in Latent Space",
+  "paper_url": "https://proceedings.mlr.press/v235/lee24x.html",
+  "sources": {
+    "reference_svg": "figgenie-references/ung-vien-dung-truc-tiep/icml24-0066_fig1.svg",
+    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/icml24-0066_fig1.webp",
+    "image_version": "print",
+    "style_template": "DiagramSkills/draw.py (mẫu dựng SVG bằng xml.etree)",
+    "paper_pdf": "không dùng — SVG vector trích từ PDF đã có sẵn"
+  },
+  "method": "Dựng lại toàn bộ phần tử vector của hình (khối, đường, mũi tên, chữ, ký hiệu) bằng phần tử SVG chỉnh sửa được; ảnh raster chỉ dùng cho vùng hình gốc vốn là ảnh.",
+  "checks": {
+    "draw_py_rerun": {
+      "ok": true,
+      "seconds": 0.75,
+      "renderer": "chrome",
+      "stdout": "wrote fig.svg, fig.pdf, fig.png (300 dpi) bằng chrome\n",
+      "stderr": ""
+    },
+    "pixel_same_conditions": {
+      "renderer": "Chrome headless",
+      "size": [
+        440,
+        233
+      ],
+      "device_scale": 2.0833,
+      "background": "white",
+      "fonts": "cùng chồng font (fonts.py) cho cả hai",
+      "same_size": true,
+      "differing_pixels": 546,
+      "max_channel_diff": 255,
+      "diff_confined_to_corrections": true
+    },
+    "pixel_cross_check_rsvg": {
+      "differing_pixels": 546,
+      "max_channel_diff": 255
+    },
+    "text_content": {
+      "identical": true,
+      "n_text_runs": 53,
+      "sample": [
+        "Policy",
+        "π",
+        "Sequence",
+        "State ",
+        "(Latent vector)",
+        "s",
+        "t",
+        "Action ",
+        "(Perturbation)",
+        "a",
+        "t",
+        "Encoder",
+        "Decoder",
+        "Constrained ",
+        "Decoding",
+        "Collect trajectories  ",
+        "<corrected>",
+        "s",
+        "t",
+        "+",
+        "1",
+        "=",
+        "s",
+        "t",
+        "+",
+        "a",
+        "t",
+        "x",
+        "t",
+        "+",
+        "1",
+        "Frontier Buffer",
+        "Initial sequence ",
+        "x",
+        "0",
+        "<corrected>",
+        "Oracle evaluation",
+        "Oracle",
+        "Reward",
+        " modeling"
+      ],
+      "mismatches": []
+    },
+    "element_counts": {
+      "identical": true,
+      "counts": {
+        "svg": 1,
+        "style": 1,
+        "defs": 1,
+        "clipPath": 28,
+        "path": 61,
+        "g": 28,
+        "text": 53,
+        "tspan": 53
+      }
+    },
+    "colors": {
+      "identical": true,
+      "n": 10
+    },
+    "embedded_images": {
+      "identical": true,
+      "n": 0
+    },
+    "geometry_layer_order": {
+      "identical": true,
+      "n_elements": 226,
+      "first_mismatch": null,
+      "note": "So từng phần tử theo thứ tự chồng lớp: thẻ, path/toạ độ, transform, clip, màu, nét, chữ, điểm đầu/cuối mũi tên. Riêng font-family được so sau khi áp cùng chồng font."
+    },
+    "text_runs_vs_print": {
+      "n_checked": 53,
+      "n_suspect": 0,
+      "suspects": [],
+      "threshold": ">6% pixel lệch trong khung chữ (dung sai 2px)"
+    },
+    "vs_print_image_missing_regions": [],
+    "vs_print_image": {
+      "size": [
+        441,
+        235
+      ],
+      "missing_in_redraw_pct": 0.051,
+      "extra_in_redraw_pct": 0.011,
+      "strict_pct_pixels_diff_gt64": 8.775,
+      "tolerance": "2px, ngưỡng xám 60",
+      "lowres_embedded_images": [],
+      "note": "SVG tham chiếu render trong cùng điều kiện cho đúng các con số này (bản dựng trùng pixel với tham chiếu)."
+    }
+  },
+  "remaining_differences": [
+    "Khác SVG tham chiếu có chủ ý ở các mục trong corrections_vs_reference_svg (đã đối chiếu bản in).",
+    "Kiểm tra chéo rsvg-convert: {\"differing_pixels\": 546, \"max_channel_diff\": 255}",
+    "Sai khác còn lại so với bản in: font nhúng trong PDF gốc không đi kèm SVG nên chữ được vẽ bằng font cùng loại (Times→Liberation Serif/Times New Roman, Arial→Liberation Sans, Calibri→Carlito, Cambria→Caladea, CM→Latin Modern); hình dáng nét chữ và khử răng cưa khác nhẹ, vị trí từng ký tự giữ nguyên theo PDF."
+  ],
+  "files": {
+    "diff_vs_reference_svg": "qa_diff_vs_reference_svg.png (đỏ = pixel khác; toàn xám nhạt = trùng khớp)",
+    "overlay_vs_print": "qa_overlay_vs_print.png (đen = trùng, xanh dương = chỉ có ở bản in, đỏ = chỉ có ở bản dựng)",
+    "compare_print": "qa_compare_print.png (trên: bản in; giữa: bản dựng; dưới: vùng lệch có dung sai)"
+  },
+  "checked_at": "2026-12-12T19:25:00",
+  "transpile": {
+    "corrections": [
+      {
+        "label": "t0021",
+        "font": "STIXGeneral",
+        "reference": "풯",
+        "corrected": "𝒯"
+      },
+      {
+        "label": "t0041",
+        "font": "STIXGeneral",
+        "reference": "풯",
+        "corrected": "𝒯"
+      },
+      {
+        "label": "t0047",
+        "font": "STIXGeneral",
+        "reference": "풯",
+        "corrected": "𝒯"
+      }
+    ],
+    "n_labels": 53,
+    "n_colors": 10,
+    "n_fonts": 5,
+    "n_assets": 0,
+    "n_lines": 225
+  },
+  "corrections_vs_reference_svg": [
+    {
+      "label": "t0021",
+      "font": "STIXGeneral",
+      "reference": "풯",
+      "corrected": "𝒯"
+    },
+    {
+      "label": "t0041",
+      "font": "STIXGeneral",
+      "reference": "풯",
+      "corrected": "𝒯"
+    },
+    {
+      "label": "t0047",
+      "font": "STIXGeneral",
+      "reference": "풯",
+      "corrected": "𝒯"
+    }
+  ],
+  "status": "VISUAL_MATCH",
+  "status_reason": "Bố cục, hình học, màu và thứ tự lớp trùng SVG tham chiếu; 3 chỗ đã sửa theo bản in vì SVG tham chiếu sai/thiếu (mã hoá font, ký hiệu, ảnh bị mất); so với bản in còn 0.06% pixel lệch sau dung sai 2px."
+}

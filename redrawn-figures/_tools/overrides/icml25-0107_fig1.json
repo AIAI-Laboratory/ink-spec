@@ -1,0 +1,35 @@
+{
+ "charmap": {
+  "AAAAAG+CambriaMath": {
+   "!": "𝐀",
+   "\"": "𝐑"
+  },
+  "AAAAAU+CambriaMath": {
+   "!": "𝐀"
+  }
+ },
+ "labels": {
+  "t0013": "re",
+  "t0028": "(",
+  "t0029": "𝑡",
+  "t0030": ")",
+  "t0036": "mask",
+  "t0039": "DES",
+  "t0042": "RES",
+  "t0059": "mask",
+  "t0070": "re",
+  "t0053": "",
+  "t0054": "𝐀̃",
+  "t0105": "(",
+  "t0106": "𝑡",
+  "t0107": ")",
+  "t0111": "DES",
+  "t0117": "DES",
+  "t0121": "RES",
+  "t0123": "𝜆",
+  "t0125": "𝒦"
+ },
+ "notes": [
+  "Subset Cambria Math không có bảng Unicode và dùng trùng mã: A, R, Ã, chỉ số re/mask/DES/RES, (t), λ, 𝒦 đã đọc lại theo bản in."
+ ]
+}

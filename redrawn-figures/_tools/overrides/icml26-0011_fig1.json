@@ -1,0 +1,34 @@
+{
+ "labels": {
+  "t0045": "",
+  "t0046": "Ŵ",
+  "t0055": "",
+  "t0056": "Ŵ",
+  "t0076": "",
+  "t0077": "Ŵ",
+  "t0084": "",
+  "t0085": "Ŵ",
+  "t0093": "",
+  "t0094": "Ŵ"
+ },
+ "label_attrs": {
+  "t0046": {
+   "font-weight": "bold"
+  },
+  "t0056": {
+   "font-weight": "bold"
+  },
+  "t0077": {
+   "font-style": "italic"
+  },
+  "t0085": {
+   "font-style": "italic"
+  },
+  "t0094": {
+   "font-style": "italic"
+  }
+ },
+ "notes": [
+  "Dấu mũ rộng trên W (Ŵ) bị ghi thành ký tự Sinhala U+0DE1; thay bằng Ŵ (mũ chỉ phủ chữ W)."
+ ]
+}

@@ -1,0 +1,258 @@
+{
+  "id": "icml24-0003_fig1",
+  "title": "Accurate LoRA-Finetuning Quantization of LLMs via Information Retention",
+  "paper_url": "https://proceedings.mlr.press/v235/qin24b.html",
+  "sources": {
+    "reference_svg": "figgenie-references/ung-vien-dung-truc-tiep/icml24-0003_fig1.svg",
+    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/icml24-0003_fig1.webp",
+    "image_version": "print",
+    "style_template": "DiagramSkills/draw.py (mẫu dựng SVG bằng xml.etree)",
+    "paper_pdf": "không dùng — SVG vector trích từ PDF đã có sẵn"
+  },
+  "method": "Dựng lại toàn bộ phần tử vector của hình (khối, đường, mũi tên, chữ, ký hiệu) bằng phần tử SVG chỉnh sửa được; ảnh raster chỉ dùng cho vùng hình gốc vốn là ảnh.",
+  "checks": {
+    "draw_py_rerun": {
+      "ok": true,
+      "seconds": 0.93,
+      "renderer": "chrome",
+      "stdout": "wrote fig.svg, fig.pdf, fig.png (300 dpi) bằng chrome\n",
+      "stderr": ""
+    },
+    "pixel_same_conditions": {
+      "renderer": "Chrome headless",
+      "size": [
+        1019,
+        337
+      ],
+      "device_scale": 2.0833,
+      "background": "white",
+      "fonts": "cùng chồng font (fonts.py) cho cả hai",
+      "same_size": true,
+      "differing_pixels": 358,
+      "max_channel_diff": 245,
+      "diff_confined_to_corrections": true
+    },
+    "pixel_cross_check_rsvg": {
+      "differing_pixels": 392,
+      "max_channel_diff": 245
+    },
+    "text_content": {
+      "identical": true,
+      "n_text_runs": 104,
+      "sample": [
+        "𝒙",
+        "Quantized ",
+        "LLM",
+        "Information Elastic Connection",
+        "Information Calibration Quantization",
+        "㊉",
+        "㊉",
+        "ℓ",
+        "𝟏",
+        "ℓ",
+        "𝟐",
+        "𝑈",
+        "1",
+        "(",
+        "𝒙",
+        ")",
+        "㊉",
+        "Pretrained ",
+        "Weight",
+        "𝜏",
+        "ICQ",
+        "𝜏",
+        "1",
+        "FP8",
+        "𝜏",
+        "2",
+        "FP",
+        "16",
+        "Quantized",
+        "Weight",
+        "Dequantized ",
+        "Weight",
+        "㊀",
+        "㊉",
+        "𝜏",
+        "∗",
+        "quant",
+        "⋅",
+        "dequant",
+        "⋅"
+      ],
+      "mismatches": []
+    },
+    "element_counts": {
+      "identical": true,
+      "counts": {
+        "svg": 1,
+        "style": 1,
+        "defs": 1,
+        "clipPath": 121,
+        "path": 292,
+        "g": 138,
+        "image": 4,
+        "pattern": 5,
+        "use": 6,
+        "text": 104,
+        "tspan": 104,
+        "rect": 5
+      }
+    },
+    "colors": {
+      "identical": true,
+      "n": 28
+    },
+    "embedded_images": {
+      "identical": true,
+      "n": 4
+    },
+    "geometry_layer_order": {
+      "identical": true,
+      "n_elements": 782,
+      "first_mismatch": null,
+      "note": "So từng phần tử theo thứ tự chồng lớp: thẻ, path/toạ độ, transform, clip, màu, nét, chữ, điểm đầu/cuối mũi tên. Riêng font-family được so sau khi áp cùng chồng font."
+    },
+    "text_runs_vs_print": {
+      "n_checked": 104,
+      "n_suspect": 4,
+      "suspects": [
+        {
+          "run": 97,
+          "label": "t0097",
+          "text": "⊗",
+          "mismatch": 0.109,
+          "box_print_px": [
+            511,
+            257,
+            537,
+            285
+          ]
+        },
+        {
+          "run": 55,
+          "label": "t0055",
+          "text": "⊗",
+          "mismatch": 0.103,
+          "box_print_px": [
+            790,
+            130,
+            816,
+            158
+          ]
+        },
+        {
+          "run": 58,
+          "label": "t0058",
+          "text": "⊗",
+          "mismatch": 0.085,
+          "box_print_px": [
+            791,
+            289,
+            817,
+            317
+          ]
+        },
+        {
+          "run": 33,
+          "label": "t0033",
+          "text": "㊀",
+          "mismatch": 0.062,
+          "box_print_px": [
+            272,
+            107,
+            292,
+            133
+          ]
+        }
+      ],
+      "threshold": ">6% pixel lệch trong khung chữ (dung sai 2px)"
+    },
+    "vs_print_image_missing_regions": [],
+    "vs_print_image": {
+      "size": [
+        1019,
+        338
+      ],
+      "missing_in_redraw_pct": 0.094,
+      "extra_in_redraw_pct": 0.133,
+      "strict_pct_pixels_diff_gt64": 3.525,
+      "tolerance": "2px, ngưỡng xám 60",
+      "lowres_embedded_images": [],
+      "note": "SVG tham chiếu render trong cùng điều kiện cho đúng các con số này (bản dựng trùng pixel với tham chiếu)."
+    }
+  },
+  "remaining_differences": [
+    "Khác SVG tham chiếu có chủ ý ở các mục trong corrections_vs_reference_svg (đã đối chiếu bản in).",
+    "Kiểm tra chéo rsvg-convert: {\"differing_pixels\": 392, \"max_channel_diff\": 245}",
+    "Sai khác còn lại so với bản in: font nhúng trong PDF gốc không đi kèm SVG nên chữ được vẽ bằng font cùng loại (Times→Liberation Serif/Times New Roman, Arial→Liberation Sans, Calibri→Carlito, Cambria→Caladea, CM→Latin Modern); hình dáng nét chữ và khử răng cưa khác nhẹ, vị trí từng ký tự giữ nguyên theo PDF."
+  ],
+  "files": {
+    "diff_vs_reference_svg": "qa_diff_vs_reference_svg.png (đỏ = pixel khác; toàn xám nhạt = trùng khớp)",
+    "overlay_vs_print": "qa_overlay_vs_print.png (đen = trùng, xanh dương = chỉ có ở bản in, đỏ = chỉ có ở bản dựng)",
+    "compare_print": "qa_compare_print.png (trên: bản in; giữa: bản dựng; dưới: vùng lệch có dung sai)"
+  },
+  "checked_at": "2026-12-12T19:24:56",
+  "transpile": {
+    "corrections": [
+      {
+        "label": "t0094",
+        "reference": "ෝ",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0095",
+        "reference": "𝒘",
+        "corrected": "𝒘̂",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0103",
+        "reference": "ෝ",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0104",
+        "reference": "𝒘",
+        "corrected": "𝒘̂",
+        "note": "gắn dấu mũ/ngã"
+      }
+    ],
+    "n_labels": 104,
+    "n_colors": 28,
+    "n_fonts": 3,
+    "n_assets": 4,
+    "n_lines": 781
+  },
+  "corrections_vs_reference_svg": [
+    {
+      "label": "t0094",
+      "reference": "ෝ",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0095",
+      "reference": "𝒘",
+      "corrected": "𝒘̂",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0103",
+      "reference": "ෝ",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0104",
+      "reference": "𝒘",
+      "corrected": "𝒘̂",
+      "note": "gắn dấu mũ/ngã"
+    }
+  ],
+  "status": "VISUAL_MATCH",
+  "status_reason": "Bố cục, hình học, màu và thứ tự lớp trùng SVG tham chiếu; 4 chỗ đã sửa theo bản in vì SVG tham chiếu sai/thiếu (mã hoá font, ký hiệu, ảnh bị mất); so với bản in còn 0.23% pixel lệch sau dung sai 2px."
+}

@@ -1,0 +1,337 @@
+{
+  "id": "icml26-0011_fig1",
+  "title": "CAT-Q: Cost-efficient and Accurate Ternary Quantization for LLMs",
+  "paper_url": "https://openreview.net/forum?id=9uZJLXt7fq",
+  "sources": {
+    "reference_svg": "figgenie-references/ung-vien-dung-truc-tiep/icml26-0011_fig1.svg",
+    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/icml26-0011_fig1.webp",
+    "image_version": "print",
+    "style_template": "DiagramSkills/draw.py (mẫu dựng SVG bằng xml.etree)",
+    "paper_pdf": "không dùng — SVG vector trích từ PDF đã có sẵn"
+  },
+  "method": "Dựng lại toàn bộ phần tử vector của hình (khối, đường, mũi tên, chữ, ký hiệu) bằng phần tử SVG chỉnh sửa được; ảnh raster chỉ dùng cho vùng hình gốc vốn là ảnh.",
+  "checks": {
+    "draw_py_rerun": {
+      "ok": true,
+      "seconds": 0.96,
+      "renderer": "chrome",
+      "stdout": "wrote fig.svg, fig.pdf, fig.png (300 dpi) bằng chrome\n",
+      "stderr": ""
+    },
+    "pixel_same_conditions": {
+      "renderer": "Chrome headless",
+      "size": [
+        912,
+        279
+      ],
+      "device_scale": 2.0833,
+      "background": "white",
+      "fonts": "cùng chồng font (fonts.py) cho cả hai",
+      "same_size": true,
+      "differing_pixels": 2057,
+      "max_channel_diff": 255,
+      "diff_confined_to_corrections": true
+    },
+    "pixel_cross_check_rsvg": {
+      "differing_pixels": 2075,
+      "max_channel_diff": 255
+    },
+    "text_content": {
+      "identical": true,
+      "n_text_runs": 108,
+      "sample": [
+        "𝐓",
+        "Ternary ",
+        "weights",
+        "Learnable",
+        "factors",
+        "𝛿",
+        "𝜇",
+        "𝛿",
+        "𝛼",
+        "𝛿",
+        "Δ",
+        "Statistics",
+        "-",
+        "based",
+        "priors",
+        "𝜇",
+        "0",
+        "𝛼",
+        "0",
+        "Δ",
+        "0",
+        "Learnable ",
+        "modulation",
+        "𝜇",
+        "=",
+        "𝜇",
+        "0",
+        "+",
+        "𝛿",
+        "𝜇",
+        "𝛼",
+        "0",
+        "𝛼",
+        "=",
+        "𝛿",
+        "𝛼",
+        "𝛼",
+        "0",
+        "Δ",
+        "="
+      ],
+      "mismatches": []
+    },
+    "element_counts": {
+      "identical": true,
+      "counts": {
+        "svg": 1,
+        "style": 1,
+        "defs": 1,
+        "clipPath": 151,
+        "path": 192,
+        "g": 153,
+        "text": 108,
+        "tspan": 108
+      }
+    },
+    "colors": {
+      "identical": true,
+      "n": 4
+    },
+    "embedded_images": {
+      "identical": true,
+      "n": 0
+    },
+    "geometry_layer_order": {
+      "identical": true,
+      "n_elements": 715,
+      "first_mismatch": null,
+      "note": "So từng phần tử theo thứ tự chồng lớp: thẻ, path/toạ độ, transform, clip, màu, nét, chữ, điểm đầu/cuối mũi tên. Riêng font-family được so sau khi áp cùng chồng font."
+    },
+    "text_runs_vs_print": {
+      "n_checked": 108,
+      "n_suspect": 0,
+      "suspects": [],
+      "threshold": ">6% pixel lệch trong khung chữ (dung sai 2px)"
+    },
+    "vs_print_image_missing_regions": [],
+    "vs_print_image": {
+      "size": [
+        914,
+        280
+      ],
+      "missing_in_redraw_pct": 0.108,
+      "extra_in_redraw_pct": 0.048,
+      "strict_pct_pixels_diff_gt64": 9.407,
+      "tolerance": "2px, ngưỡng xám 60",
+      "lowres_embedded_images": [],
+      "note": "SVG tham chiếu render trong cùng điều kiện cho đúng các con số này (bản dựng trùng pixel với tham chiếu)."
+    }
+  },
+  "remaining_differences": [
+    "Khác SVG tham chiếu có chủ ý ở các mục trong corrections_vs_reference_svg (đã đối chiếu bản in).",
+    "Kiểm tra chéo rsvg-convert: {\"differing_pixels\": 2075, \"max_channel_diff\": 255}",
+    "Sai khác còn lại so với bản in: font nhúng trong PDF gốc không đi kèm SVG nên chữ được vẽ bằng font cùng loại (Times→Liberation Serif/Times New Roman, Arial→Liberation Sans, Calibri→Carlito, Cambria→Caladea, CM→Latin Modern); hình dáng nét chữ và khử răng cưa khác nhẹ, vị trí từng ký tự giữ nguyên theo PDF."
+  ],
+  "files": {
+    "diff_vs_reference_svg": "qa_diff_vs_reference_svg.png (đỏ = pixel khác; toàn xám nhạt = trùng khớp)",
+    "overlay_vs_print": "qa_overlay_vs_print.png (đen = trùng, xanh dương = chỉ có ở bản in, đỏ = chỉ có ở bản dựng)",
+    "compare_print": "qa_compare_print.png (trên: bản in; giữa: bản dựng; dưới: vùng lệch có dung sai)"
+  },
+  "checked_at": "2026-12-12T19:24:42",
+  "transpile": {
+    "corrections": [
+      {
+        "label": "t0045",
+        "font": "Cambria Math",
+        "reference": "෡",
+        "corrected": ""
+      },
+      {
+        "label": "t0046",
+        "font": "Cambria Math",
+        "reference": "𝐖",
+        "corrected": "Ŵ"
+      },
+      {
+        "label": "t0046",
+        "attribute": "font-weight",
+        "value": "bold",
+        "note": "thuộc tính chữ chỉnh theo bản in"
+      },
+      {
+        "label": "t0055",
+        "font": "Cambria Math",
+        "reference": "෡",
+        "corrected": ""
+      },
+      {
+        "label": "t0056",
+        "font": "Cambria Math",
+        "reference": "𝐖",
+        "corrected": "Ŵ"
+      },
+      {
+        "label": "t0056",
+        "attribute": "font-weight",
+        "value": "bold",
+        "note": "thuộc tính chữ chỉnh theo bản in"
+      },
+      {
+        "label": "t0076",
+        "font": "Cambria Math",
+        "reference": "෡",
+        "corrected": ""
+      },
+      {
+        "label": "t0077",
+        "font": "Cambria Math",
+        "reference": "𝑊",
+        "corrected": "Ŵ"
+      },
+      {
+        "label": "t0077",
+        "attribute": "font-style",
+        "value": "italic",
+        "note": "thuộc tính chữ chỉnh theo bản in"
+      },
+      {
+        "label": "t0084",
+        "font": "Cambria Math",
+        "reference": "෡",
+        "corrected": ""
+      },
+      {
+        "label": "t0085",
+        "font": "Cambria Math",
+        "reference": "𝑊",
+        "corrected": "Ŵ"
+      },
+      {
+        "label": "t0085",
+        "attribute": "font-style",
+        "value": "italic",
+        "note": "thuộc tính chữ chỉnh theo bản in"
+      },
+      {
+        "label": "t0093",
+        "font": "Cambria Math",
+        "reference": "෡",
+        "corrected": ""
+      },
+      {
+        "label": "t0094",
+        "font": "Cambria Math",
+        "reference": "𝑊",
+        "corrected": "Ŵ"
+      },
+      {
+        "label": "t0094",
+        "attribute": "font-style",
+        "value": "italic",
+        "note": "thuộc tính chữ chỉnh theo bản in"
+      }
+    ],
+    "n_labels": 108,
+    "n_colors": 4,
+    "n_fonts": 3,
+    "n_assets": 0,
+    "n_lines": 714
+  },
+  "corrections_vs_reference_svg": [
+    {
+      "label": "t0045",
+      "font": "Cambria Math",
+      "reference": "෡",
+      "corrected": ""
+    },
+    {
+      "label": "t0046",
+      "font": "Cambria Math",
+      "reference": "𝐖",
+      "corrected": "Ŵ"
+    },
+    {
+      "label": "t0046",
+      "attribute": "font-weight",
+      "value": "bold",
+      "note": "thuộc tính chữ chỉnh theo bản in"
+    },
+    {
+      "label": "t0055",
+      "font": "Cambria Math",
+      "reference": "෡",
+      "corrected": ""
+    },
+    {
+      "label": "t0056",
+      "font": "Cambria Math",
+      "reference": "𝐖",
+      "corrected": "Ŵ"
+    },
+    {
+      "label": "t0056",
+      "attribute": "font-weight",
+      "value": "bold",
+      "note": "thuộc tính chữ chỉnh theo bản in"
+    },
+    {
+      "label": "t0076",
+      "font": "Cambria Math",
+      "reference": "෡",
+      "corrected": ""
+    },
+    {
+      "label": "t0077",
+      "font": "Cambria Math",
+      "reference": "𝑊",
+      "corrected": "Ŵ"
+    },
+    {
+      "label": "t0077",
+      "attribute": "font-style",
+      "value": "italic",
+      "note": "thuộc tính chữ chỉnh theo bản in"
+    },
+    {
+      "label": "t0084",
+      "font": "Cambria Math",
+      "reference": "෡",
+      "corrected": ""
+    },
+    {
+      "label": "t0085",
+      "font": "Cambria Math",
+      "reference": "𝑊",
+      "corrected": "Ŵ"
+    },
+    {
+      "label": "t0085",
+      "attribute": "font-style",
+      "value": "italic",
+      "note": "thuộc tính chữ chỉnh theo bản in"
+    },
+    {
+      "label": "t0093",
+      "font": "Cambria Math",
+      "reference": "෡",
+      "corrected": ""
+    },
+    {
+      "label": "t0094",
+      "font": "Cambria Math",
+      "reference": "𝑊",
+      "corrected": "Ŵ"
+    },
+    {
+      "label": "t0094",
+      "attribute": "font-style",
+      "value": "italic",
+      "note": "thuộc tính chữ chỉnh theo bản in"
+    }
+  ],
+  "status": "VISUAL_MATCH",
+  "status_reason": "Bố cục, hình học, màu và thứ tự lớp trùng SVG tham chiếu; 15 chỗ đã sửa theo bản in vì SVG tham chiếu sai/thiếu (mã hoá font, ký hiệu, ảnh bị mất); so với bản in còn 0.16% pixel lệch sau dung sai 2px."
+}

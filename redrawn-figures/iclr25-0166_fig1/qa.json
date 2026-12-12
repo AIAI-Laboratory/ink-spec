@@ -1,0 +1,242 @@
+{
+  "id": "iclr25-0166_fig1",
+  "title": "Preference Optimization for Reasoning with Pseudo Feedback",
+  "paper_url": "https://openreview.net/forum?id=jkUp3lybXf",
+  "sources": {
+    "reference_svg": "figgenie-references/ung-vien-dung-truc-tiep/iclr25-0166_fig1.svg",
+    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/iclr25-0166_fig1.webp",
+    "image_version": "print",
+    "style_template": "DiagramSkills/draw.py (mẫu dựng SVG bằng xml.etree)",
+    "paper_pdf": "không dùng — SVG vector trích từ PDF đã có sẵn"
+  },
+  "method": "Dựng lại toàn bộ phần tử vector của hình (khối, đường, mũi tên, chữ, ký hiệu) bằng phần tử SVG chỉnh sửa được; ảnh raster chỉ dùng cho vùng hình gốc vốn là ảnh.",
+  "checks": {
+    "draw_py_rerun": {
+      "ok": true,
+      "seconds": 0.72,
+      "renderer": "chrome",
+      "stdout": "wrote fig.svg, fig.pdf, fig.png (300 dpi) bằng chrome\n",
+      "stderr": ""
+    },
+    "pixel_same_conditions": {
+      "renderer": "Chrome headless",
+      "size": [
+        783,
+        221
+      ],
+      "device_scale": 2.0833,
+      "background": "white",
+      "fonts": "cùng chồng font (fonts.py) cho cả hai",
+      "same_size": true,
+      "differing_pixels": 100,
+      "max_channel_diff": 234,
+      "diff_confined_to_corrections": true
+    },
+    "pixel_cross_check_rsvg": {
+      "differing_pixels": 115,
+      "max_channel_diff": 210
+    },
+    "text_content": {
+      "identical": true,
+      "n_text_runs": 192,
+      "sample": [
+        "Policy",
+        "Model",
+        "𝜋",
+        "<corrected>",
+        "Solution",
+        "𝑠",
+        "<corrected>",
+        ":",
+        "CoT",
+        "+",
+        "Program",
+        "Solution",
+        "𝑠",
+        "<corrected>",
+        ":",
+        "CoT",
+        "+",
+        "Program",
+        "Solution",
+        "𝑠",
+        "<corrected>",
+        ":",
+        "CoT",
+        "+",
+        "Program",
+        "Solution",
+        "𝑠",
+        "<corrected>",
+        ":",
+        "CoT",
+        "+",
+        "Program",
+        "⋯",
+        "Question:",
+        "Please",
+        "complete",
+        "the",
+        "following",
+        "P",
+        "ython"
+      ],
+      "mismatches": []
+    },
+    "element_counts": {
+      "identical": true,
+      "counts": {
+        "svg": 1,
+        "style": 1,
+        "defs": 1,
+        "clipPath": 4,
+        "path": 56,
+        "g": 4,
+        "text": 192,
+        "tspan": 192
+      }
+    },
+    "colors": {
+      "identical": true,
+      "n": 13
+    },
+    "embedded_images": {
+      "identical": true,
+      "n": 0
+    },
+    "geometry_layer_order": {
+      "identical": true,
+      "n_elements": 451,
+      "first_mismatch": null,
+      "note": "So từng phần tử theo thứ tự chồng lớp: thẻ, path/toạ độ, transform, clip, màu, nét, chữ, điểm đầu/cuối mũi tên. Riêng font-family được so sau khi áp cùng chồng font."
+    },
+    "text_runs_vs_print": {
+      "n_checked": 192,
+      "n_suspect": 2,
+      "suspects": [
+        {
+          "run": 167,
+          "label": "t0167",
+          "text": "I",
+          "mismatch": 0.077,
+          "box_print_px": [
+            716,
+            121,
+            721,
+            134
+          ]
+        },
+        {
+          "run": 147,
+          "label": "t0147",
+          "text": "I",
+          "mismatch": 0.071,
+          "box_print_px": [
+            716,
+            23,
+            721,
+            37
+          ]
+        }
+      ],
+      "threshold": ">6% pixel lệch trong khung chữ (dung sai 2px)"
+    },
+    "vs_print_image_missing_regions": [],
+    "vs_print_image": {
+      "size": [
+        785,
+        221
+      ],
+      "missing_in_redraw_pct": 0.023,
+      "extra_in_redraw_pct": 0.127,
+      "strict_pct_pixels_diff_gt64": 7.719,
+      "tolerance": "2px, ngưỡng xám 60",
+      "lowres_embedded_images": [],
+      "note": "SVG tham chiếu render trong cùng điều kiện cho đúng các con số này (bản dựng trùng pixel với tham chiếu)."
+    }
+  },
+  "remaining_differences": [
+    "Khác SVG tham chiếu có chủ ý ở các mục trong corrections_vs_reference_svg (đã đối chiếu bản in).",
+    "Kiểm tra chéo rsvg-convert: {\"differing_pixels\": 115, \"max_channel_diff\": 210}",
+    "Sai khác còn lại so với bản in: font nhúng trong PDF gốc không đi kèm SVG nên chữ được vẽ bằng font cùng loại (Times→Liberation Serif/Times New Roman, Arial→Liberation Sans, Calibri→Carlito, Cambria→Caladea, CM→Latin Modern); hình dáng nét chữ và khử răng cưa khác nhẹ, vị trí từng ký tự giữ nguyên theo PDF."
+  ],
+  "files": {
+    "diff_vs_reference_svg": "qa_diff_vs_reference_svg.png (đỏ = pixel khác; toàn xám nhạt = trùng khớp)",
+    "overlay_vs_print": "qa_overlay_vs_print.png (đen = trùng, xanh dương = chỉ có ở bản in, đỏ = chỉ có ở bản dựng)",
+    "compare_print": "qa_compare_print.png (trên: bản in; giữa: bản dựng; dưới: vùng lệch có dung sai)"
+  },
+  "checked_at": "2026-12-12T19:24:33",
+  "transpile": {
+    "corrections": [
+      {
+        "label": "t0006",
+        "font": "CambriaMath",
+        "reference": "!",
+        "corrected": "𝜃"
+      },
+      {
+        "label": "t0010",
+        "font": "CambriaMath",
+        "reference": "!",
+        "corrected": "1"
+      },
+      {
+        "label": "t0021",
+        "font": "CambriaMath",
+        "reference": "\"",
+        "corrected": "2"
+      },
+      {
+        "label": "t0032",
+        "font": "CambriaMath",
+        "reference": "#",
+        "corrected": "3"
+      },
+      {
+        "label": "t0043",
+        "font": "CambriaMath",
+        "reference": "$",
+        "corrected": "𝑘"
+      }
+    ],
+    "n_labels": 192,
+    "n_colors": 13,
+    "n_fonts": 11,
+    "n_assets": 0,
+    "n_lines": 450
+  },
+  "corrections_vs_reference_svg": [
+    {
+      "label": "t0006",
+      "font": "CambriaMath",
+      "reference": "!",
+      "corrected": "𝜃"
+    },
+    {
+      "label": "t0010",
+      "font": "CambriaMath",
+      "reference": "!",
+      "corrected": "1"
+    },
+    {
+      "label": "t0021",
+      "font": "CambriaMath",
+      "reference": "\"",
+      "corrected": "2"
+    },
+    {
+      "label": "t0032",
+      "font": "CambriaMath",
+      "reference": "#",
+      "corrected": "3"
+    },
+    {
+      "label": "t0043",
+      "font": "CambriaMath",
+      "reference": "$",
+      "corrected": "𝑘"
+    }
+  ],
+  "status": "VISUAL_MATCH",
+  "status_reason": "Bố cục, hình học, màu và thứ tự lớp trùng SVG tham chiếu; 5 chỗ đã sửa theo bản in vì SVG tham chiếu sai/thiếu (mã hoá font, ký hiệu, ảnh bị mất); so với bản in còn 0.15% pixel lệch sau dung sai 2px."
+}

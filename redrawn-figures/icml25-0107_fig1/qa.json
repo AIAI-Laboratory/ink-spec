@@ -1,0 +1,590 @@
+{
+  "id": "icml25-0107_fig1",
+  "title": "Self-supervised Masked Graph Autoencoder via Structure-aware Curriculum",
+  "paper_url": "https://proceedings.mlr.press/v267/li25ct.html",
+  "sources": {
+    "reference_svg": "figgenie-references/ung-vien-dung-truc-tiep/icml25-0107_fig1.svg",
+    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/icml25-0107_fig1.webp",
+    "image_version": "print",
+    "style_template": "DiagramSkills/draw.py (mẫu dựng SVG bằng xml.etree)",
+    "paper_pdf": "không dùng — SVG vector trích từ PDF đã có sẵn"
+  },
+  "method": "Dựng lại toàn bộ phần tử vector của hình (khối, đường, mũi tên, chữ, ký hiệu) bằng phần tử SVG chỉnh sửa được; ảnh raster chỉ dùng cho vùng hình gốc vốn là ảnh.",
+  "checks": {
+    "draw_py_rerun": {
+      "ok": true,
+      "seconds": 0.86,
+      "renderer": "chrome",
+      "stdout": "wrote fig.svg, fig.pdf, fig.png (300 dpi) bằng chrome\n",
+      "stderr": ""
+    },
+    "pixel_same_conditions": {
+      "renderer": "Chrome headless",
+      "size": [
+        1015,
+        662
+      ],
+      "device_scale": 2.0833,
+      "background": "white",
+      "fonts": "cùng chồng font (fonts.py) cho cả hai",
+      "same_size": true,
+      "differing_pixels": 2146,
+      "max_channel_diff": 253,
+      "diff_confined_to_corrections": true
+    },
+    "pixel_cross_check_rsvg": {
+      "differing_pixels": 2263,
+      "max_channel_diff": 254
+    },
+    "text_content": {
+      "identical": true,
+      "n_text_runs": 126,
+      "sample": [
+        "Scheduler",
+        "Input Graph",
+        "(",
+        "<corrected>",
+        ")",
+        "Residual Graph",
+        "(",
+        "<corrected>",
+        "=",
+        "<corrected>",
+        "−",
+        "<corrected>",
+        "<corrected>",
+        ")",
+        "0.8",
+        "0.6",
+        "0.7",
+        "0.8",
+        "0.9",
+        "0.1",
+        "0.1",
+        "0.1",
+        "0.2",
+        "0.2",
+        "Curriculum Edge Set ",
+        "(",
+        "<corrected>",
+        "(",
+        "<corrected>",
+        ")",
+        ")",
+        "Masked ",
+        "Edge Set",
+        "(",
+        "<corrected>",
+        "<corrected>",
+        "=",
+        "<corrected>",
+        "<corrected>",
+        "+"
+      ],
+      "mismatches": []
+    },
+    "element_counts": {
+      "identical": true,
+      "counts": {
+        "svg": 1,
+        "style": 1,
+        "defs": 1,
+        "clipPath": 4,
+        "path": 647,
+        "g": 4,
+        "text": 126,
+        "tspan": 126
+      }
+    },
+    "colors": {
+      "identical": true,
+      "n": 24
+    },
+    "embedded_images": {
+      "identical": true,
+      "n": 0
+    },
+    "geometry_layer_order": {
+      "identical": true,
+      "n_elements": 910,
+      "first_mismatch": null,
+      "note": "So từng phần tử theo thứ tự chồng lớp: thẻ, path/toạ độ, transform, clip, màu, nét, chữ, điểm đầu/cuối mũi tên. Riêng font-family được so sau khi áp cùng chồng font."
+    },
+    "text_runs_vs_print": {
+      "n_checked": 126,
+      "n_suspect": 5,
+      "suspects": [
+        {
+          "run": 55,
+          "label": "t0055",
+          "text": "=",
+          "mismatch": 0.111,
+          "box_print_px": [
+            894,
+            635,
+            905,
+            653
+          ]
+        },
+        {
+          "run": 9,
+          "label": "t0009",
+          "text": "=",
+          "mismatch": 0.086,
+          "box_print_px": [
+            243,
+            349,
+            254,
+            366
+          ]
+        },
+        {
+          "run": 37,
+          "label": "t0037",
+          "text": "=",
+          "mismatch": 0.076,
+          "box_print_px": [
+            899,
+            294,
+            910,
+            312
+          ]
+        },
+        {
+          "run": 54,
+          "label": "t0054",
+          "text": "𝐀̃",
+          "mismatch": 0.067,
+          "box_print_px": [
+            880,
+            635,
+            894,
+            653
+          ]
+        },
+        {
+          "run": 57,
+          "label": "t0057",
+          "text": "−",
+          "mismatch": 0.065,
+          "box_print_px": [
+            920,
+            635,
+            932,
+            653
+          ]
+        }
+      ],
+      "threshold": ">6% pixel lệch trong khung chữ (dung sai 2px)"
+    },
+    "vs_print_image_missing_regions": [],
+    "vs_print_image": {
+      "size": [
+        1016,
+        664
+      ],
+      "missing_in_redraw_pct": 0.043,
+      "extra_in_redraw_pct": 0.066,
+      "strict_pct_pixels_diff_gt64": 5.888,
+      "tolerance": "2px, ngưỡng xám 60",
+      "lowres_embedded_images": [],
+      "note": "SVG tham chiếu render trong cùng điều kiện cho đúng các con số này (bản dựng trùng pixel với tham chiếu)."
+    }
+  },
+  "remaining_differences": [
+    "Khác SVG tham chiếu có chủ ý ở các mục trong corrections_vs_reference_svg (đã đối chiếu bản in).",
+    "Kiểm tra chéo rsvg-convert: {\"differing_pixels\": 2263, \"max_channel_diff\": 254}",
+    "Sai khác còn lại so với bản in: font nhúng trong PDF gốc không đi kèm SVG nên chữ được vẽ bằng font cùng loại (Times→Liberation Serif/Times New Roman, Arial→Liberation Sans, Calibri→Carlito, Cambria→Caladea, CM→Latin Modern); hình dáng nét chữ và khử răng cưa khác nhẹ, vị trí từng ký tự giữ nguyên theo PDF."
+  ],
+  "files": {
+    "diff_vs_reference_svg": "qa_diff_vs_reference_svg.png (đỏ = pixel khác; toàn xám nhạt = trùng khớp)",
+    "overlay_vs_print": "qa_overlay_vs_print.png (đen = trùng, xanh dương = chỉ có ở bản in, đỏ = chỉ có ở bản dựng)",
+    "compare_print": "qa_compare_print.png (trên: bản in; giữa: bản dựng; dưới: vùng lệch có dung sai)"
+  },
+  "checked_at": "2026-12-12T19:23:58",
+  "transpile": {
+    "corrections": [
+      {
+        "label": "t0004",
+        "font": "CambriaMath",
+        "reference": "!",
+        "corrected": "𝐀"
+      },
+      {
+        "label": "t0008",
+        "font": "CambriaMath",
+        "reference": "\"",
+        "corrected": "𝐑"
+      },
+      {
+        "label": "t0010",
+        "font": "CambriaMath",
+        "reference": "!",
+        "corrected": "𝐀"
+      },
+      {
+        "label": "t0012",
+        "font": "CambriaMath",
+        "reference": "!",
+        "corrected": "𝐀"
+      },
+      {
+        "label": "t0013",
+        "font": "CambriaMath",
+        "reference": "!\"",
+        "corrected": "re"
+      },
+      {
+        "label": "t0027",
+        "font": "CambriaMath",
+        "reference": "!",
+        "corrected": "𝐀"
+      },
+      {
+        "label": "t0029",
+        "font": "CambriaMath",
+        "reference": "$",
+        "corrected": "𝑡"
+      },
+      {
+        "label": "t0035",
+        "font": "CambriaMath",
+        "reference": "!",
+        "corrected": "𝐀"
+      },
+      {
+        "label": "t0036",
+        "font": "CambriaMath",
+        "reference": "&'()",
+        "corrected": "mask"
+      },
+      {
+        "label": "t0038",
+        "font": "CambriaMath",
+        "reference": "!",
+        "corrected": "𝐀"
+      },
+      {
+        "label": "t0039",
+        "font": "CambriaMath",
+        "reference": "*+,",
+        "corrected": "DES"
+      },
+      {
+        "label": "t0041",
+        "font": "CambriaMath",
+        "reference": "!",
+        "corrected": "𝐀"
+      },
+      {
+        "label": "t0042",
+        "font": "CambriaMath",
+        "reference": "-+,",
+        "corrected": "RES"
+      },
+      {
+        "label": "t0053",
+        "font": "CambriaMath",
+        "reference": "&",
+        "corrected": ""
+      },
+      {
+        "label": "t0054",
+        "font": "CambriaMath",
+        "reference": "!",
+        "corrected": "𝐀̃"
+      },
+      {
+        "label": "t0056",
+        "font": "CambriaMath",
+        "reference": "!",
+        "corrected": "𝐀"
+      },
+      {
+        "label": "t0058",
+        "font": "CambriaMath",
+        "reference": "!",
+        "corrected": "𝐀"
+      },
+      {
+        "label": "t0059",
+        "font": "CambriaMath",
+        "reference": "&'()",
+        "corrected": "mask"
+      },
+      {
+        "label": "t0069",
+        "font": "CambriaMath",
+        "reference": "!",
+        "corrected": "𝐀"
+      },
+      {
+        "label": "t0070",
+        "font": "CambriaMath",
+        "reference": "!\"",
+        "corrected": "re"
+      },
+      {
+        "label": "t0104",
+        "font": "CambriaMath",
+        "reference": "!",
+        "corrected": "𝐀"
+      },
+      {
+        "label": "t0106",
+        "font": "CambriaMath",
+        "reference": "\"",
+        "corrected": "𝑡"
+      },
+      {
+        "label": "t0110",
+        "font": "CambriaMath",
+        "reference": "!",
+        "corrected": "𝐀"
+      },
+      {
+        "label": "t0111",
+        "font": "CambriaMath",
+        "reference": "$%&",
+        "corrected": "DES"
+      },
+      {
+        "label": "t0114",
+        "font": "CambriaMath",
+        "reference": "!",
+        "corrected": "𝐀"
+      },
+      {
+        "label": "t0116",
+        "font": "CambriaMath",
+        "reference": "!",
+        "corrected": "𝐀"
+      },
+      {
+        "label": "t0117",
+        "font": "CambriaMath",
+        "reference": "$%&",
+        "corrected": "DES"
+      },
+      {
+        "label": "t0120",
+        "font": "CambriaMath",
+        "reference": "!",
+        "corrected": "𝐀"
+      },
+      {
+        "label": "t0121",
+        "font": "CambriaMath",
+        "reference": "'%&",
+        "corrected": "RES"
+      },
+      {
+        "label": "t0123",
+        "font": "CambriaMath",
+        "reference": ".",
+        "corrected": "𝜆"
+      },
+      {
+        "label": "t0125",
+        "font": "CambriaMath",
+        "reference": "0",
+        "corrected": "𝒦"
+      }
+    ],
+    "n_labels": 126,
+    "n_colors": 24,
+    "n_fonts": 12,
+    "n_assets": 0,
+    "n_lines": 909
+  },
+  "corrections_vs_reference_svg": [
+    {
+      "label": "t0004",
+      "font": "CambriaMath",
+      "reference": "!",
+      "corrected": "𝐀"
+    },
+    {
+      "label": "t0008",
+      "font": "CambriaMath",
+      "reference": "\"",
+      "corrected": "𝐑"
+    },
+    {
+      "label": "t0010",
+      "font": "CambriaMath",
+      "reference": "!",
+      "corrected": "𝐀"
+    },
+    {
+      "label": "t0012",
+      "font": "CambriaMath",
+      "reference": "!",
+      "corrected": "𝐀"
+    },
+    {
+      "label": "t0013",
+      "font": "CambriaMath",
+      "reference": "!\"",
+      "corrected": "re"
+    },
+    {
+      "label": "t0027",
+      "font": "CambriaMath",
+      "reference": "!",
+      "corrected": "𝐀"
+    },
+    {
+      "label": "t0029",
+      "font": "CambriaMath",
+      "reference": "$",
+      "corrected": "𝑡"
+    },
+    {
+      "label": "t0035",
+      "font": "CambriaMath",
+      "reference": "!",
+      "corrected": "𝐀"
+    },
+    {
+      "label": "t0036",
+      "font": "CambriaMath",
+      "reference": "&'()",
+      "corrected": "mask"
+    },
+    {
+      "label": "t0038",
+      "font": "CambriaMath",
+      "reference": "!",
+      "corrected": "𝐀"
+    },
+    {
+      "label": "t0039",
+      "font": "CambriaMath",
+      "reference": "*+,",
+      "corrected": "DES"
+    },
+    {
+      "label": "t0041",
+      "font": "CambriaMath",
+      "reference": "!",
+      "corrected": "𝐀"
+    },
+    {
+      "label": "t0042",
+      "font": "CambriaMath",
+      "reference": "-+,",
+      "corrected": "RES"
+    },
+    {
+      "label": "t0053",
+      "font": "CambriaMath",
+      "reference": "&",
+      "corrected": ""
+    },
+    {
+      "label": "t0054",
+      "font": "CambriaMath",
+      "reference": "!",
+      "corrected": "𝐀̃"
+    },
+    {
+      "label": "t0056",
+      "font": "CambriaMath",
+      "reference": "!",
+      "corrected": "𝐀"
+    },
+    {
+      "label": "t0058",
+      "font": "CambriaMath",
+      "reference": "!",
+      "corrected": "𝐀"
+    },
+    {
+      "label": "t0059",
+      "font": "CambriaMath",
+      "reference": "&'()",
+      "corrected": "mask"
+    },
+    {
+      "label": "t0069",
+      "font": "CambriaMath",
+      "reference": "!",
+      "corrected": "𝐀"
+    },
+    {
+      "label": "t0070",
+      "font": "CambriaMath",
+      "reference": "!\"",
+      "corrected": "re"
+    },
+    {
+      "label": "t0104",
+      "font": "CambriaMath",
+      "reference": "!",
+      "corrected": "𝐀"
+    },
+    {
+      "label": "t0106",
+      "font": "CambriaMath",
+      "reference": "\"",
+      "corrected": "𝑡"
+    },
+    {
+      "label": "t0110",
+      "font": "CambriaMath",
+      "reference": "!",
+      "corrected": "𝐀"
+    },
+    {
+      "label": "t0111",
+      "font": "CambriaMath",
+      "reference": "$%&",
+      "corrected": "DES"
+    },
+    {
+      "label": "t0114",
+      "font": "CambriaMath",
+      "reference": "!",
+      "corrected": "𝐀"
+    },
+    {
+      "label": "t0116",
+      "font": "CambriaMath",
+      "reference": "!",
+      "corrected": "𝐀"
+    },
+    {
+      "label": "t0117",
+      "font": "CambriaMath",
+      "reference": "$%&",
+      "corrected": "DES"
+    },
+    {
+      "label": "t0120",
+      "font": "CambriaMath",
+      "reference": "!",
+      "corrected": "𝐀"
+    },
+    {
+      "label": "t0121",
+      "font": "CambriaMath",
+      "reference": "'%&",
+      "corrected": "RES"
+    },
+    {
+      "label": "t0123",
+      "font": "CambriaMath",
+      "reference": ".",
+      "corrected": "𝜆"
+    },
+    {
+      "label": "t0125",
+      "font": "CambriaMath",
+      "reference": "0",
+      "corrected": "𝒦"
+    }
+  ],
+  "status": "VISUAL_MATCH",
+  "status_reason": "Bố cục, hình học, màu và thứ tự lớp trùng SVG tham chiếu; 31 chỗ đã sửa theo bản in vì SVG tham chiếu sai/thiếu (mã hoá font, ký hiệu, ảnh bị mất); so với bản in còn 0.11% pixel lệch sau dung sai 2px."
+}

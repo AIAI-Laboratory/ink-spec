@@ -1,0 +1,1036 @@
+{
+  "id": "neurips24-0254_fig1",
+  "title": "Automatically Learning Hybrid Digital Twins of Dynamical Systems",
+  "paper_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/849b84c0038e5856f2887e5bfe6ced41-Abstract-Conference.html",
+  "sources": {
+    "reference_svg": "figgenie-references/ung-vien-dung-truc-tiep/neurips24-0254_fig1.svg",
+    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/neurips24-0254_fig1.webp",
+    "image_version": "print",
+    "style_template": "DiagramSkills/draw.py (mẫu dựng SVG bằng xml.etree)",
+    "paper_pdf": "không dùng — SVG vector trích từ PDF đã có sẵn"
+  },
+  "method": "Dựng lại toàn bộ phần tử vector của hình (khối, đường, mũi tên, chữ, ký hiệu) bằng phần tử SVG chỉnh sửa được; ảnh raster chỉ dùng cho vùng hình gốc vốn là ảnh.",
+  "checks": {
+    "draw_py_rerun": {
+      "ok": true,
+      "seconds": 1.11,
+      "renderer": "chrome",
+      "stdout": "wrote fig.svg, fig.pdf, fig.png (300 dpi) bằng chrome\n",
+      "stderr": ""
+    },
+    "pixel_same_conditions": {
+      "renderer": "Chrome headless",
+      "size": [
+        825,
+        290
+      ],
+      "device_scale": 2.0833,
+      "background": "white",
+      "fonts": "cùng chồng font (fonts.py) cho cả hai",
+      "same_size": true,
+      "differing_pixels": 2979,
+      "max_channel_diff": 255,
+      "diff_confined_to_corrections": true
+    },
+    "pixel_cross_check_rsvg": {
+      "differing_pixels": 3191,
+      "max_channel_diff": 255
+    },
+    "text_content": {
+      "identical": true,
+      "n_text_runs": 317,
+      "sample": [
+        "Modeling ",
+        "Context",
+        "Evaluation ",
+        "Feedback",
+        "Modeling ",
+        "Agent",
+        "HDTwin",
+        "Compute component",
+        "-",
+        "wise ",
+        "val",
+        "loss",
+        "Set of Top",
+        "-",
+        "𝐾",
+        "HDTwins",
+        "Compute average ",
+        "val",
+        "loss",
+        "Update ",
+        "population",
+        "3",
+        ") Evaluate ",
+        "HDTwin",
+        "Modeling ",
+        "Context",
+        "<latexit sha1_base64=\"BbTNiL1tf7iDA4UaJcxY/rWa5/w=\">AAAB/nicbVDLSsNAFJ3UV42vqLhyEyyCq5KIqBux6MZlRfuANpbJdNoOnUzCzI1YQsBfEcGFIm79A/duxL9x0nahrQcGDufcyz1z/IgzBY7zbeRmZufmF/KL5tLyyuqatb5RVWEsCa2QkIey7mNFORO0Agw4rUeS4sDntOb3zzO/dkulYqG4hkFEvQB3BeswgkFLLWurGWDoEcyTq/QmIaEAegdpyyo4RWcIe5q4Y1I4/TBPoscvs9yyPpvtkMQBFUA4VqrhOhF4CZbACKep2YwVjTDp4y5taCpwQJWXDOOn9q5W2nYnlPoJsIfq740EB0oNAl9PZmHVpJeJ/3mNGDrHXsJEFAMVZHSoE3MbQjvrwm4zSQnwgSaYSKaz2qSHJSagGzN1Ce7kl6dJdb/oHhYPLp1C6QyNkEfbaAftIRcdoRK6QGVUQQQl6AE9oxfj3ngyXo230WjOGO9soj8w3n8AsxGZnw==</latexit>",
+        "<corrected>",
+        "context",
+        "<latexit sha1_base64=\"BbTNiL1tf7iDA4UaJcxY/rWa5/w=\">AAAB/nicbVDLSsNAFJ3UV42vqLhyEyyCq5KIqBux6MZlRfuANpbJdNoOnUzCzI1YQsBfEcGFIm79A/duxL9x0nahrQcGDufcyz1z/IgzBY7zbeRmZufmF/KL5tLyyuqatb5RVWEsCa2QkIey7mNFORO0Agw4rUeS4sDntOb3zzO/dkulYqG4hkFEvQB3BeswgkFLLWurGWDoEcyTq/QmIaEAegdpyyo4RWcIe5q4Y1I4/TBPoscvs9yyPpvtkMQBFUA4VqrhOhF4CZbACKep2YwVjTDp4y5taCpwQJWXDOOn9q5W2nYnlPoJsIfq740EB0oNAl9PZmHVpJeJ/3mNGDrHXsJEFAMVZHSoE3MbQjvrwm4zSQnwgSaYSKaz2qSHJSagGzN1Ce7kl6dJdb/oHhYPLp1C6QyNkEfbaAftIRcdoRK6QGVUQQQl6AE9oxfj3ngyXo230WjOGO9soj8w3n8AsxGZnw==</latexit>",
+        "<corrected>",
+        "context",
+        "<latexit sha1_base64=\"qOe0U2anFLD6QFOCdyu2jrW1Bdw=\">AAAB8HicbVBNSwMxEJ31s9avqkcvwSLUg2VXinoseumxgv2Qdi3ZNNuGJtklyQpl6a/w4kERr/4cb/4b03YP2vpg4PHeDDPzgpgzbVz321lZXVvf2Mxt5bd3dvf2CweHTR0litAGiXik2gHWlDNJG4YZTtuxolgEnLaC0e3Ubz1RpVkk7804pr7AA8lCRrCx0kPtMS0Nzr2zSa9QdMvuDGiZeBkpQoZ6r/DV7UckEVQawrHWHc+NjZ9iZRjhdJLvJprGmIzwgHYslVhQ7aezgyfo1Cp9FEbKljRopv6eSLHQeiwC2ymwGepFbyr+53USE177KZNxYqgk80VhwpGJ0PR71GeKEsPHlmCimL0VkSFWmBibUd6G4C2+vEyaF2Xvsly5qxSrN1kcOTiGEyiBB1dQhRrUoQEEBDzDK7w5ynlx3p2PeeuKk80cwR84nz9+5I+R</latexit>",
+        "<corrected>",
+        "(",
+        "g",
+        "−",
+        "1)",
+        "<latexit sha1_base64=\"PDKOIt/dH3jREfmI2cRPr76tA8E=\">AAACl3icjVFda9swFJW9rzb7yra+jL2IhZVktMEeZRuDsrKOUehLCktbiNIgy9eJqCwZ6XoQjP9Sf8ze9m8mx3nY0j3sguCccz8knZsUSjqMol9BeOfuvfsPtrY7Dx89fvK0++z5uTOlFTAWRhl7mXAHSmoYo0QFl4UFnicKLpLr4yZ/8QOsk0Z/x2UB05zPtcyk4OilWfeG5RwXgqtqVF9V/fl+PKjpIWXVbj/z3LNZxXAByPcoMznMeb+lg6u3tZdSUMjbQs/KwklldMsHe4x1dplKDboGrQae/u/A042Bng9YPev2omG0CnobxGvQI+sYzbo/WWpEmYNGobhzkzgqcFpxi1IoqDusdFBwcc3nMPFQ8xzctFr5WtM3XklpZqw/GulK/bOj4rlzyzzxlY2LbjPXiP/KTUrMPk4rqYsSQYv2oqxUFA1tlkRTaUGgWnrAhZX+rVQsuOUC/So73oR488u3wfm7Yfx+eHB20Dv6srZji7wir0mfxOQDOSInZETGRAQ7wafgOPgavgw/h9/Ck7Y0DNY9L8hfEZ79BvCXxWI=</latexit>",
+        "<corrected>"
+      ],
+      "mismatches": []
+    },
+    "element_counts": {
+      "identical": true,
+      "counts": {
+        "svg": 1,
+        "style": 1,
+        "defs": 1,
+        "clipPath": 25,
+        "path": 58,
+        "mask": 1,
+        "g": 29,
+        "image": 2,
+        "text": 317,
+        "tspan": 317
+      }
+    },
+    "colors": {
+      "identical": true,
+      "n": 12
+    },
+    "embedded_images": {
+      "identical": true,
+      "n": 2
+    },
+    "geometry_layer_order": {
+      "identical": true,
+      "n_elements": 752,
+      "first_mismatch": null,
+      "note": "So từng phần tử theo thứ tự chồng lớp: thẻ, path/toạ độ, transform, clip, màu, nét, chữ, điểm đầu/cuối mũi tên. Riêng font-family được so sau khi áp cùng chồng font."
+    },
+    "text_runs_vs_print": {
+      "n_checked": 317,
+      "n_suspect": 1,
+      "suspects": [
+        {
+          "run": 213,
+          "label": "t0213",
+          "text": "⊕",
+          "mismatch": 0.125,
+          "box_print_px": [
+            527,
+            232,
+            549,
+            252
+          ]
+        }
+      ],
+      "threshold": ">6% pixel lệch trong khung chữ (dung sai 2px)"
+    },
+    "vs_print_image_missing_regions": [],
+    "vs_print_image": {
+      "size": [
+        825,
+        290
+      ],
+      "missing_in_redraw_pct": 0.133,
+      "extra_in_redraw_pct": 0.05,
+      "strict_pct_pixels_diff_gt64": 9.48,
+      "tolerance": "2px, ngưỡng xám 60",
+      "lowres_embedded_images": [],
+      "note": "SVG tham chiếu render trong cùng điều kiện cho đúng các con số này (bản dựng trùng pixel với tham chiếu)."
+    }
+  },
+  "remaining_differences": [
+    "Khác SVG tham chiếu có chủ ý ở các mục trong corrections_vs_reference_svg (đã đối chiếu bản in).",
+    "Kiểm tra chéo rsvg-convert: {\"differing_pixels\": 3191, \"max_channel_diff\": 255}",
+    "Sai khác còn lại so với bản in: font nhúng trong PDF gốc không đi kèm SVG nên chữ được vẽ bằng font cùng loại (Times→Liberation Serif/Times New Roman, Arial→Liberation Sans, Calibri→Carlito, Cambria→Caladea, CM→Latin Modern); hình dáng nét chữ và khử răng cưa khác nhẹ, vị trí từng ký tự giữ nguyên theo PDF."
+  ],
+  "files": {
+    "diff_vs_reference_svg": "qa_diff_vs_reference_svg.png (đỏ = pixel khác; toàn xám nhạt = trùng khớp)",
+    "overlay_vs_print": "qa_overlay_vs_print.png (đen = trùng, xanh dương = chỉ có ở bản in, đỏ = chỉ có ở bản dựng)",
+    "compare_print": "qa_compare_print.png (trên: bản in; giữa: bản dựng; dưới: vùng lệch có dung sai)"
+  },
+  "checked_at": "2026-12-12T19:25:18",
+  "transpile": {
+    "corrections": [
+      {
+        "label": "t0028",
+        "font": "Computer Modern",
+        "reference": "S",
+        "corrected": "𝒮"
+      },
+      {
+        "label": "t0031",
+        "font": "Computer Modern",
+        "reference": "S",
+        "corrected": "𝒮"
+      },
+      {
+        "label": "t0034",
+        "font": "Computer Modern",
+        "reference": "H",
+        "corrected": "ℋ"
+      },
+      {
+        "label": "t0040",
+        "font": "Computer Modern",
+        "reference": "P",
+        "corrected": "𝒫"
+      },
+      {
+        "label": "t0050",
+        "font": "Computer Modern",
+        "reference": "✓",
+        "corrected": "θ"
+      },
+      {
+        "label": "t0052",
+        "font": "Computer Modern",
+        "reference": "!",
+        "corrected": "ω"
+      },
+      {
+        "label": "t0054",
+        "font": "Computer Modern",
+        "reference": "✓",
+        "corrected": "θ"
+      },
+      {
+        "label": "t0056",
+        "font": "Computer Modern",
+        "reference": "⇤",
+        "corrected": "∗"
+      },
+      {
+        "label": "t0071",
+        "font": "Computer Modern",
+        "reference": "✓",
+        "corrected": "θ"
+      },
+      {
+        "label": "t0073",
+        "font": "Computer Modern",
+        "reference": "!",
+        "corrected": "ω"
+      },
+      {
+        "label": "t0075",
+        "font": "Computer Modern",
+        "reference": "✓",
+        "corrected": "θ"
+      },
+      {
+        "label": "t0077",
+        "font": "Computer Modern",
+        "reference": "⇤",
+        "corrected": "∗"
+      },
+      {
+        "label": "t0097",
+        "font": "Computer Modern",
+        "reference": "!",
+        "corrected": "ω"
+      },
+      {
+        "label": "t0099",
+        "font": "Computer Modern",
+        "reference": "✓",
+        "corrected": "θ"
+      },
+      {
+        "label": "t0101",
+        "font": "Computer Modern",
+        "reference": "⇤",
+        "corrected": "∗"
+      },
+      {
+        "label": "t0102",
+        "font": "Computer Modern",
+        "reference": " ",
+        "corrected": "←"
+      },
+      {
+        "label": "t0104",
+        "font": "Computer Modern",
+        "reference": "!",
+        "corrected": "ω"
+      },
+      {
+        "label": "t0106",
+        "font": "Computer Modern",
+        "reference": "✓",
+        "corrected": "θ"
+      },
+      {
+        "label": "t0108",
+        "font": "Computer Modern",
+        "reference": "2",
+        "corrected": "∈"
+      },
+      {
+        "label": "t0109",
+        "font": "Computer Modern",
+        "reference": "⌦",
+        "corrected": "Ω"
+      },
+      {
+        "label": "t0111",
+        "font": "Computer Modern",
+        "reference": "✓",
+        "corrected": "θ"
+      },
+      {
+        "label": "t0113",
+        "font": "Computer Modern",
+        "reference": "L",
+        "corrected": "ℒ"
+      },
+      {
+        "label": "t0116",
+        "font": "Computer Modern",
+        "reference": "✓",
+        "corrected": "θ"
+      },
+      {
+        "label": "t0118",
+        "font": "Computer Modern",
+        "reference": "!",
+        "corrected": "ω"
+      },
+      {
+        "label": "t0120",
+        "font": "Computer Modern",
+        "reference": "✓",
+        "corrected": "θ"
+      },
+      {
+        "label": "t0123",
+        "font": "Computer Modern",
+        "reference": "D",
+        "corrected": "𝒟"
+      },
+      {
+        "label": "t0128",
+        "font": "Computer Modern",
+        "reference": "✓",
+        "corrected": "θ"
+      },
+      {
+        "label": "t0130",
+        "font": "Computer Modern",
+        "reference": "!",
+        "corrected": "ω"
+      },
+      {
+        "label": "t0132",
+        "font": "Computer Modern",
+        "reference": "✓",
+        "corrected": "θ"
+      },
+      {
+        "label": "t0134",
+        "font": "Computer Modern",
+        "reference": "⇠",
+        "corrected": "∼"
+      },
+      {
+        "label": "t0138",
+        "font": "Computer Modern",
+        "reference": "H",
+        "corrected": "ℋ"
+      },
+      {
+        "label": "t0144",
+        "font": "Computer Modern",
+        "reference": "P",
+        "corrected": "𝒫"
+      },
+      {
+        "label": "t0150",
+        "font": "Computer Modern",
+        "reference": "S",
+        "corrected": "𝒮"
+      },
+      {
+        "label": "t0155",
+        "font": "Computer Modern",
+        "reference": "✓",
+        "corrected": "θ"
+      },
+      {
+        "label": "t0157",
+        "font": "Computer Modern",
+        "reference": "!",
+        "corrected": "ω"
+      },
+      {
+        "label": "t0159",
+        "font": "Computer Modern",
+        "reference": "✓",
+        "corrected": "θ"
+      },
+      {
+        "label": "t0161",
+        "font": "Computer Modern",
+        "reference": "⇤",
+        "corrected": "∗"
+      },
+      {
+        "label": "t0165",
+        "font": "Computer Modern",
+        "reference": "L",
+        "corrected": "ℒ"
+      },
+      {
+        "label": "t0168",
+        "font": "Computer Modern",
+        "reference": "✓",
+        "corrected": "θ"
+      },
+      {
+        "label": "t0170",
+        "font": "Computer Modern",
+        "reference": "!",
+        "corrected": "ω"
+      },
+      {
+        "label": "t0172",
+        "font": "Computer Modern",
+        "reference": "✓",
+        "corrected": "θ"
+      },
+      {
+        "label": "t0174",
+        "font": "Computer Modern",
+        "reference": "⇤",
+        "corrected": "∗"
+      },
+      {
+        "label": "t0176",
+        "font": "Computer Modern",
+        "reference": "D",
+        "corrected": "𝒟"
+      },
+      {
+        "label": "t0186",
+        "font": "Computer Modern",
+        "reference": "✓",
+        "corrected": "θ"
+      },
+      {
+        "label": "t0188",
+        "font": "Computer Modern",
+        "reference": "!",
+        "corrected": "ω"
+      },
+      {
+        "label": "t0190",
+        "font": "Computer Modern",
+        "reference": "✓",
+        "corrected": "θ"
+      },
+      {
+        "label": "t0192",
+        "font": "Computer Modern",
+        "reference": "⇤",
+        "corrected": "∗"
+      },
+      {
+        "label": "t0194",
+        "font": "Computer Modern",
+        "reference": "D",
+        "corrected": "𝒟"
+      },
+      {
+        "label": "t0203",
+        "font": "Computer Modern",
+        "reference": "P",
+        "corrected": "𝒫"
+      },
+      {
+        "label": "t0207",
+        "font": "Computer Modern",
+        "reference": " ",
+        "corrected": "←"
+      },
+      {
+        "label": "t0208",
+        "font": "Computer Modern",
+        "reference": "P",
+        "corrected": "𝒫"
+      },
+      {
+        "label": "t0216",
+        "font": "Computer Modern",
+        "reference": "✓",
+        "corrected": "θ"
+      },
+      {
+        "label": "t0218",
+        "font": "Computer Modern",
+        "reference": "!",
+        "corrected": "ω"
+      },
+      {
+        "label": "t0220",
+        "font": "Computer Modern",
+        "reference": "✓",
+        "corrected": "θ"
+      },
+      {
+        "label": "t0222",
+        "font": "Computer Modern",
+        "reference": "⇤",
+        "corrected": "∗"
+      },
+      {
+        "label": "t0240",
+        "font": "Computer Modern",
+        "reference": "S",
+        "corrected": "𝒮"
+      },
+      {
+        "label": "t0243",
+        "font": "Computer Modern",
+        "reference": "H",
+        "corrected": "ℋ"
+      },
+      {
+        "label": "t0247",
+        "font": "Computer Modern",
+        "reference": "⇠",
+        "corrected": "∼"
+      },
+      {
+        "label": "t0251",
+        "font": "Computer Modern",
+        "reference": "S",
+        "corrected": "𝒮"
+      },
+      {
+        "label": "t0254",
+        "font": "Computer Modern",
+        "reference": "P",
+        "corrected": "𝒫"
+      },
+      {
+        "label": "t0260",
+        "font": "Computer Modern",
+        "reference": "D",
+        "corrected": "𝒟"
+      },
+      {
+        "label": "t0262",
+        "font": "Computer Modern",
+        "reference": "{D",
+        "corrected": "{𝒟"
+      },
+      {
+        "label": "t0265",
+        "font": "Computer Modern",
+        "reference": "D",
+        "corrected": "𝒟"
+      },
+      {
+        "label": "t0269",
+        "font": "Computer Modern",
+        "reference": "P",
+        "corrected": "𝒫"
+      },
+      {
+        "label": "t0278",
+        "font": "Computer Modern",
+        "reference": "✓",
+        "corrected": "θ"
+      },
+      {
+        "label": "t0280",
+        "font": "Computer Modern",
+        "reference": "!",
+        "corrected": "ω"
+      },
+      {
+        "label": "t0282",
+        "font": "Computer Modern",
+        "reference": "✓",
+        "corrected": "θ"
+      },
+      {
+        "label": "t0284",
+        "font": "Computer Modern",
+        "reference": "⇤",
+        "corrected": "∗"
+      },
+      {
+        "label": "t0299",
+        "font": "Computer Modern",
+        "reference": "✓",
+        "corrected": "θ"
+      },
+      {
+        "label": "t0301",
+        "font": "Computer Modern",
+        "reference": "!",
+        "corrected": "ω"
+      },
+      {
+        "label": "t0303",
+        "font": "Computer Modern",
+        "reference": "✓",
+        "corrected": "θ"
+      },
+      {
+        "label": "t0305",
+        "font": "Computer Modern",
+        "reference": "⇤",
+        "corrected": "∗"
+      }
+    ],
+    "n_labels": 317,
+    "n_colors": 12,
+    "n_fonts": 19,
+    "n_assets": 2,
+    "n_lines": 751
+  },
+  "corrections_vs_reference_svg": [
+    {
+      "label": "t0028",
+      "font": "Computer Modern",
+      "reference": "S",
+      "corrected": "𝒮"
+    },
+    {
+      "label": "t0031",
+      "font": "Computer Modern",
+      "reference": "S",
+      "corrected": "𝒮"
+    },
+    {
+      "label": "t0034",
+      "font": "Computer Modern",
+      "reference": "H",
+      "corrected": "ℋ"
+    },
+    {
+      "label": "t0040",
+      "font": "Computer Modern",
+      "reference": "P",
+      "corrected": "𝒫"
+    },
+    {
+      "label": "t0050",
+      "font": "Computer Modern",
+      "reference": "✓",
+      "corrected": "θ"
+    },
+    {
+      "label": "t0052",
+      "font": "Computer Modern",
+      "reference": "!",
+      "corrected": "ω"
+    },
+    {
+      "label": "t0054",
+      "font": "Computer Modern",
+      "reference": "✓",
+      "corrected": "θ"
+    },
+    {
+      "label": "t0056",
+      "font": "Computer Modern",
+      "reference": "⇤",
+      "corrected": "∗"
+    },
+    {
+      "label": "t0071",
+      "font": "Computer Modern",
+      "reference": "✓",
+      "corrected": "θ"
+    },
+    {
+      "label": "t0073",
+      "font": "Computer Modern",
+      "reference": "!",
+      "corrected": "ω"
+    },
+    {
+      "label": "t0075",
+      "font": "Computer Modern",
+      "reference": "✓",
+      "corrected": "θ"
+    },
+    {
+      "label": "t0077",
+      "font": "Computer Modern",
+      "reference": "⇤",
+      "corrected": "∗"
+    },
+    {
+      "label": "t0097",
+      "font": "Computer Modern",
+      "reference": "!",
+      "corrected": "ω"
+    },
+    {
+      "label": "t0099",
+      "font": "Computer Modern",
+      "reference": "✓",
+      "corrected": "θ"
+    },
+    {
+      "label": "t0101",
+      "font": "Computer Modern",
+      "reference": "⇤",
+      "corrected": "∗"
+    },
+    {
+      "label": "t0102",
+      "font": "Computer Modern",
+      "reference": " ",
+      "corrected": "←"
+    },
+    {
+      "label": "t0104",
+      "font": "Computer Modern",
+      "reference": "!",
+      "corrected": "ω"
+    },
+    {
+      "label": "t0106",
+      "font": "Computer Modern",
+      "reference": "✓",
+      "corrected": "θ"
+    },
+    {
+      "label": "t0108",
+      "font": "Computer Modern",
+      "reference": "2",
+      "corrected": "∈"
+    },
+    {
+      "label": "t0109",
+      "font": "Computer Modern",
+      "reference": "⌦",
+      "corrected": "Ω"
+    },
+    {
+      "label": "t0111",
+      "font": "Computer Modern",
+      "reference": "✓",
+      "corrected": "θ"
+    },
+    {
+      "label": "t0113",
+      "font": "Computer Modern",
+      "reference": "L",
+      "corrected": "ℒ"
+    },
+    {
+      "label": "t0116",
+      "font": "Computer Modern",
+      "reference": "✓",
+      "corrected": "θ"
+    },
+    {
+      "label": "t0118",
+      "font": "Computer Modern",
+      "reference": "!",
+      "corrected": "ω"
+    },
+    {
+      "label": "t0120",
+      "font": "Computer Modern",
+      "reference": "✓",
+      "corrected": "θ"
+    },
+    {
+      "label": "t0123",
+      "font": "Computer Modern",
+      "reference": "D",
+      "corrected": "𝒟"
+    },
+    {
+      "label": "t0128",
+      "font": "Computer Modern",
+      "reference": "✓",
+      "corrected": "θ"
+    },
+    {
+      "label": "t0130",
+      "font": "Computer Modern",
+      "reference": "!",
+      "corrected": "ω"
+    },
+    {
+      "label": "t0132",
+      "font": "Computer Modern",
+      "reference": "✓",
+      "corrected": "θ"
+    },
+    {
+      "label": "t0134",
+      "font": "Computer Modern",
+      "reference": "⇠",
+      "corrected": "∼"
+    },
+    {
+      "label": "t0138",
+      "font": "Computer Modern",
+      "reference": "H",
+      "corrected": "ℋ"
+    },
+    {
+      "label": "t0144",
+      "font": "Computer Modern",
+      "reference": "P",
+      "corrected": "𝒫"
+    },
+    {
+      "label": "t0150",
+      "font": "Computer Modern",
+      "reference": "S",
+      "corrected": "𝒮"
+    },
+    {
+      "label": "t0155",
+      "font": "Computer Modern",
+      "reference": "✓",
+      "corrected": "θ"
+    },
+    {
+      "label": "t0157",
+      "font": "Computer Modern",
+      "reference": "!",
+      "corrected": "ω"
+    },
+    {
+      "label": "t0159",
+      "font": "Computer Modern",
+      "reference": "✓",
+      "corrected": "θ"
+    },
+    {
+      "label": "t0161",
+      "font": "Computer Modern",
+      "reference": "⇤",
+      "corrected": "∗"
+    },
+    {
+      "label": "t0165",
+      "font": "Computer Modern",
+      "reference": "L",
+      "corrected": "ℒ"
+    },
+    {
+      "label": "t0168",
+      "font": "Computer Modern",
+      "reference": "✓",
+      "corrected": "θ"
+    },
+    {
+      "label": "t0170",
+      "font": "Computer Modern",
+      "reference": "!",
+      "corrected": "ω"
+    },
+    {
+      "label": "t0172",
+      "font": "Computer Modern",
+      "reference": "✓",
+      "corrected": "θ"
+    },
+    {
+      "label": "t0174",
+      "font": "Computer Modern",
+      "reference": "⇤",
+      "corrected": "∗"
+    },
+    {
+      "label": "t0176",
+      "font": "Computer Modern",
+      "reference": "D",
+      "corrected": "𝒟"
+    },
+    {
+      "label": "t0186",
+      "font": "Computer Modern",
+      "reference": "✓",
+      "corrected": "θ"
+    },
+    {
+      "label": "t0188",
+      "font": "Computer Modern",
+      "reference": "!",
+      "corrected": "ω"
+    },
+    {
+      "label": "t0190",
+      "font": "Computer Modern",
+      "reference": "✓",
+      "corrected": "θ"
+    },
+    {
+      "label": "t0192",
+      "font": "Computer Modern",
+      "reference": "⇤",
+      "corrected": "∗"
+    },
+    {
+      "label": "t0194",
+      "font": "Computer Modern",
+      "reference": "D",
+      "corrected": "𝒟"
+    },
+    {
+      "label": "t0203",
+      "font": "Computer Modern",
+      "reference": "P",
+      "corrected": "𝒫"
+    },
+    {
+      "label": "t0207",
+      "font": "Computer Modern",
+      "reference": " ",
+      "corrected": "←"
+    },
+    {
+      "label": "t0208",
+      "font": "Computer Modern",
+      "reference": "P",
+      "corrected": "𝒫"
+    },
+    {
+      "label": "t0216",
+      "font": "Computer Modern",
+      "reference": "✓",
+      "corrected": "θ"
+    },
+    {
+      "label": "t0218",
+      "font": "Computer Modern",
+      "reference": "!",
+      "corrected": "ω"
+    },
+    {
+      "label": "t0220",
+      "font": "Computer Modern",
+      "reference": "✓",
+      "corrected": "θ"
+    },
+    {
+      "label": "t0222",
+      "font": "Computer Modern",
+      "reference": "⇤",
+      "corrected": "∗"
+    },
+    {
+      "label": "t0240",
+      "font": "Computer Modern",
+      "reference": "S",
+      "corrected": "𝒮"
+    },
+    {
+      "label": "t0243",
+      "font": "Computer Modern",
+      "reference": "H",
+      "corrected": "ℋ"
+    },
+    {
+      "label": "t0247",
+      "font": "Computer Modern",
+      "reference": "⇠",
+      "corrected": "∼"
+    },
+    {
+      "label": "t0251",
+      "font": "Computer Modern",
+      "reference": "S",
+      "corrected": "𝒮"
+    },
+    {
+      "label": "t0254",
+      "font": "Computer Modern",
+      "reference": "P",
+      "corrected": "𝒫"
+    },
+    {
+      "label": "t0260",
+      "font": "Computer Modern",
+      "reference": "D",
+      "corrected": "𝒟"
+    },
+    {
+      "label": "t0262",
+      "font": "Computer Modern",
+      "reference": "{D",
+      "corrected": "{𝒟"
+    },
+    {
+      "label": "t0265",
+      "font": "Computer Modern",
+      "reference": "D",
+      "corrected": "𝒟"
+    },
+    {
+      "label": "t0269",
+      "font": "Computer Modern",
+      "reference": "P",
+      "corrected": "𝒫"
+    },
+    {
+      "label": "t0278",
+      "font": "Computer Modern",
+      "reference": "✓",
+      "corrected": "θ"
+    },
+    {
+      "label": "t0280",
+      "font": "Computer Modern",
+      "reference": "!",
+      "corrected": "ω"
+    },
+    {
+      "label": "t0282",
+      "font": "Computer Modern",
+      "reference": "✓",
+      "corrected": "θ"
+    },
+    {
+      "label": "t0284",
+      "font": "Computer Modern",
+      "reference": "⇤",
+      "corrected": "∗"
+    },
+    {
+      "label": "t0299",
+      "font": "Computer Modern",
+      "reference": "✓",
+      "corrected": "θ"
+    },
+    {
+      "label": "t0301",
+      "font": "Computer Modern",
+      "reference": "!",
+      "corrected": "ω"
+    },
+    {
+      "label": "t0303",
+      "font": "Computer Modern",
+      "reference": "✓",
+      "corrected": "θ"
+    },
+    {
+      "label": "t0305",
+      "font": "Computer Modern",
+      "reference": "⇤",
+      "corrected": "∗"
+    }
+  ],
+  "status": "VISUAL_MATCH",
+  "status_reason": "Bố cục, hình học, màu và thứ tự lớp trùng SVG tham chiếu; 72 chỗ đã sửa theo bản in vì SVG tham chiếu sai/thiếu (mã hoá font, ký hiệu, ảnh bị mất); so với bản in còn 0.18% pixel lệch sau dung sai 2px."
+}

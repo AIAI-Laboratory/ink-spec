@@ -1,0 +1,272 @@
+{
+  "id": "icml23-0031_fig1",
+  "title": "Robust Speech Recognition via Large-Scale Weak Supervision",
+  "paper_url": "https://proceedings.mlr.press/v202/radford23a.html",
+  "sources": {
+    "reference_svg": "figgenie-references/ung-vien-dung-truc-tiep/icml23-0031_fig1.svg",
+    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/icml23-0031_fig1.webp",
+    "image_version": "print",
+    "style_template": "DiagramSkills/draw.py (mẫu dựng SVG bằng xml.etree)",
+    "paper_pdf": "không dùng — SVG vector trích từ PDF đã có sẵn"
+  },
+  "method": "Dựng lại toàn bộ phần tử vector của hình (khối, đường, mũi tên, chữ, ký hiệu) bằng phần tử SVG chỉnh sửa được; ảnh raster chỉ dùng cho vùng hình gốc vốn là ảnh.",
+  "checks": {
+    "draw_py_rerun": {
+      "ok": true,
+      "seconds": 1.01,
+      "renderer": "chrome",
+      "stdout": "wrote fig.svg, fig.pdf, fig.png (300 dpi) bằng chrome\n",
+      "stderr": ""
+    },
+    "pixel_same_conditions": {
+      "renderer": "Chrome headless",
+      "size": [
+        1019,
+        769
+      ],
+      "device_scale": 2.0833,
+      "background": "white",
+      "fonts": "cùng chồng font (fonts.py) cho cả hai",
+      "same_size": true,
+      "differing_pixels": 0,
+      "max_channel_diff": 0
+    },
+    "pixel_cross_check_rsvg": {
+      "differing_pixels": 0,
+      "max_channel_diff": 0
+    },
+    "text_content": {
+      "identical": true,
+      "n_text_runs": 210,
+      "sample": [
+        "⋯",
+        "⋯",
+        "2",
+        "× Conv1D + GELU",
+        "⋮",
+        "cross attention",
+        "Log-Mel Spectrogram",
+        "~",
+        "SOT",
+        "EN",
+        "TRANS-",
+        "CRIBE",
+        "0.0",
+        "The",
+        "quick",
+        "Tokens in Multitask Training Format",
+        "Transformer",
+        "Encoder Blocks",
+        "Transformer",
+        "Decoder Blocks",
+        "EN",
+        "0.0",
+        "The",
+        "quick",
+        "brown",
+        "⋮",
+        "⋮",
+        "next-token",
+        "prediction",
+        "Sinusoidal",
+        "Positional",
+        "Encoding",
+        "Learned",
+        "Positional",
+        "Encoding",
+        "Multitask training data (680k hours)",
+        "Sequence-to-sequence learning",
+        "Multitask training format",
+        "English transcription",
+        "Any-to-English speech translation"
+      ],
+      "mismatches": []
+    },
+    "element_counts": {
+      "identical": true,
+      "counts": {
+        "svg": 1,
+        "style": 1,
+        "defs": 1,
+        "clipPath": 4,
+        "path": 330,
+        "g": 5,
+        "text": 210,
+        "tspan": 210,
+        "image": 1
+      }
+    },
+    "colors": {
+      "identical": true,
+      "n": 24
+    },
+    "embedded_images": {
+      "identical": true,
+      "n": 1
+    },
+    "geometry_layer_order": {
+      "identical": true,
+      "n_elements": 763,
+      "first_mismatch": null,
+      "note": "So từng phần tử theo thứ tự chồng lớp: thẻ, path/toạ độ, transform, clip, màu, nét, chữ, điểm đầu/cuối mũi tên. Riêng font-family được so sau khi áp cùng chồng font."
+    },
+    "text_runs_vs_print": {
+      "n_checked": 210,
+      "n_suspect": 10,
+      "suspects": [
+        {
+          "run": 54,
+          "label": "t0054",
+          "text": "🗣",
+          "mismatch": 0.297,
+          "box_print_px": [
+            36,
+            99,
+            58,
+            123
+          ]
+        },
+        {
+          "run": 66,
+          "label": "t0066",
+          "text": "🗣",
+          "mismatch": 0.294,
+          "box_print_px": [
+            36,
+            193,
+            58,
+            217
+          ]
+        },
+        {
+          "run": 78,
+          "label": "t0078",
+          "text": "🗣",
+          "mismatch": 0.29,
+          "box_print_px": [
+            36,
+            287,
+            58,
+            311
+          ]
+        },
+        {
+          "run": 117,
+          "label": "t0117",
+          "text": "🔊",
+          "mismatch": 0.208,
+          "box_print_px": [
+            36,
+            378,
+            64,
+            406
+          ]
+        },
+        {
+          "run": 99,
+          "label": "t0099",
+          "text": "📝",
+          "mismatch": 0.111,
+          "box_print_px": [
+            36,
+            313,
+            64,
+            341
+          ]
+        },
+        {
+          "run": 73,
+          "label": "t0073",
+          "text": "📝",
+          "mismatch": 0.103,
+          "box_print_px": [
+            36,
+            219,
+            64,
+            247
+          ]
+        },
+        {
+          "run": 61,
+          "label": "t0061",
+          "text": "📝",
+          "mismatch": 0.102,
+          "box_print_px": [
+            36,
+            125,
+            64,
+            153
+          ]
+        },
+        {
+          "run": 121,
+          "label": "t0121",
+          "text": "📝",
+          "mismatch": 0.101,
+          "box_print_px": [
+            36,
+            406,
+            64,
+            434
+          ]
+        },
+        {
+          "run": 32,
+          "label": "t0032",
+          "text": "⋮",
+          "mismatch": 0.07,
+          "box_print_px": [
+            588,
+            172,
+            610,
+            198
+          ]
+        },
+        {
+          "run": 6,
+          "label": "t0006",
+          "text": "⋮",
+          "mismatch": 0.069,
+          "box_print_px": [
+            728,
+            176,
+            752,
+            202
+          ]
+        }
+      ],
+      "threshold": ">6% pixel lệch trong khung chữ (dung sai 2px)"
+    },
+    "vs_print_image_missing_regions": [],
+    "vs_print_image": {
+      "size": [
+        1019,
+        770
+      ],
+      "missing_in_redraw_pct": 0.136,
+      "extra_in_redraw_pct": 0.072,
+      "strict_pct_pixels_diff_gt64": 4.823,
+      "tolerance": "2px, ngưỡng xám 60",
+      "lowres_embedded_images": [],
+      "note": "SVG tham chiếu render trong cùng điều kiện cho đúng các con số này (bản dựng trùng pixel với tham chiếu)."
+    }
+  },
+  "remaining_differences": [],
+  "files": {
+    "diff_vs_reference_svg": "qa_diff_vs_reference_svg.png (đỏ = pixel khác; toàn xám nhạt = trùng khớp)",
+    "overlay_vs_print": "qa_overlay_vs_print.png (đen = trùng, xanh dương = chỉ có ở bản in, đỏ = chỉ có ở bản dựng)",
+    "compare_print": "qa_compare_print.png (trên: bản in; giữa: bản dựng; dưới: vùng lệch có dung sai)"
+  },
+  "checked_at": "2026-12-12T19:25:03",
+  "transpile": {
+    "corrections": [],
+    "n_labels": 210,
+    "n_colors": 24,
+    "n_fonts": 8,
+    "n_assets": 1,
+    "n_lines": 762
+  },
+  "corrections_vs_reference_svg": [],
+  "status": "EXACT",
+  "status_reason": "draw.py chạy lại được; trùng từng pixel với SVG tham chiếu (Chrome, cùng kích thước/nền/font; kiểm tra chéo rsvg); chữ, phần tử, màu, ảnh, thứ tự lớp trùng hoàn toàn; so với bản in chỉ lệch 0.21% pixel sau dung sai 2px."
+}

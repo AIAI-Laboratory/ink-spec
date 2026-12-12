@@ -1,0 +1,84 @@
+{
+  "id": "icml24-0054_g1",
+  "title": "Memoria: Resolving Fateful Forgetting Problem through Human-Inspired Memory Architecture",
+  "paper_url": "https://proceedings.mlr.press/v235/park24a.html",
+  "sources": {
+    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/anh-lon/icml24-0054_g1.jpg",
+    "reference_resolution": {
+      "width": 1236,
+      "height": 464
+    },
+    "reference_source": {
+      "type": "gallery",
+      "url": "https://raw.githubusercontent.com/qwdwqfwq/topconf-paper-figure-gallery/main/images/icml/final/icml2024-0608.jpg"
+    },
+    "reference_validation": "matched_thumbnail",
+    "thumbnail": "figgenie-references/ung-vien-dung-truc-tiep/icml24-0054_g1.webp",
+    "style_template": "DiagramSkills/draw.py"
+  },
+  "method": "Không có SVG/vector gốc: dựng lại từ ảnh raster lớn. Chữ được OCR hai lượt (phải đọc giống nhau), rồi kiểm chứng bằng cách vẽ lại với font ứng viên và so từng ký tự, khoảng trắng với ảnh gốc; chỉ chữ qua kiểm chứng mới thành <text>. Khối, viền, mũi tên, ký hiệu, công thức và chữ chưa kiểm chứng được vector hoá theo lớp màu thành <path>/<rect>. Vùng ảnh chụp/render được nhúng nguyên trạng.",
+  "checks": {
+    "draw_py_rerun": {
+      "ok": true,
+      "stdout": "wrote fig.svg, fig.pdf, fig.png (300 dpi) bằng chrome\n",
+      "stderr": ""
+    },
+    "vs_reference_image": {
+      "renderer": "Chrome headless",
+      "size": [
+        1236,
+        464
+      ],
+      "missing_in_redraw_pct": 0.014,
+      "extra_in_redraw_pct": 0.005,
+      "strict_pct_pixels_diff_gt64": 0.94,
+      "mean_abs_diff": 3.95,
+      "tolerance": "2px, ngưỡng xám 60",
+      "large_mismatch_regions": []
+    },
+    "text": {
+      "n_ocr_words_agreed": 6,
+      "n_editable_text": 3,
+      "mean_render_match": 0.963,
+      "labels": [],
+      "note": "Mỗi nhãn đã được vẽ lại và so từng ký tự với ảnh gốc (thiếu ≤20%, thừa ≤25% trong cột ký tự; khoảng trắng giữa từ phải trùng). Chữ không đạt được giữ dạng nét vector (đúng hình, chưa sửa được như chữ)."
+    },
+    "shapes": {
+      "n": 8125,
+      "n_rect": 1
+    },
+    "embedded_images": {
+      "n": 0,
+      "regions_px": []
+    },
+    "color_region_diff": {
+      "pct_area_blur_diff_gt20": 0.139,
+      "regions_px": [],
+      "note": "So ảnh làm mờ σ=2px: vùng màu/dải chuyển màu/chi tiết lệch rõ."
+    }
+  },
+  "remaining_differences": [
+    "Chữ chỉnh sửa được: 3 nhãn; phần chữ còn lại (công thức, ký hiệu, chữ nhỏ/mờ) ở dạng nét vector.",
+    "Hình học được vector hoá từ ảnh ~150 dpi nên mép khối/đường mảnh có thể lệch ≤1–2 px và hơi gợn.",
+    "Font: chọn font cùng loại khớp nhất (Arial/Liberation Sans, Times/Liberation Serif, Calibri/Carlito, Courier) — không phải font gốc của bài."
+  ],
+  "files": {
+    "compare": "qa_compare_reference.png (trên: ảnh tham chiếu; giữa: bản dựng; dưới: vùng lệch)",
+    "overlay": "qa_overlay_vs_reference.png (đen = trùng, xanh dương = chỉ ở tham chiếu, đỏ = chỉ ở bản dựng)"
+  },
+  "checked_at": "2026-12-12T21:21:35",
+  "build": {
+    "n_gradients": 0,
+    "n_repair_shapes": 120,
+    "font_family": "serif",
+    "n_ocr_words": 6,
+    "n_text_elements": 3,
+    "n_shapes": 8125,
+    "n_rects": 1,
+    "n_images": 0,
+    "text_iou_mean": 0.963,
+    "seconds": 6.1
+  },
+  "status": "VISUAL_MATCH",
+  "status_reason": "Bố cục, khối, đường nối, màu và chữ khớp ảnh tham chiếu; còn 0.02% pixel lệch sau dung sai 2px. Không tính EXACT vì nguồn là ảnh raster, không có vector gốc để khớp từng pixel."
+}

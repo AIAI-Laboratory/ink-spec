@@ -1,0 +1,87 @@
+def _css_size():
+    """Kích thước canvas theo CSS px (SVG không đơn vị = px; 'pt' = 4/3 px)."""
+    def conv(v):
+        m = re.match(r'\s*([0-9.]+)\s*(pt|px)?', v)
+        num, unit = float(m.group(1)), m.group(2)
+        return num * 4 / 3 if unit == 'pt' else num, (96 if unit != 'pt' else 72)
+    (w, base), (h, _) = conv(CANVAS['width']), conv(CANVAS['height'])
+    # Hình trích từ PDF: 1 đơn vị = 1 pt trên giấy, nên DPI tính theo 72 đơn vị / inch.
+    units_per_inch = 72.0 if not CANVAS['width'].strip().endswith('px') else 96.0
+    return w, h, units_per_inch
+
+
+def _chrome_exe():
+    import os
+    import shutil
+    for c in (os.environ.get('CHROME_PATH'), '/usr/bin/google-chrome', '/usr/bin/chromium', '/usr/bin/chromium-browser',
+              '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
+              '/Applications/Chromium.app/Contents/MacOS/Chromium', shutil.which('google-chrome') or ''):
+        if c and os.path.exists(c):
+            return c
+    return None
+
+
+def render_chrome(svg_path, png_path, pdf_path, dpi):
+    from playwright.sync_api import sync_playwright
+    w, h, upi = _css_size()
+    scale = dpi / upi
+    with sync_playwright() as p:
+        exe = _chrome_exe()
+        browser = p.chromium.launch(**({'executable_path': exe} if exe else {}))
+        page = browser.new_page(viewport={'width': max(1, int(w + 0.999)), 'height': max(1, int(h + 0.999))},
+                                device_scale_factor=scale)
+        page.goto(Path(svg_path).resolve().as_uri())
+        png_path.write_bytes(page.screenshot(clip={'x': 0, 'y': 0, 'width': w, 'height': h}, omit_background=False))
+        # Giữ đúng khổ giấy của hình gốc: 1 đơn vị SVG = 1 pt (như trang PDF bài báo).
+        k = 96.0 / upi
+        pdf_path.write_bytes(page.pdf(width=f'{w * k / 96:.5f}in', height=f'{h * k / 96 + 0.0002:.5f}in', scale=k,
+                                      print_background=True,
+                                      margin={'top': '0', 'right': '0', 'bottom': '0', 'left': '0'}, page_ranges='1'))
+        browser.close()
+    return 'chrome'
+
+
+def render_rsvg(svg_path, png_path, pdf_path, dpi):
+    import subprocess
+    subprocess.run(['rsvg-convert', '-d', str(dpi), '-p', str(dpi), '-b', 'white', '-o', str(png_path), str(svg_path)], check=True)
+    subprocess.run(['rsvg-convert', '-f', 'pdf', '-o', str(pdf_path), str(svg_path)], check=True)
+    return 'rsvg-convert'
+
+
+def render_cairosvg(svg_path, png_path, pdf_path, dpi):
+    import cairosvg
+    cairosvg.svg2png(url=str(svg_path), write_to=str(png_path), dpi=dpi, scale=dpi / 72, background_color='white')
+    cairosvg.svg2pdf(url=str(svg_path), write_to=str(pdf_path))
+    return 'cairosvg'
+
+
+def render_pymupdf(svg_path, png_path, pdf_path, dpi):
+    import pymupdf as fitz
+    pdf_bytes = fitz.open(str(svg_path)).convert_to_pdf()
+    pdf_path.write_bytes(pdf_bytes)
+    png_path.write_bytes(fitz.open('pdf', pdf_bytes)[0].get_pixmap(dpi=dpi, alpha=False).tobytes('png'))
+    return 'pymupdf (không hỗ trợ nét đứt và vị trí từng ký tự)'
+
+
+def write(root):
+    body = ET.tostring(root, encoding='unicode')
+    svg_path = OUT / 'fig.svg'
+    svg_path.write_text('<?xml version="1.0" encoding="utf-8"?>\n' + body + '\n', encoding='utf-8')
+    w, h, upi = _css_size()
+    dpi = PNG_DPI
+    while (w / upi) * (h / upi) * dpi * dpi > 40e6 and dpi > 72:
+        dpi -= 25
+    errors = []
+    for backend in (render_chrome, render_rsvg, render_cairosvg, render_pymupdf):
+        try:
+            used = backend(svg_path, OUT / 'fig.png', OUT / 'fig.pdf', dpi)
+            print(f'wrote fig.svg, fig.pdf, fig.png ({dpi} dpi) bằng {used}')
+            return used
+        except Exception as e:  # thử renderer kế tiếp
+            errors.append(f'{backend.__name__}: {e}')
+            print(f'[{backend.__name__}] lỗi, thử renderer kế tiếp: {str(e)[:200]}')
+    raise SystemExit('Không render được PNG/PDF:\n' + '\n'.join(errors))
+
+
+if __name__ == '__main__':
+    write(build())

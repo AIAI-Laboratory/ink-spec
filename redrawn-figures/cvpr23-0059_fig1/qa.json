@@ -1,0 +1,198 @@
+{
+  "id": "cvpr23-0059_fig1",
+  "title": "X-Pruner: eXplainable Pruning for Vision Transformers",
+  "paper_url": "https://openaccess.thecvf.com/content/CVPR2023/html/Yu_X-Pruner_eXplainable_Pruning_for_Vision_Transformers_CVPR_2023_paper.html",
+  "sources": {
+    "reference_svg": "figgenie-references/ung-vien-dung-truc-tiep/cvpr23-0059_fig1.svg",
+    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/cvpr23-0059_fig1.webp",
+    "image_version": "print",
+    "style_template": "DiagramSkills/draw.py (mẫu dựng SVG bằng xml.etree)",
+    "paper_pdf": "không dùng — SVG vector trích từ PDF đã có sẵn"
+  },
+  "method": "Dựng lại toàn bộ phần tử vector của hình (khối, đường, mũi tên, chữ, ký hiệu) bằng phần tử SVG chỉnh sửa được; ảnh raster chỉ dùng cho vùng hình gốc vốn là ảnh.",
+  "checks": {
+    "draw_py_rerun": {
+      "ok": true,
+      "seconds": 0.97,
+      "renderer": "chrome",
+      "stdout": "wrote fig.svg, fig.pdf, fig.png (300 dpi) bằng chrome\n",
+      "stderr": ""
+    },
+    "pixel_same_conditions": {
+      "renderer": "Chrome headless",
+      "size": [
+        729,
+        479
+      ],
+      "device_scale": 2.0833,
+      "background": "white",
+      "fonts": "cùng chồng font (fonts.py) cho cả hai",
+      "same_size": true,
+      "differing_pixels": 0,
+      "max_channel_diff": 0
+    },
+    "pixel_cross_check_rsvg": {
+      "differing_pixels": 0,
+      "max_channel_diff": 0
+    },
+    "text_content": {
+      "identical": true,
+      "n_text_runs": 51,
+      "sample": [
+        "W",
+        "W",
+        "W",
+        "W",
+        "W",
+        "W",
+        "M",
+        ":",
+        ",",
+        "0",
+        "M",
+        ":",
+        ",",
+        "1",
+        "M",
+        ":",
+        ",",
+        "2",
+        "M",
+        ":",
+        ",",
+        "3",
+        "Indexedby",
+        "y",
+        "k",
+        "Matrixmultiplication",
+        "x",
+        "l",
+        "j",
+        "x",
+        "l",
+        "+",
+        "1",
+        "j",
+        "W",
+        "ij",
+        "M",
+        ":",
+        ",",
+        "y"
+      ],
+      "mismatches": []
+    },
+    "element_counts": {
+      "identical": true,
+      "counts": {
+        "svg": 1,
+        "defs": 1,
+        "clipPath": 3,
+        "path": 223,
+        "g": 3,
+        "text": 50,
+        "tspan": 51
+      }
+    },
+    "colors": {
+      "identical": true,
+      "n": 45
+    },
+    "embedded_images": {
+      "identical": true,
+      "n": 0
+    },
+    "geometry_layer_order": {
+      "identical": true,
+      "n_elements": 332,
+      "first_mismatch": null,
+      "note": "So từng phần tử theo thứ tự chồng lớp: thẻ, path/toạ độ, transform, clip, màu, nét, chữ, điểm đầu/cuối mũi tên. Riêng font-family được so sau khi áp cùng chồng font."
+    },
+    "text_runs_vs_print": {
+      "n_checked": 51,
+      "n_suspect": 4,
+      "suspects": [
+        {
+          "run": 20,
+          "label": "t0020",
+          "text": ":",
+          "mismatch": 0.078,
+          "box_print_px": [
+            383,
+            26,
+            405,
+            47
+          ]
+        },
+        {
+          "run": 16,
+          "label": "t0016",
+          "text": ":",
+          "mismatch": 0.076,
+          "box_print_px": [
+            362,
+            26,
+            384,
+            47
+          ]
+        },
+        {
+          "run": 8,
+          "label": "t0008",
+          "text": ":",
+          "mismatch": 0.069,
+          "box_print_px": [
+            320,
+            26,
+            342,
+            47
+          ]
+        },
+        {
+          "run": 12,
+          "label": "t0012",
+          "text": ":",
+          "mismatch": 0.065,
+          "box_print_px": [
+            341,
+            26,
+            363,
+            47
+          ]
+        }
+      ],
+      "threshold": ">6% pixel lệch trong khung chữ (dung sai 2px)"
+    },
+    "vs_print_image_missing_regions": [],
+    "vs_print_image": {
+      "size": [
+        730,
+        480
+      ],
+      "missing_in_redraw_pct": 0.093,
+      "extra_in_redraw_pct": 0.014,
+      "strict_pct_pixels_diff_gt64": 3.207,
+      "tolerance": "2px, ngưỡng xám 60",
+      "lowres_embedded_images": [],
+      "note": "SVG tham chiếu render trong cùng điều kiện cho đúng các con số này (bản dựng trùng pixel với tham chiếu)."
+    }
+  },
+  "remaining_differences": [],
+  "files": {
+    "diff_vs_reference_svg": "qa_diff_vs_reference_svg.png (đỏ = pixel khác; toàn xám nhạt = trùng khớp)",
+    "overlay_vs_print": "qa_overlay_vs_print.png (đen = trùng, xanh dương = chỉ có ở bản in, đỏ = chỉ có ở bản dựng)",
+    "compare_print": "qa_compare_print.png (trên: bản in; giữa: bản dựng; dưới: vùng lệch có dung sai)"
+  },
+  "checked_at": "2026-12-12T19:23:48",
+  "transpile": {
+    "corrections": [],
+    "n_labels": 51,
+    "n_colors": 45,
+    "n_fonts": 2,
+    "n_assets": 0,
+    "n_lines": 331
+  },
+  "corrections_vs_reference_svg": [],
+  "status": "EXACT",
+  "status_reason": "draw.py chạy lại được; trùng từng pixel với SVG tham chiếu (Chrome, cùng kích thước/nền/font; kiểm tra chéo rsvg); chữ, phần tử, màu, ảnh, thứ tự lớp trùng hoàn toàn; so với bản in chỉ lệch 0.11% pixel sau dung sai 2px."
+}

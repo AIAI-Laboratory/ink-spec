@@ -1,0 +1,35 @@
+{
+ "charmap": {
+  "AAAAAI+CambriaMath": {
+   "!": "𝑖",
+   "#": "𝑡",
+   "%": "𝜃",
+   "&": "0",
+   "'": "+"
+  },
+  "AAAAAQ+CambriaMath": {
+   "!": "𝜃",
+   "#": "𝑡",
+   "%": "𝑠",
+   "&": "−",
+   "'": "1"
+  }
+ },
+ "labels": {
+  "t0041": "𝑗",
+  "t0056": "𝑗",
+  "t0069": "𝑗",
+  "t0117": "𝑗",
+  "t0138": "𝑗",
+  "t0046": "𝑖",
+  "t0051": "𝑖",
+  "t0063": "𝑖",
+  "t0124": "𝑖",
+  "t0127": "𝑖",
+  "t0145": "𝑖",
+  "t0177": "1"
+ },
+ "notes": [
+  "Hai subset Cambria Math (AAAAAI, AAAAAQ) không có bảng Unicode và dùng trùng mã cho nhiều glyph (vd. '(' vừa là ngoặc vừa là chỉ số j); đã đọc lại từng chỉ số i, j, t, θ, s, 0, +1, −1 theo bản in."
+ ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": "neurips25-0246_fig1",
+  "title": "Hybrid-Balance GFlowNet for Solving Vehicle Routing Problems",
+  "paper_url": "https://arxiv.org/abs/2510.04792",
+  "sources": {
+    "reference_svg": "figgenie-references/ung-vien-dung-truc-tiep/neurips25-0246_fig1.svg",
+    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/neurips25-0246_fig1.webp",
+    "image_version": "print",
+    "style_template": "DiagramSkills/draw.py (mẫu dựng SVG bằng xml.etree)",
+    "paper_pdf": "không dùng — SVG vector trích từ PDF đã có sẵn"
+  },
+  "method": "Dựng lại toàn bộ phần tử vector của hình (khối, đường, mũi tên, chữ, ký hiệu) bằng phần tử SVG chỉnh sửa được; ảnh raster chỉ dùng cho vùng hình gốc vốn là ảnh.",
+  "checks": {
+    "draw_py_rerun": {
+      "ok": true,
+      "seconds": 0.77,
+      "renderer": "chrome",
+      "stdout": "wrote fig.svg, fig.pdf, fig.png (300 dpi) bằng chrome\n",
+      "stderr": ""
+    },
+    "pixel_same_conditions": {
+      "renderer": "Chrome headless",
+      "size": [
+        815,
+        375
+      ],
+      "device_scale": 2.0833,
+      "background": "white",
+      "fonts": "cùng chồng font (fonts.py) cho cả hai",
+      "same_size": true,
+      "differing_pixels": 0,
+      "max_channel_diff": 0
+    },
+    "pixel_cross_check_rsvg": {
+      "differing_pixels": 0,
+      "max_channel_diff": 0
+    },
+    "text_content": {
+      "identical": true,
+      "n_text_runs": 62,
+      "sample": [
+        "HBG",
+        "Loss",
+        "Current State ",
+        "S",
+        "t",
+        "Trajectory generation",
+        "Next State ",
+        "S",
+        "t+1",
+        "Trajectory",
+        "Local Search",
+        "GFACS ",
+        "Energy ",
+        "Reshaping",
+        "GFACS ",
+        "TB Loss",
+        "Discriminator",
+        "AGFN ",
+        "TB Loss",
+        "GFACS",
+        "AGFN",
+        "TB Training",
+        "Node Embedding",
+        "v",
+        "1",
+        "v",
+        "2",
+        "…",
+        "v",
+        "k",
+        "Linear Layer",
+        "Z",
+        "(",
+        "S",
+        "t+1",
+        ")",
+        "R",
+        "(",
+        "S",
+        "t+1"
+      ],
+      "mismatches": []
+    },
+    "element_counts": {
+      "identical": true,
+      "counts": {
+        "svg": 1,
+        "defs": 1,
+        "clipPath": 72,
+        "path": 312,
+        "g": 74,
+        "text": 62,
+        "tspan": 62,
+        "image": 2
+      }
+    },
+    "colors": {
+      "identical": true,
+      "n": 21
+    },
+    "embedded_images": {
+      "identical": true,
+      "n": 2
+    },
+    "geometry_layer_order": {
+      "identical": true,
+      "n_elements": 586,
+      "first_mismatch": null,
+      "note": "So từng phần tử theo thứ tự chồng lớp: thẻ, path/toạ độ, transform, clip, màu, nét, chữ, điểm đầu/cuối mũi tên. Riêng font-family được so sau khi áp cùng chồng font."
+    },
+    "text_runs_vs_print": {
+      "n_checked": 62,
+      "n_suspect": 0,
+      "suspects": [],
+      "threshold": ">6% pixel lệch trong khung chữ (dung sai 2px)"
+    },
+    "vs_print_image_missing_regions": [],
+    "vs_print_image": {
+      "size": [
+        815,
+        375
+      ],
+      "missing_in_redraw_pct": 0.028,
+      "extra_in_redraw_pct": 0.001,
+      "strict_pct_pixels_diff_gt64": 6.949,
+      "tolerance": "2px, ngưỡng xám 60",
+      "lowres_embedded_images": [
+        {
+          "mismatch_in_box_pct": 0.0,
+          "box_print_px": [
+            39,
+            183,
+            102,
+            239
+          ],
+          "asset_px": [
+            30,
+            27
+          ],
+          "shown_print_px": [
+            62,
+            56
+          ],
+          "ratio": 0.48,
+          "area_pct": 1.2
+        },
+        {
+          "mismatch_in_box_pct": 0.0,
+          "box_print_px": [
+            135,
+            183,
+            195,
+            237
+          ],
+          "asset_px": [
+            29,
+            26
+          ],
+          "shown_print_px": [
+            60,
+            54
+          ],
+          "ratio": 0.48,
+          "area_pct": 1.1
+        }
+      ],
+      "note": "SVG tham chiếu render trong cùng điều kiện cho đúng các con số này (bản dựng trùng pixel với tham chiếu)."
+    }
+  },
+  "remaining_differences": [
+    "2 ảnh nhúng trong SVG có độ phân giải thấp hơn bản in (tỉ lệ thấp nhất 0.48) nhưng vùng ảnh vẫn khớp bản in (lệch ≤3% sau dung sai 2px); hơi kém nét khi phóng to.",
+    "Sai khác còn lại so với bản in: font nhúng trong PDF gốc không đi kèm SVG nên chữ được vẽ bằng font cùng loại (Times→Liberation Serif/Times New Roman, Arial→Liberation Sans, Calibri→Carlito, Cambria→Caladea, CM→Latin Modern); hình dáng nét chữ và khử răng cưa khác nhẹ, vị trí từng ký tự giữ nguyên theo PDF."
+  ],
+  "files": {
+    "diff_vs_reference_svg": "qa_diff_vs_reference_svg.png (đỏ = pixel khác; toàn xám nhạt = trùng khớp)",
+    "overlay_vs_print": "qa_overlay_vs_print.png (đen = trùng, xanh dương = chỉ có ở bản in, đỏ = chỉ có ở bản dựng)",
+    "compare_print": "qa_compare_print.png (trên: bản in; giữa: bản dựng; dưới: vùng lệch có dung sai)"
+  },
+  "checked_at": "2026-12-12T19:25:10",
+  "transpile": {
+    "corrections": [],
+    "n_labels": 62,
+    "n_colors": 21,
+    "n_fonts": 2,
+    "n_assets": 2,
+    "n_lines": 585
+  },
+  "corrections_vs_reference_svg": [],
+  "status": "VISUAL_MATCH",
+  "status_reason": "Trùng từng pixel với SVG tham chiếu (Chrome, cùng kích thước/nền/font; kiểm tra chéo rsvg); chữ, phần tử, màu, ảnh, thứ tự lớp trùng hoàn toàn; so với bản in chỉ lệch 0.03% pixel sau dung sai 2px. Ảnh nhúng kém nét hơn bản in nên không tính EXACT."
+}

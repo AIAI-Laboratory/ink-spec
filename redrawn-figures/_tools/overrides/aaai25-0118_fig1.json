@@ -1,0 +1,24 @@
+{
+ "charmap": {
+  "CambriaMath2": {
+   "!": "1",
+   "\"": "𝑉",
+   "#": "2",
+   "'": "𝑀"
+  },
+  "CambriaMath5": {
+   "!": "1",
+   "\"": "2",
+   "#": "𝑚"
+  },
+  "CambriaMath": {
+   "#": "˜"
+  }
+ },
+ "labels": {
+  "t0078": "𝒜(⋅)"
+ },
+ "notes": [
+  "Subset Cambria Math không có bảng Unicode: chỉ số 1, 2, V, M, m, dấu ngã trên X̃ và dấu ⋅ trong 𝒜(⋅) đã đọc lại theo bản in."
+ ]
+}

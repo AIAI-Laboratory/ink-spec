@@ -1,0 +1,133 @@
+{
+  "id": "neurips24-0251_fig1",
+  "title": "Any2Graph: Deep End-To-End Supervised Graph Prediction With An Optimal Transport Loss",
+  "paper_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/b81a352c156ca123c30c740f147a4496-Abstract-Conference.html",
+  "sources": {
+    "reference_svg": "figgenie-references/ung-vien-dung-truc-tiep/neurips24-0251_fig1.svg",
+    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/neurips24-0251_fig1.webp",
+    "image_version": "print",
+    "style_template": "DiagramSkills/draw.py (mẫu dựng SVG bằng xml.etree)",
+    "paper_pdf": "không dùng — SVG vector trích từ PDF đã có sẵn"
+  },
+  "method": "Dựng lại toàn bộ phần tử vector của hình (khối, đường, mũi tên, chữ, ký hiệu) bằng phần tử SVG chỉnh sửa được; ảnh raster chỉ dùng cho vùng hình gốc vốn là ảnh.",
+  "checks": {
+    "draw_py_rerun": {
+      "ok": true,
+      "seconds": 0.81,
+      "renderer": "chrome",
+      "stdout": "wrote fig.svg, fig.pdf, fig.png (300 dpi) bằng chrome\n",
+      "stderr": ""
+    },
+    "pixel_same_conditions": {
+      "renderer": "Chrome headless",
+      "size": [
+        823,
+        235
+      ],
+      "device_scale": 2.0833,
+      "background": "white",
+      "fonts": "cùng chồng font (fonts.py) cho cả hai",
+      "same_size": true,
+      "differing_pixels": 0,
+      "max_channel_diff": 0
+    },
+    "pixel_cross_check_rsvg": {
+      "differing_pixels": 0,
+      "max_channel_diff": 0
+    },
+    "text_content": {
+      "identical": true,
+      "n_text_runs": 25,
+      "sample": [
+        "Input",
+        "Set Of Features",
+        "Nodes Embeddings",
+        "ENCODER",
+        "TRANSFORMER",
+        "GRAPH DECODER",
+        "Input",
+        "data",
+        "dependent",
+        "MLP",
+        "MLP",
+        "PM-FGW Loss",
+        "Prediction",
+        "Padded Target",
+        "TRANSFORMER",
+        "ENCODER",
+        "TRANSFORMER",
+        "DECODER",
+        "Nodes queries",
+        "MLP",
+        "0",
+        "1",
+        "1",
+        "1"
+      ],
+      "mismatches": []
+    },
+    "element_counts": {
+      "identical": true,
+      "counts": {
+        "svg": 1,
+        "defs": 1,
+        "clipPath": 4,
+        "path": 311,
+        "g": 4,
+        "text": 25,
+        "tspan": 25
+      }
+    },
+    "colors": {
+      "identical": true,
+      "n": 15
+    },
+    "embedded_images": {
+      "identical": true,
+      "n": 0
+    },
+    "geometry_layer_order": {
+      "identical": true,
+      "n_elements": 371,
+      "first_mismatch": null,
+      "note": "So từng phần tử theo thứ tự chồng lớp: thẻ, path/toạ độ, transform, clip, màu, nét, chữ, điểm đầu/cuối mũi tên. Riêng font-family được so sau khi áp cùng chồng font."
+    },
+    "text_runs_vs_print": {
+      "n_checked": 25,
+      "n_suspect": 0,
+      "suspects": [],
+      "threshold": ">6% pixel lệch trong khung chữ (dung sai 2px)"
+    },
+    "vs_print_image_missing_regions": [],
+    "vs_print_image": {
+      "size": [
+        823,
+        236
+      ],
+      "missing_in_redraw_pct": 0.311,
+      "extra_in_redraw_pct": 0.034,
+      "strict_pct_pixels_diff_gt64": 9.47,
+      "tolerance": "2px, ngưỡng xám 60",
+      "lowres_embedded_images": [],
+      "note": "SVG tham chiếu render trong cùng điều kiện cho đúng các con số này (bản dựng trùng pixel với tham chiếu)."
+    }
+  },
+  "remaining_differences": [],
+  "files": {
+    "diff_vs_reference_svg": "qa_diff_vs_reference_svg.png (đỏ = pixel khác; toàn xám nhạt = trùng khớp)",
+    "overlay_vs_print": "qa_overlay_vs_print.png (đen = trùng, xanh dương = chỉ có ở bản in, đỏ = chỉ có ở bản dựng)",
+    "compare_print": "qa_compare_print.png (trên: bản in; giữa: bản dựng; dưới: vùng lệch có dung sai)"
+  },
+  "checked_at": "2026-12-12T19:25:17",
+  "transpile": {
+    "corrections": [],
+    "n_labels": 25,
+    "n_colors": 15,
+    "n_fonts": 1,
+    "n_assets": 0,
+    "n_lines": 370
+  },
+  "corrections_vs_reference_svg": [],
+  "status": "EXACT",
+  "status_reason": "draw.py chạy lại được; trùng từng pixel với SVG tham chiếu (Chrome, cùng kích thước/nền/font; kiểm tra chéo rsvg); chữ, phần tử, màu, ảnh, thứ tự lớp trùng hoàn toàn; so với bản in chỉ lệch 0.34% pixel sau dung sai 2px."
+}

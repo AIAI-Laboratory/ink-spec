@@ -1,0 +1,4 @@
+{"charmap": {"AAAAAE+CambriaMath": {"!": "−", "\"": "+"}, "AAAAAI+CambriaMath": {"!": "𝜃"},
+             "AAAAAO+CambriaMath": {"!": "𝑥", "#": "𝑔", "%": "𝒟", "&": "𝜃", "'": "𝑙", "(": "<", "*": "=", "+": "1"},
+             "AAAAAL+CambriaMath": {"$": "∑"}},
+ "notes": ["Các subset Cambria Math không có bảng Unicode: θ, ∑, chỉ số l, <l, l=1, g, x, 𝒟 và dấu +/− của z, a đã đọc lại theo bản in."]}

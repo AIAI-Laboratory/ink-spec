@@ -1,0 +1,64 @@
+{
+ "charmap": {
+  "AAAAAE+CambriaMath": {
+   "!": "𝑖",
+   "\"": "𝑗"
+  },
+  "AAAAAK+CambriaMath": {
+   "!": "𝑖",
+   "\"": "𝑝",
+   "#": "Δ",
+   "$": "𝑞"
+  },
+  "AAAAAM+CambriaMath": {
+   "!": "𝑖"
+  },
+  "AAAAAT+CambriaMath": {
+   "!": "M",
+   "\"": "V",
+   "#": "E",
+   "$": "L",
+   "%": "P",
+   "&": "R",
+   "'": "𝑖",
+   "(": "𝑗",
+   ")": "c",
+   "*": "u",
+   "+": "t"
+  },
+  "AAAAAY+CambriaMath": {
+   "!": "𝑖",
+   "\"": "𝑗"
+  }
+ },
+ "labels": {
+  "t0027": "𝒉̃",
+  "t0032": "𝒑̃",
+  "t0048": "𝒒̃",
+  "t0095": "𝝁̄",
+  "t0096": ""
+ },
+ "print_crops": [
+  {
+   "box": [
+    0,
+    82,
+    98,
+    172
+   ],
+   "note": "Mô hình phân tử (ảnh render) không có trong SVG tham chiếu"
+  },
+  {
+   "box": [
+    705,
+    52,
+    820,
+    150
+   ],
+   "note": "Mô hình phân tử (ảnh render) không có trong SVG tham chiếu"
+  }
+ ],
+ "notes": [
+  "Subset Cambria Math không có bảng Unicode: chỉ số i, j, p, Δq, MVE, LLPR, cut và dấu ngã/gạch trên h̃, p̃, q̃, μ̄ đã đọc lại theo bản in."
+ ]
+}

@@ -1,0 +1,194 @@
+{
+  "id": "icml26-0117_fig1",
+  "title": "Automated Formal Proofs of Combinatorial Identities via Wilf–Zeilberger Guidance and LLMs",
+  "paper_url": "https://openreview.net/forum?id=Xxq7fcQUNR",
+  "sources": {
+    "reference_svg": "figgenie-references/ung-vien-dung-truc-tiep/icml26-0117_fig1.svg",
+    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/icml26-0117_fig1.webp",
+    "image_version": "print",
+    "style_template": "DiagramSkills/draw.py (mẫu dựng SVG bằng xml.etree)",
+    "paper_pdf": "không dùng — SVG vector trích từ PDF đã có sẵn"
+  },
+  "method": "Dựng lại toàn bộ phần tử vector của hình (khối, đường, mũi tên, chữ, ký hiệu) bằng phần tử SVG chỉnh sửa được; ảnh raster chỉ dùng cho vùng hình gốc vốn là ảnh.",
+  "checks": {
+    "draw_py_rerun": {
+      "ok": true,
+      "seconds": 0.94,
+      "renderer": "chrome",
+      "stdout": "wrote fig.svg, fig.pdf, fig.png (300 dpi) bằng chrome\n",
+      "stderr": ""
+    },
+    "pixel_same_conditions": {
+      "renderer": "Chrome headless",
+      "size": [
+        1017,
+        317
+      ],
+      "device_scale": 2.0833,
+      "background": "white",
+      "fonts": "cùng chồng font (fonts.py) cho cả hai",
+      "same_size": true,
+      "differing_pixels": 454,
+      "max_channel_diff": 255,
+      "diff_confined_to_corrections": true
+    },
+    "pixel_cross_check_rsvg": {
+      "differing_pixels": 483,
+      "max_channel_diff": 255
+    },
+    "text_content": {
+      "identical": true,
+      "n_text_runs": 39,
+      "sample": [
+        "WZ",
+        "applicable?",
+        "Telescoping",
+        "Summation",
+        "WZ Invariant",
+        "WZ Proof Sketch",
+        "No",
+        "Yes",
+        "A.",
+        "Symbolic Decomposition",
+        "Proving",
+        "Task Pool",
+        "Seed Dataset",
+        "cold start",
+        "Candidate",
+        "Proofs",
+        "WZ-Prover",
+        "Prover",
+        "DAPO",
+        "Training",
+        "B. Model Training",
+        "Expert Iteration",
+        "retain",
+        "Boundary obligations",
+        "Recurrence lemmas",
+        "WZ-",
+        "-uncovered",
+        "IDs",
+        "WZ Sub-goals",
+        "Verification Gate",
+        "Candidate",
+        "Statements",
+        "train"
+      ],
+      "mismatches": []
+    },
+    "element_counts": {
+      "identical": true,
+      "counts": {
+        "svg": 1,
+        "defs": 1,
+        "clipPath": 12,
+        "path": 99,
+        "mask": 2,
+        "g": 20,
+        "image": 6,
+        "text": 39,
+        "tspan": 39
+      }
+    },
+    "colors": {
+      "identical": true,
+      "n": 29
+    },
+    "embedded_images": {
+      "identical": true,
+      "n": 6
+    },
+    "geometry_layer_order": {
+      "identical": true,
+      "n_elements": 219,
+      "first_mismatch": null,
+      "note": "So từng phần tử theo thứ tự chồng lớp: thẻ, path/toạ độ, transform, clip, màu, nét, chữ, điểm đầu/cuối mũi tên. Riêng font-family được so sau khi áp cùng chồng font."
+    },
+    "text_runs_vs_print": {
+      "n_checked": 40,
+      "n_suspect": 0,
+      "suspects": [],
+      "threshold": ">6% pixel lệch trong khung chữ (dung sai 2px)"
+    },
+    "vs_print_image_missing_regions": [],
+    "vs_print_image": {
+      "size": [
+        1017,
+        318
+      ],
+      "missing_in_redraw_pct": 0.083,
+      "extra_in_redraw_pct": 0.011,
+      "strict_pct_pixels_diff_gt64": 8.746,
+      "tolerance": "2px, ngưỡng xám 60",
+      "lowres_embedded_images": [
+        {
+          "mismatch_in_box_pct": 0.04,
+          "box_print_px": [
+            710,
+            45,
+            797,
+            104
+          ],
+          "asset_px": [
+            42,
+            28
+          ],
+          "shown_print_px": [
+            87,
+            58
+          ],
+          "ratio": 0.48,
+          "area_pct": 1.6
+        }
+      ],
+      "note": "SVG tham chiếu render trong cùng điều kiện cho đúng các con số này (bản dựng trùng pixel với tham chiếu)."
+    }
+  },
+  "remaining_differences": [
+    "Khác SVG tham chiếu có chủ ý ở các mục trong corrections_vs_reference_svg (đã đối chiếu bản in).",
+    "1 ảnh nhúng trong SVG có độ phân giải thấp hơn bản in (tỉ lệ thấp nhất 0.48) nhưng vùng ảnh vẫn khớp bản in (lệch ≤3% sau dung sai 2px); hơi kém nét khi phóng to.",
+    "Kiểm tra chéo rsvg-convert: {\"differing_pixels\": 483, \"max_channel_diff\": 255}",
+    "Sai khác còn lại so với bản in: font nhúng trong PDF gốc không đi kèm SVG nên chữ được vẽ bằng font cùng loại (Times→Liberation Serif/Times New Roman, Arial→Liberation Sans, Calibri→Carlito, Cambria→Caladea, CM→Latin Modern); hình dáng nét chữ và khử răng cưa khác nhẹ, vị trí từng ký tự giữ nguyên theo PDF."
+  ],
+  "files": {
+    "diff_vs_reference_svg": "qa_diff_vs_reference_svg.png (đỏ = pixel khác; toàn xám nhạt = trùng khớp)",
+    "overlay_vs_print": "qa_overlay_vs_print.png (đen = trùng, xanh dương = chỉ có ở bản in, đỏ = chỉ có ở bản dựng)",
+    "compare_print": "qa_compare_print.png (trên: bản in; giữa: bản dựng; dưới: vùng lệch có dung sai)"
+  },
+  "checked_at": "2026-12-12T19:24:46",
+  "transpile": {
+    "corrections": [
+      {
+        "added_text": "WZ-LLM",
+        "label": "t0040",
+        "box_print_px": [
+          421,
+          -1,
+          649,
+          23
+        ],
+        "note": "Tiêu đề WZ-LLM có trong bản in nhưng không có trong SVG tham chiếu"
+      }
+    ],
+    "n_labels": 40,
+    "n_colors": 29,
+    "n_fonts": 1,
+    "n_assets": 6,
+    "n_lines": 222
+  },
+  "corrections_vs_reference_svg": [
+    {
+      "added_text": "WZ-LLM",
+      "label": "t0040",
+      "box_print_px": [
+        421,
+        -1,
+        649,
+        23
+      ],
+      "note": "Tiêu đề WZ-LLM có trong bản in nhưng không có trong SVG tham chiếu"
+    }
+  ],
+  "status": "VISUAL_MATCH",
+  "status_reason": "Bố cục, hình học, màu và thứ tự lớp trùng SVG tham chiếu; 1 chỗ đã sửa theo bản in vì SVG tham chiếu sai/thiếu (mã hoá font, ký hiệu, ảnh bị mất); so với bản in còn 0.09% pixel lệch sau dung sai 2px."
+}

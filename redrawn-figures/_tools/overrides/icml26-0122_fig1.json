@@ -1,0 +1,2 @@
+{"label_attrs": {"t0007": {"font-weight": "bold"}, "t0008": {"font-weight": "bold"}},
+ "notes": ["'Text Tokenizer' và 'Vision Encoder' in đậm trong bản in nhưng SVG tham chiếu không ghi đậm; đã đặt font-weight bold theo bản in."]}

@@ -1,0 +1,15 @@
+{
+ "labels": {
+  "t0091": "①",
+  "t0092": "①",
+  "t0113": "②",
+  "t0114": "②",
+  "t0136": "③",
+  "t0137": "③",
+  "t0167": "④",
+  "t0168": "④"
+ },
+ "notes": [
+  "Số khoanh tròn ①–④ là ký tự Wingdings (vùng U+F0xx) nhưng font ghi là 'serif' nên bị đổi nhầm sang ký hiệu Symbol; đã sửa theo bản in. Dấu ngã/mũ trên G̃, ṽ, b̂, d̂, ê được sửa tự động."
+ ]
+}

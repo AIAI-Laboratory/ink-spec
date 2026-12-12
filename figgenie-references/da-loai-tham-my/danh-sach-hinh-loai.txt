@@ -1,0 +1,730 @@
+Danh sách 242 hình bị loại khi rà soát bố cục và thẩm mỹ
+Đã rà soát 547 ứng viên. Còn 305 ứng viên trong thư mục làm việc.
+Mỗi mục gồm mã hình, tên bài báo, hội nghị và lý do loại.
+
+001. aaai23-0027_fig1 — Repair Is Nearly Generation: Multilingual Program Repair with LLMs
+     AAAI 2023. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Khung, kiểu chữ hoặc phối màu quá nặng.
+
+002. aaai23-0047_fig1 — Backpropagation-Free Deep Learning with Recursive Local Representation Alignment
+     AAAI 2023. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+003. aaai23-0055_fig1 — RINK: Reader-Inherited Evidence Reranker for Table-and-Text Open Domain Question Answering
+     AAAI 2023. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+004. aaai23-0057_fig1 — Uncertainty-Aware Self-Training for Low-Resource Neural Sequence Labeling
+     AAAI 2023. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+005. aaai24-0003_fig1 — Designing Biological Sequences without Prior Knowledge Using Evolutionary Reinforcement Learning
+     AAAI 2024. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Khung, kiểu chữ hoặc phối màu quá nặng.
+
+006. aaai24-0036_fig1 — Fairness without Demographics through Shared Latent Space-Based Debiasing
+     AAAI 2024. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+007. aaai24-0038_fig1 — Deep Incomplete Multi-View Learning Network with Insufficient Label Information
+     AAAI 2024. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+008. aaai24-0054_fig1 — DCLP: Neural Architecture Predictor with Curriculum Contrastive Learning
+     AAAI 2024. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+009. aaai24-0062_fig1 — Three Heads Are Better than One: Improving Cross-Domain NER with Progressive Decomposed Network
+     AAAI 2024. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+010. aaai24-0065_fig1 — LLMRG: Improving Recommendations through Large Language Model Reasoning Graphs
+     AAAI 2024. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+011. aaai25-0061_g1 — Scalable Quantum-Inspired Optimization Through Dynamic Qubit Compression
+     AAAI 2025. Ảnh tham chiếu bị cắt nội dung hoặc lẫn phần ngoài hình.
+
+012. aaai25-0069_fig1 — Bites of Tomorrow: Personalized Recommendations for a Healthier and Greener Plate
+     AAAI 2025. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+013. aaai25-0070_fig1 — Disentangled Contrastive Bundle Recommendation with Conditional Diffusion
+     AAAI 2025. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+014. aaai25-0075_fig1 — Multi-type MOOCs Recommendation: Leveraging Deep Multi-Relational Representation and Hierarchical Reasoning
+     AAAI 2025. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+015. aaai25-0097_fig1 — Semi-Supervised Multi-View Multi-Label Learning with View-Specific Transformer and Enhanced Pseudo-Label
+     AAAI 2025. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+016. aaai25-0098_fig1 — Hierarchical Mixture of Experts: Generalizable Learning for High-Level Synthesis
+     AAAI 2025. Khung, kiểu chữ hoặc phối màu quá nặng.
+
+017. aaai25-0121_fig1 — Enhancing NLU in Large Language Models Using Adversarial Noisy Instruction Tuning
+     AAAI 2025. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+018. aaai25-0128_fig1 — VCR: A “Cone of Experience” Driven Synthetic Data Generation Framework for Mathematical Reasoning
+     AAAI 2025. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+019. aaai25-0135_fig1 — Subgraph Invariant Learning Towards Large-Scale Graph Node Classification
+     AAAI 2025. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+020. aaai26-0006_fig1 — BDLF-Qwen3: Enhanced Cross-Architecture Binary Function Similarity Detection Through Binary Dynamic Layer Fusion
+     AAAI 2026. Hình BDLF-Qwen3 được nêu trong yêu cầu. Nhiều khung đậm, kiểu chữ và cách nhấn màu cạnh tranh với nhau.
+
+021. aaai26-0023_fig1 — Generating-Filtering-Ranking: A Three-Stage MultiModal Data Augmentation Framework Under Partial Modality Missing
+     AAAI 2026. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Khung, kiểu chữ hoặc phối màu quá nặng.
+
+022. acl23-0013_g1 — CLCL: Non-compositional Expression Detection with Contrastive Learning and Curriculum Learning
+     ACL 2023. Ảnh tham chiếu bị cắt nội dung hoặc lẫn phần ngoài hình.
+
+023. acl23-0016_fig1 — Dynamic Regularization in UDA for Transformers in Multimodal Classification
+     ACL 2023. Khung, kiểu chữ hoặc phối màu quá nặng. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+024. acl23-0017_fig1 — Binary and Ternary Natural Language Generation
+     ACL 2023. Khung, kiểu chữ hoặc phối màu quá nặng. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+025. acl23-0024_fig1 — Target-Side Augmentation for Document-Level Machine Translation
+     ACL 2023. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+026. acl23-0035_fig1 — On the Compositional Generalization in Versatile Open-domain Dialogue
+     ACL 2023. Khung, kiểu chữ hoặc phối màu quá nặng. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+027. acl23-0040_fig1 — An Extensible Plug-and-Play Method for Multi-Aspect Controllable Text Generation
+     ACL 2023. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Chữ, nét hoặc vùng chính có độ tương phản thấp.
+
+028. acl23-0043_fig1 — Query Enhanced Knowledge-Intensive Conversation via Unsupervised Joint Modeling
+     ACL 2023. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+029. acl23-0044_fig1 — 2*n is better than n 2: Decomposing Event Coreference Resolution into Two Tractable Problems
+     ACL 2023. Khung, kiểu chữ hoặc phối màu quá nặng. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+030. acl23-0050_fig1 — Reinforcement Learning for Topic Models
+     ACL 2023. Khung, kiểu chữ hoặc phối màu quá nặng. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+031. acl23-0067_fig1 — Alleviating Exposure Bias via Multi-level Contrastive Learning and Deviation Simulation in Abstractive Summarization
+     ACL 2023. Khung, kiểu chữ hoặc phối màu quá nặng. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+032. acl23-0068_fig1 — Triggering Multi-Hop Reasoning for Question Answering in Language Models using Soft Prompts and Random Walks
+     ACL 2023. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+033. acl23-0071_fig1 — Learning from a Friend: Improving Event Extraction via Self-Training with Feedback from AbstractMeaningRepresentation
+     ACL 2023. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+034. acl23-0075_fig1 — Easy-to-Hard Learning for Information Extraction
+     ACL 2023. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+035. acl24-0002_fig1 — SAC-KG: Exploiting Large Language Models as Skilled Automatic Constructors for Domain Knowledge Graph
+     ACL 2024. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+036. acl24-0009_fig1 — HD-Eval: Aligning Large Language Model Evaluators Through Hierarchical Criteria Decomposition
+     ACL 2024. Khung, kiểu chữ hoặc phối màu quá nặng. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+037. acl24-0024_fig1 — Chunk, Align, Select: A Simple Long-sequence Processing Method for Transformers
+     ACL 2024. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+038. acl24-0026_fig1 — Meta-Tuning LLMs to Leverage Lexical Knowledge for Generalizable Language Style Understanding
+     ACL 2024. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+039. acl24-0030_fig1 — Controlled Text Generation for Black-box Language Models via Score-based Progressive Editor
+     ACL 2024. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Chữ, nét hoặc vùng chính có độ tương phản thấp.
+
+040. acl24-0038_fig1 — Efficient Knowledge Infusion via KG-LLM Alignment
+     ACL 2024. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+041. acl24-0045_fig1 — Whose Emotions and Moral Sentiments do Language Models Reflect?
+     ACL 2024. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Ảnh tham chiếu bị cắt nội dung hoặc lẫn phần ngoài hình.
+
+042. acl24-0053_fig1 — EVIT: Event-Oriented Instruction Tuning for Event Reasoning
+     ACL 2024. Khung, kiểu chữ hoặc phối màu quá nặng. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+043. acl24-0065_g1 — Large Language Models are Few-Shot Training Example Generators: A Case Study in Fallacy Recognition
+     ACL 2024. Ảnh tham chiếu bị cắt nội dung hoặc lẫn phần ngoài hình.
+
+044. acl25-0024_fig1 — Internal Value Alignment in Large Language Models through Controlled Value Vector Activation
+     ACL 2025. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+045. acl25-0057_fig1 — GALL a: Graph Aligned Large Language Models for Improved Source Code Understanding
+     ACL 2025. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+046. acl25-0067_fig1 — TripCraft: A Benchmark for Spatio-Temporally Fine Grained Travel Planning
+     ACL 2025. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Khung, kiểu chữ hoặc phối màu quá nặng.
+
+047. acl25-0070_fig1 — Revisit Self-Debugging with Self-Generated Tests for Code Generation
+     ACL 2025. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+048. acl25-0074_fig1 — DARS: Dynamic Action Re-Sampling to Enhance Coding Agent Performance by Adaptive Tree Traversal
+     ACL 2025. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Chữ, nét hoặc vùng chính có độ tương phản thấp.
+
+049. acl25-0078_fig1 — SATA: A Paradigm for LLM Jailbreak via Simple Assistive Task Linkage
+     ACL 2025. Khung, kiểu chữ hoặc phối màu quá nặng. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+050. acl25-0083_fig1 — DYNTEXT: Semantic-Aware Dynamic Text Sanitization for Privacy-Preserving LLM Inference
+     ACL 2025. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+051. acl25-0086_fig1 — Bandit-Based Prompt Design Strategy Selection Improves Prompt Optimizers
+     ACL 2025. Khung, kiểu chữ hoặc phối màu quá nặng. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+052. acl25-0089_fig1 — Robust and Minimally Invasive Watermarking for EaaS
+     ACL 2025. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Khung, kiểu chữ hoặc phối màu quá nặng. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+053. acl25-0091_fig1 — Dynamic Personality in LLM Agents: A Framework for Evolutionary Modeling and Behavioral Analysis in the Prisoner’s Dilemma
+     ACL 2025. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+054. acl25-0104_fig1 — Enhancing Persona Consistency for LLMs’ Role-Playing using Persona-Aware Contrastive Learning
+     ACL 2025. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+055. acl25-0106_fig1 — Towards the Pedagogical Steering of Large Language Models for Tutoring: A Case Study with Modeling Productive Failure
+     ACL 2025. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Chữ, nét hoặc vùng chính có độ tương phản thấp.
+
+056. acl25-0124_fig1 — LLM-Forest: Ensemble Learning of LLMs with Graph-Augmented Prompts for Data Imputation
+     ACL 2025. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+057. acl25-0129_g1 — Large Language Models for Predictive Analysis: How Far Are They?
+     ACL 2025. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+058. acl25-0138_fig1 — DAGS: A Dependency-Based Dual-Attention and Global Semantic Improvement Framework for Metaphor Recognition
+     ACL 2025. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Chữ, nét hoặc vùng chính có độ tương phản thấp.
+
+059. acl25-0143_fig1 — m RAKL: Multilingual Retrieval-Augmented Knowledge Graph Construction for Low-Resourced Languages
+     ACL 2025. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+060. acl25-0155_fig1 — DPGA-TextSyn: Differentially Private Genetic Algorithm for Synthetic Text Generation
+     ACL 2025. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau. Chữ, nét hoặc vùng chính có độ tương phản thấp.
+
+061. acl25-0160_fig1 — Generate, Discriminate, Evolve: Enhancing Context Faithfulness via Fine-Grained Sentence-Level Self-Evolution
+     ACL 2025. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+062. acl25-0163_fig1 — The Devil Is in the Word Alignment Details: On Translation-Based Cross-Lingual Transfer for Token Classification Tasks
+     ACL 2025. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+063. acl26-0006_fig1 — De-Anonymization at Scale via Tournament-Style Attribution
+     ACL 2026. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Khung, kiểu chữ hoặc phối màu quá nặng.
+
+064. acl26-0025_fig1 — Bridging Distance and Spectral Positional Encodings via Anchor-Based Diffusion Geometry Approximation
+     ACL 2026. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+065. acl26-0046_fig1 — SrDetection: A Self-Referential Framework for Data Leakage Detection in Code Large Language Models
+     ACL 2026. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+066. acl26-0053_fig1 — JointCQ: Improving Factual Hallucination Detection with Joint Claim and Query Generation
+     ACL 2026. Khung, kiểu chữ hoặc phối màu quá nặng. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+067. acl26-0056_fig1 — MedDCR: Learning to Design Agentic Workflows for Medical Coding
+     ACL 2026. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Chữ, nét hoặc vùng chính có độ tương phản thấp.
+
+068. cvpr23-0044_fig1 — CABM: Content-Aware Bit Mapping for Single Image Super-Resolution Network With Large Input
+     CVPR 2023. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ.
+
+069. cvpr23-0058_fig1 — Data-Free Knowledge Distillation via Feature Exchange and Activation Region Constraint
+     CVPR 2023. Khung, kiểu chữ hoặc phối màu quá nặng.
+
+070. cvpr25-0035_fig1 — Perceptual Video Compression with Neural Wrapping
+     CVPR 2025. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau. Chữ, nét hoặc vùng chính có độ tương phản thấp.
+
+071. cvpr25-0062_fig1 — A4A: Adapter for Adapter Transfer via All-for-All Mapping for Cross-Architecture Models
+     CVPR 2025. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+072. cvpr25-0079_fig1 — Incomplete Multi-View Multi-label Learning via Disentangled Representation and Label Semantic Embedding
+     CVPR 2025. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+073. cvpr25-0091_fig1 — Unlearning through Knowledge Overwriting: Reversible Federated Unlearning via Selective Sparse Adapter
+     CVPR 2025. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+074. cvpr25-0093_fig1 — Ferret: An Efficient Online Continual Learning Framework under Varying Memory Constraints
+     CVPR 2025. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+075. iclr23-0003_fig1 — Binding Language Models in Symbolic Languages
+     ICLR 2023. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+076. iclr23-0012_g1 — Equiformer: Equivariant Graph Attention Transformer for 3D Atomistic Graphs
+     ICLR 2023. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+077. iclr23-0014_fig1 — Generate rather than Retrieve: Large Language Models are Strong Context Generators
+     ICLR 2023. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+078. iclr23-0072_g1 — Continual Unsupervised Disentangling of Self-Organizing Representations
+     ICLR 2023. Khung, kiểu chữ hoặc phối màu quá nặng.
+
+079. iclr23-0082_fig1 — Explaining RL Decisions with Trajectories
+     ICLR 2023. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+080. iclr23-0084_g1 — Generalize Learned Heuristics to Solve Large-scale Vehicle Routing Problems in Real-time
+     ICLR 2023. Khung, kiểu chữ hoặc phối màu quá nặng. Chữ, nét hoặc vùng chính có độ tương phản thấp.
+
+081. iclr23-0093_g1 — LightGCL: Simple Yet Effective Graph Contrastive Learning for Recommendation
+     ICLR 2023. Ảnh tham chiếu bị cắt nội dung hoặc lẫn phần ngoài hình.
+
+082. iclr23-0105_g1 — SMART: Self-supervised Multi-task pretrAining with contRol Transformers
+     ICLR 2023. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Chữ, nét hoặc vùng chính có độ tương phản thấp.
+
+083. iclr24-0025_fig1 — Don't Trust: Verify -- Grounding LLM Quantitative Reasoning with Autoformalization
+     ICLR 2024. Khung, kiểu chữ hoặc phối màu quá nặng. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+084. iclr24-0028_g1 — Efficient Episodic Memory Utilization of Cooperative Multi-Agent Reinforcement Learning
+     ICLR 2024. Ảnh tham chiếu bị cắt nội dung hoặc lẫn phần ngoài hình.
+
+085. iclr24-0029_fig1 — Evaluating the Zero-shot Robustness of Instruction-tuned Language Models
+     ICLR 2024. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+086. iclr24-0036_fig1 — Group Preference Optimization: Few-Shot Alignment of Large Language Models
+     ICLR 2024. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Khung, kiểu chữ hoặc phối màu quá nặng.
+
+087. iclr24-0054_fig1 — Making Pre-trained Language Models Great on Tabular Prediction
+     ICLR 2024. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+088. iclr24-0105_fig1 — Whole-Song Hierarchical Generation of Symbolic Music Using Cascaded Diffusion Models
+     ICLR 2024. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+089. iclr24-0107_g1 — Zipformer: A faster and better encoder for automatic speech recognition
+     ICLR 2024. Ảnh tham chiếu bị cắt nội dung hoặc lẫn phần ngoài hình.
+
+090. iclr24-0109_g1 — BatteryML: An Open-source Platform for Machine Learning on Battery Degradation
+     ICLR 2024. Ảnh tham chiếu bị cắt nội dung hoặc lẫn phần ngoài hình.
+
+091. iclr24-0117_fig1 — CRITIC: Large Language Models Can Self-Correct with Tool-Interactive Critiquing
+     ICLR 2024. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Khung, kiểu chữ hoặc phối màu quá nặng.
+
+092. iclr24-0135_g1 — RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval
+     ICLR 2024. Ảnh tham chiếu bị cắt nội dung hoặc lẫn phần ngoài hình.
+
+093. iclr24-0136_fig1 — SWE-bench: Can Language Models Resolve Real-world Github Issues?
+     ICLR 2024. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ.
+
+094. iclr25-0017_g1 — AnoLLM: Large Language Models for Tabular Anomaly Detection
+     ICLR 2025. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Khung, kiểu chữ hoặc phối màu quá nặng.
+
+095. iclr25-0023_fig1 — Better than Your Teacher: LLM Agents that learn from Privileged AI Feedback
+     ICLR 2025. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+096. iclr25-0026_fig1 — Black-Box Detection of Language Model Watermarks
+     ICLR 2025. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Khung, kiểu chữ hoặc phối màu quá nặng.
+
+097. iclr25-0030_fig1 — Bridging and Modeling Correlations in Pairwise Data for Direct Preference Optimization
+     ICLR 2025. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+098. iclr25-0033_g1 — Can a Large Language Model be a Gaslighter?
+     ICLR 2025. Khung, kiểu chữ hoặc phối màu quá nặng.
+
+099. iclr25-0041_fig1 — Commit0: Library Generation from Scratch
+     ICLR 2025. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Khung, kiểu chữ hoặc phối màu quá nặng.
+
+100. iclr25-0058_g1 — Diffusion-Based Planning for Autonomous Driving with Flexible Guidance
+     ICLR 2025. Ảnh tham chiếu bị cắt nội dung hoặc lẫn phần ngoài hình.
+
+101. iclr25-0082_fig1 — GaussianAnything: Interactive Point Cloud Flow Matching for 3D Generation
+     ICLR 2025. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ.
+
+102. iclr25-0093_g1 — HaDeMiF: Hallucination Detection and Mitigation in Large Language Models
+     ICLR 2025. Ảnh tham chiếu bị cắt nội dung hoặc lẫn phần ngoài hình.
+
+103. iclr25-0100_fig1 — Improving Large Language Model Planning with Action Sequence Similarity
+     ICLR 2025. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Khung, kiểu chữ hoặc phối màu quá nặng. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+104. iclr25-0108_fig1 — IRIS: LLM-Assisted Static Analysis for Detecting Security Vulnerabilities
+     ICLR 2025. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ.
+
+105. iclr25-0113_g1 — Layer Swapping for Zero-Shot Cross-Lingual Transfer in Large Language Models
+     ICLR 2025. Khung, kiểu chữ hoặc phối màu quá nặng.
+
+106. iclr25-0116_fig1 — Learning Diverse Attacks on Large Language Models for Robust Red-Teaming and Safety Tuning
+     ICLR 2025. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Chữ, nét hoặc vùng chính có độ tương phản thấp.
+
+107. iclr25-0156_g1 — OpenRCA: Can Large Language Models Locate the Root Cause of Software Failures?
+     ICLR 2025. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ.
+
+108. iclr25-0212_fig1 — ThinK: Thinner Key Cache by Query-Driven Pruning
+     ICLR 2025. Khung, kiểu chữ hoặc phối màu quá nặng.
+
+109. iclr25-0215_fig1 — To Code or Not To Code? Exploring Impact of Code in Pre-training
+     ICLR 2025. Khung, kiểu chữ hoặc phối màu quá nặng.
+
+110. iclr25-0224_fig1 — Trust or Escalate: LLM Judges with Provable Guarantees for Human Agreement
+     ICLR 2025. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+111. iclr25-0227_g1 — UniCBE: An Uniformity-driven Comparing Based Evaluation Framework with Unified Multi-Objective Optimization
+     ICLR 2025. Ảnh tham chiếu bị cắt nội dung hoặc lẫn phần ngoài hình.
+
+112. iclr25-0239_fig1 — Ward: Provable RAG Dataset Inference via LLM Watermarks
+     ICLR 2025. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+113. iclr25-0269_fig1 — SynFlowNet: Design of Diverse and Novel Molecules with Synthesis Constraints
+     ICLR 2025. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Chữ, nét hoặc vùng chính có độ tương phản thấp.
+
+114. iclr26-0019_g1 — EDIT-Bench: Evaluating LLM Abilities to Perform Real-World Instructed Code Edits
+     ICLR 2026. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ.
+
+115. iclr26-0020_g1 — EigenBench: A Comparative Behavioral Measure of Value Alignment
+     ICLR 2026. Khung, kiểu chữ hoặc phối màu quá nặng. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+116. iclr26-0066_fig1 — Modality-free Graph In-context Alignment
+     ICLR 2026. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+117. iclr26-0103_fig1 — Revela: Dense Retriever Learning via Language Modeling
+     ICLR 2026. Ảnh tham chiếu bị cắt nội dung hoặc lẫn phần ngoài hình.
+
+118. iclr26-0133_fig1 — Verifying Chain-of-Thought Reasoning via Its Computational Graph
+     ICLR 2026. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau. Chữ, nét hoặc vùng chính có độ tương phản thấp.
+
+119. iclr26-0197_g1 — Escaping the Homophily Trap: A Threshold-free Graph Outlier Detection Framework via Clustering-guided Edge Reweighting
+     ICLR 2026. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+120. icml23-0020_fig1 — Latent Traversals in Generative Models as Potential Flows
+     ICML 2023. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+121. icml23-0022_fig1 — LongCoder: A Long-Range Pre-trained Language Model for Code Completion
+     ICML 2023. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+122. icml23-0028_fig1 — ProtST: Multi-Modality Learning of Protein Sequences and Biomedical Texts
+     ICML 2023. Khung, kiểu chữ hoặc phối màu quá nặng. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+123. icml23-0041_g1 — All in a Row: Compressed Convolution Networks for Graphs
+     ICML 2023. Chữ, nét hoặc vùng chính có độ tương phản thấp.
+
+124. icml24-0012_fig1 — C-RAG: Certified Generation Risks for Retrieval-Augmented Language Models
+     ICML 2024. Khung, kiểu chữ hoặc phối màu quá nặng. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+125. icml24-0016_fig1 — Coprocessor Actor Critic: A Model-Based Reinforcement Learning Approach For Adaptive Brain Stimulation
+     ICML 2024. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Khung, kiểu chữ hoặc phối màu quá nặng.
+
+126. icml24-0030_fig1 — ExCP: Extreme LLM Checkpoint Compression via Weight-Momentum Joint Shrinking
+     ICML 2024. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+127. icml24-0035_g1 — Generative Enzyme Design Guided by Functionally Important Sites and Small-Molecule Substrates
+     ICML 2024. Ảnh tham chiếu bị cắt nội dung hoặc lẫn phần ngoài hình. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+128. icml24-0041_fig1 — Interpreting and Improving Large Language Models in Arithmetic Calculation
+     ICML 2024. Khung, kiểu chữ hoặc phối màu quá nặng.
+
+129. icml24-0044_fig1 — LAGMA: LAtent Goal-guided Multi-Agent Reinforcement Learning
+     ICML 2024. Khung, kiểu chữ hoặc phối màu quá nặng. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+130. icml24-0072_fig1 — Symbolic Music Generation with Non-Differentiable Rule Guided Diffusion
+     ICML 2024. Khung, kiểu chữ hoặc phối màu quá nặng. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+131. icml24-0074_fig1 — Time Weaver: A Conditional Time Series Generation Model
+     ICML 2024. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ.
+
+132. icml24-0076_fig1 — Towards Neural Architecture Search through Hierarchical Generative Modeling
+     ICML 2024. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Chữ, nét hoặc vùng chính có độ tương phản thấp.
+
+133. icml24-0091_g1 — Data-free Neural Representation Compression with Riemannian Neural Dynamics
+     ICML 2024. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+134. icml24-0096_fig1 — HAMLET: Graph Transformer Neural Operator for Partial Differential Equations
+     ICML 2024. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+135. icml24-0103_fig1 — KernelWarehouse: Rethinking the Design of Dynamic Convolution
+     ICML 2024. Khung, kiểu chữ hoặc phối màu quá nặng. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+136. icml24-0108_fig1 — Neuro-Symbolic Temporal Point Processes
+     ICML 2024. Khung, kiểu chữ hoặc phối màu quá nặng. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+137. icml24-0116_fig1 — Promptbreeder: Self-Referential Self-Improvement via Prompt Evolution
+     ICML 2024. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+138. icml24-0117_fig1 — Quantum Positional Encodings for Graph Neural Networks
+     ICML 2024. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+139. icml25-0017_fig1 — BRIDGE: Bootstrapping Text to Control Time-Series Generation via Multi-Agent Iterative Optimization and Diffusion Modeling
+     ICML 2025. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Khung, kiểu chữ hoặc phối màu quá nặng. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+140. icml25-0029_fig1 — Data-Juicer Sandbox: A Feedback-Driven Suite for Multimodal Data-Model Co-development
+     ICML 2025. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Khung, kiểu chữ hoặc phối màu quá nặng.
+
+141. icml25-0056_fig1 — Hidden No More: Attacking and Defending Private Third-Party LLM Inference
+     ICML 2025. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+142. icml25-0057_fig1 — Improving Parallel Program Performance with LLM Optimizers via Agent-System Interfaces
+     ICML 2025. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Khung, kiểu chữ hoặc phối màu quá nặng.
+
+143. icml25-0072_fig1 — LowRA: Accurate and Efficient LoRA Fine-Tuning of LLMs under 2 Bits
+     ICML 2025. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+144. icml25-0108_fig1 — SelfCite: Self-Supervised Alignment for Context Attribution in Large Language Models
+     ICML 2025. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Chữ, nét hoặc vùng chính có độ tương phản thấp.
+
+145. icml25-0109_fig1 — SHARP-Distill: A 68$\times$ Faster Recommender System with Hypergraph Neural Networks and Language Models
+     ICML 2025. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+146. icml25-0123_fig1 — TransPL: VQ-Code Transition Matrices for Pseudo-Labeling of Time Series Unsupervised Domain Adaptation
+     ICML 2025. Khung, kiểu chữ hoặc phối màu quá nặng. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+147. icml25-0132_g1 — Which Agent Causes Task Failures and When? On Automated Failure Attribution of LLM Multi-Agent Systems
+     ICML 2025. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Khung, kiểu chữ hoặc phối màu quá nặng.
+
+148. icml25-0134_fig1 — A General Graph Spectral Wavelet Convolution via Chebyshev Order Decomposition
+     ICML 2025. Chữ, nét hoặc vùng chính có độ tương phản thấp.
+
+149. icml25-0140_g1 — Causal Invariance-aware Augmentation for Brain Graph Contrastive Learning
+     ICML 2025. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+150. icml25-0153_fig1 — FairPFN: A Tabular Foundation Model for Causal Fairness
+     ICML 2025. Ảnh tham chiếu bị cắt nội dung hoặc lẫn phần ngoài hình. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ.
+
+151. icml25-0157_fig1 — FedClean: A General Robust Label Noise Correction for Federated Learning
+     ICML 2025. Khung, kiểu chữ hoặc phối màu quá nặng. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+152. icml25-0159_fig1 — FLAM: Frame-Wise Language-Audio Modeling
+     ICML 2025. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Chữ, nét hoặc vùng chính có độ tương phản thấp.
+
+153. icml25-0182_g1 — P(all-atom) Is Unlocking New Path For Protein Design
+     ICML 2025. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Chữ, nét hoặc vùng chính có độ tương phản thấp.
+
+154. icml25-0190_fig1 — Protriever: End-to-End Differentiable Protein Homology Search for Fitness Prediction
+     ICML 2025. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau. Khung, kiểu chữ hoặc phối màu quá nặng.
+
+155. icml25-0197_g1 — Runtime Analysis of Evolutionary NAS for Multiclass Classification
+     ICML 2025. Ảnh tham chiếu bị cắt nội dung hoặc lẫn phần ngoài hình.
+
+156. icml25-0198_fig1 — scSSL-Bench: Benchmarking Self-Supervised Learning for Single-Cell Data
+     ICML 2025. Khung, kiểu chữ hoặc phối màu quá nặng. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+157. icml25-0205_fig1 — TabICL: A Tabular Foundation Model for In-Context Learning on Large Data
+     ICML 2025. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Khung, kiểu chữ hoặc phối màu quá nặng.
+
+158. icml25-0209_g1 — Trusted Multi-View Classification with Expert Knowledge Constraints
+     ICML 2025. Ảnh tham chiếu bị cắt nội dung hoặc lẫn phần ngoài hình.
+
+159. icml26-0029_g1 — FlashSinkhorn: IO-Aware Entropic Optimal Transport on GPU
+     ICML 2026. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+160. icml26-0134_g1 — Decision Transformers As Zero-Shot Learners via Text-Behavior Alignment
+     ICML 2026. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Chữ, nét hoặc vùng chính có độ tương phản thấp.
+
+161. icml26-0151_fig1 — Dynamic Stratified Contrastive Learning with Upstream Augmentation for MILP Branching
+     ICML 2026. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+162. icml26-0202_g1 — Judging What We Cannot Solve: A Consequence-Based Approach for Oracle-Free Evaluation of Research-Level Math
+     ICML 2026. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Khung, kiểu chữ hoặc phối màu quá nặng.
+
+163. icml26-0218_fig1 — Learning to Execute Graph Algorithms Exactly with Graph Neural Networks
+     ICML 2026. Khung, kiểu chữ hoặc phối màu quá nặng. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+164. icml26-0258_g1 — Rapid Poison: Practical Poisoning Attacks Against the Rapid Response Framework
+     ICML 2026. Ảnh tham chiếu bị cắt nội dung hoặc lẫn phần ngoài hình. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+165. icml26-0293_g1 — SVD as a Fast Interpretability Method for Transformers
+     ICML 2026. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+166. icml26-0305_fig1 — The Tell-Tale Norm: $\ell_2$ Magnitude as a Signal for Reasoning Dynamics in Large Language Models
+     ICML 2026. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+167. icml26-0318_g1 — Training Diffusion Language Models for Black-Box Optimization
+     ICML 2026. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+168. icml26-0319_fig1 — Trojan-Speak: Bypassing Constitutional Classifiers with No Jailbreak Tax via Adversarial Finetuning
+     ICML 2026. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+169. icml26-0325_g1 — Updating Parametric Knowledge with Context Distillation Retains Post-Training Capabilities
+     ICML 2026. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+170. icml26-0334_fig1 — WestWorld: A Knowledge-Encoded Scalable Trajectory World Model for Diverse Robotic Systems
+     ICML 2026. Khung, kiểu chữ hoặc phối màu quá nặng. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+171. neurips23-0005_fig1 — ALGO: Synthesizing Algorithmic Programs with Generated Oracle Verifiers
+     NeurIPS 2023. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Khung, kiểu chữ hoặc phối màu quá nặng.
+
+172. neurips23-0048_fig1 — Encoding Human Behavior in Information Design through Deep Learning
+     NeurIPS 2023. Khung, kiểu chữ hoặc phối màu quá nặng. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+173. neurips23-0049_fig1 — Enhancing Robot Program Synthesis Through Environmental Context
+     NeurIPS 2023. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+174. neurips23-0075_fig1 — Joint Prompt Optimization of Stacked LLMs using Variational Inference
+     NeurIPS 2023. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Chữ, nét hoặc vùng chính có độ tương phản thấp.
+
+175. neurips23-0078_fig1 — Language-based Action Concept Spaces Improve Video Self-Supervised Learning
+     NeurIPS 2023. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau. Chữ, nét hoặc vùng chính có độ tương phản thấp.
+
+176. neurips23-0079_fig1 — Language Models Can Improve Event Prediction by Few-Shot Abductive Reasoning
+     NeurIPS 2023. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Chữ, nét hoặc vùng chính có độ tương phản thấp.
+
+177. neurips23-0100_fig1 — MultiMoDN—Multimodal, Multi-Task, Interpretable Modular Networks
+     NeurIPS 2023. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Chữ, nét hoặc vùng chính có độ tương phản thấp.
+
+178. neurips23-0104_fig1 — Neural Multi-Objective Combinatorial Optimization with Diversity Enhancement
+     NeurIPS 2023. Khung, kiểu chữ hoặc phối màu quá nặng. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+179. neurips23-0127_fig1 — Self-Refine: Iterative Refinement with Self-Feedback
+     NeurIPS 2023. Khung, kiểu chữ hoặc phối màu quá nặng.
+
+180. neurips23-0150_fig1 — Unsupervised Graph Neural Architecture Search with Disentangled Self-Supervision
+     NeurIPS 2023. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+181. neurips23-0163_g1 — Attentive Transfer Entropy to Exploit Transient Emergence of Coupling Effect
+     NeurIPS 2023. Khung, kiểu chữ hoặc phối màu quá nặng. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+182. neurips23-0169_fig1 — Context-PIPs: Persistent Independent Particles Demands Spatial Context Features
+     NeurIPS 2023. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+183. neurips23-0195_fig1 — FedL2P: Federated Learning to Personalize
+     NeurIPS 2023. Khung, kiểu chữ hoặc phối màu quá nặng.
+
+184. neurips23-0204_fig1 — Language Semantic Graph Guided Data-Efficient Learning
+     NeurIPS 2023. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+185. neurips23-0210_g1 — Monarch Mixer: A Simple Sub-Quadratic GEMM-Based Architecture
+     NeurIPS 2023. Ảnh tham chiếu bị cắt nội dung hoặc lẫn phần ngoài hình.
+
+186. neurips23-0215_fig1 — PRIOR: Personalized Prior for Reactivating the Information Overlooked in Federated Learning.
+     NeurIPS 2023. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Chữ, nét hoặc vùng chính có độ tương phản thấp.
+
+187. neurips23-0216_fig1 — Propagating Knowledge Updates to LMs Through Distillation
+     NeurIPS 2023. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Khung, kiểu chữ hoặc phối màu quá nặng.
+
+188. neurips23-0217_fig1 — PROTES: Probabilistic Optimization with Tensor Sampling
+     NeurIPS 2023. Khung, kiểu chữ hoặc phối màu quá nặng. Ảnh tham chiếu bị cắt nội dung hoặc lẫn phần ngoài hình.
+
+189. neurips23-0220_fig1 — Relax, it doesn’t matter how you get there: A new self-supervised approach for multi-timescale behavior analysis
+     NeurIPS 2023. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+190. neurips23-0224_fig1 — SE(3) Equivariant Augmented Coupling Flows
+     NeurIPS 2023. Khung, kiểu chữ hoặc phối màu quá nặng.
+
+191. neurips23-0236_fig1 — Variational Monte Carlo on a Budget — Fine-tuning pre-trained Neural Wavefunctions
+     NeurIPS 2023. Khung, kiểu chữ hoặc phối màu quá nặng.
+
+192. neurips23-0237_fig1 — What is Flagged in Uncertainty Quantification?  Latent Density Models for Uncertainty Categorization
+     NeurIPS 2023. Khung, kiểu chữ hoặc phối màu quá nặng. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+193. neurips24-0008_fig1 — ACES: Generating a Diversity of Challenging Programming Puzzles with Autotelic Generative Models
+     NeurIPS 2024. Khung, kiểu chữ hoặc phối màu quá nặng. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+194. neurips24-0019_fig1 — An Autoencoder-Like Nonnegative Matrix Co-Factorization for Improved Student Cognitive Modeling
+     NeurIPS 2024. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Khung, kiểu chữ hoặc phối màu quá nặng.
+
+195. neurips24-0022_fig1 — AuctionNet: A Novel Benchmark for Decision-Making in Large-Scale Games
+     NeurIPS 2024. Khung, kiểu chữ hoặc phối màu quá nặng. Chữ, nét hoặc vùng chính có độ tương phản thấp.
+
+196. neurips24-0056_fig1 — DiffuPac: Contextual Mimicry in Adversarial Packets Generation via Diffusion Model
+     NeurIPS 2024. Khung, kiểu chữ hoặc phối màu quá nặng. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+197. neurips24-0079_fig1 — Few-Shot Task Learning through Inverse Generative Modeling
+     NeurIPS 2024. Chữ, nét hoặc vùng chính có độ tương phản thấp.
+
+198. neurips24-0121_fig1 — Latent Diffusion for Neural Spiking Data
+     NeurIPS 2024. Khung, kiểu chữ hoặc phối màu quá nặng.
+
+199. neurips24-0149_fig1 — Optimized Feature Generation for Tabular Data via LLMs with Decision Tree Reasoning
+     NeurIPS 2024. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+200. neurips24-0218_fig1 — Unified Speech Recognition: A Single Model for Auditory, Visual, and Audiovisual Inputs
+     NeurIPS 2024. Ảnh tham chiếu bị cắt nội dung hoặc lẫn phần ngoài hình. Chữ, nét hoặc vùng chính có độ tương phản thấp.
+
+201. neurips24-0221_fig1 — Unlocking the Potential of Global Human Expertise
+     NeurIPS 2024. Chữ, nét hoặc vùng chính có độ tương phản thấp.
+
+202. neurips24-0245_g1 — ABCFair: an Adaptable Benchmark approach for Comparing Fairness Methods
+     NeurIPS 2024. Ảnh tham chiếu bị cắt nội dung hoặc lẫn phần ngoài hình.
+
+203. neurips24-0262_fig1 — CE-NAS: An End-to-End Carbon-Efficient Neural Architecture Search Framework
+     NeurIPS 2024. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Chữ, nét hoặc vùng chính có độ tương phản thấp.
+
+204. neurips24-0283_g1 — EEGPT: Pretrained Transformer for Universal and Reliable Representation of EEG Signals
+     NeurIPS 2024. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+205. neurips24-0292_g1 — Expected Probabilistic Hierarchies
+     NeurIPS 2024. Khung, kiểu chữ hoặc phối màu quá nặng. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+206. neurips24-0306_fig1 — Input-to-State Stable Coupled Oscillator Networks for Closed-form Model-based Control in Latent Space
+     NeurIPS 2024. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+207. neurips24-0312_g1 — Learning Better Representations From Less Data For Propositional Satisfiability
+     NeurIPS 2024. Ảnh tham chiếu bị cắt nội dung hoặc lẫn phần ngoài hình. Khung, kiểu chữ hoặc phối màu quá nặng.
+
+208. neurips24-0329_fig1 — Non-Euclidean Mixture Model for Social Network Embedding
+     NeurIPS 2024. Khung, kiểu chữ hoặc phối màu quá nặng. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+209. neurips24-0337_fig1 — QKFormer: Hierarchical Spiking Transformer using Q-K Attention
+     NeurIPS 2024. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Chữ, nét hoặc vùng chính có độ tương phản thấp.
+
+210. neurips24-0339_g1 — Reinforced Cross-Domain Knowledge Distillation on Time Series Data
+     NeurIPS 2024. Khung, kiểu chữ hoặc phối màu quá nặng. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+211. neurips24-0346_fig1 — SOFTS: Efficient Multivariate Time Series Forecasting with Series-Core Fusion
+     NeurIPS 2024. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+212. neurips24-0358_fig1 — UDC: A Unified Neural Divide-and-Conquer Framework for Large-Scale Combinatorial Optimization Problems
+     NeurIPS 2024. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+213. neurips25-0002_fig1 — A-LAMP: Agentic LLM-Based Framework for Automated MDP Modeling and Policy Generation
+     NeurIPS 2025. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Khung, kiểu chữ hoặc phối màu quá nặng.
+
+214. neurips25-0003_fig1 — A Snapshot of Influence: A Local Data Attribution Framework for Online Reinforcement Learning
+     NeurIPS 2025. Khung, kiểu chữ hoặc phối màu quá nặng. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+215. neurips25-0018_fig1 — AutoToM: Scaling Model-based Mental Inference via Automated Agent Modeling
+     NeurIPS 2025. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Chữ, nét hoặc vùng chính có độ tương phản thấp.
+
+216. neurips25-0034_fig1 — CLAWS:Creativity detection for LLM-generated solutions using Attention Window of Sections
+     NeurIPS 2025. Khung, kiểu chữ hoặc phối màu quá nặng. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+217. neurips25-0038_g1 — Controlling Thinking Speed in Reasoning Models
+     NeurIPS 2025. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+218. neurips25-0061_fig1 — Efficient semantic uncertainty quantification in language models via diversity-steered sampling
+     NeurIPS 2025. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+219. neurips25-0070_fig1 — FACE: A General Framework for Mapping Collaborative Filtering Embeddings into LLM Tokens
+     NeurIPS 2025. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+220. neurips25-0084_fig1 — HAWAII: Hierarchical Visual Knowledge Transfer for Efficient Vision-Language Models
+     NeurIPS 2025. Khung, kiểu chữ hoặc phối màu quá nặng. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+221. neurips25-0086_g1 — How do Transformers Learn Implicit Reasoning?
+     NeurIPS 2025. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+222. neurips25-0102_fig1 — Learning to Watermark: A Selective Watermarking Framework for Large Language Models via Multi-Objective Optimization
+     NeurIPS 2025. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Chữ, nét hoặc vùng chính có độ tương phản thấp.
+
+223. neurips25-0113_fig1 — MoE-Gyro: Self-Supervised Over-Range Reconstruction and Denoising for MEMS Gyroscopes
+     NeurIPS 2025. Khung, kiểu chữ hoặc phối màu quá nặng. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+224. neurips25-0117_fig1 — Multimodal Disease Progression Modeling via Spatiotemporal Disentanglement and Multiscale Alignment
+     NeurIPS 2025. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+225. neurips25-0162_fig1 — SafeVLA: Towards Safety Alignment of Vision-Language-Action Model via Constrained Learning
+     NeurIPS 2025. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+226. neurips25-0173_fig1 — SoDaDE: Solvent Data-Driven Embeddings with Small Transformer Models
+     NeurIPS 2025. Khung, kiểu chữ hoặc phối màu quá nặng. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+227. neurips25-0175_g1 — Spatial Understanding from Videos: Structured Prompts Meet Simulation Data
+     NeurIPS 2025. Ảnh tham chiếu bị cắt nội dung hoặc lẫn phần ngoài hình.
+
+228. neurips25-0181_fig1 — Teaming LLMs to Detect and Mitigate Hallucinations
+     NeurIPS 2025. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Khung, kiểu chữ hoặc phối màu quá nặng.
+
+229. neurips25-0200_g1 — Transformer Copilot: Learning from The Mistake Log in LLM Fine-tuning
+     NeurIPS 2025. Ảnh tham chiếu bị cắt nội dung hoặc lẫn phần ngoài hình.
+
+230. neurips25-0225_fig1 — ConTextTab: A Semantics-Aware Tabular In-Context Learner
+     NeurIPS 2025. Khung, kiểu chữ hoặc phối màu quá nặng. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+231. neurips25-0227_g1 — CTRL-ALT-DECEIT: Sabotage Evaluations for Automated AI R&D
+     NeurIPS 2025. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+232. neurips25-0232_fig1 — Dual Mixture-of-Experts Framework for Discrete-Time Survival Analysis
+     NeurIPS 2025. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+233. neurips25-0266_g1 — ProRefine: Inference-Time Prompt Refinement with Textual Feedback
+     NeurIPS 2025. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+234. neurips25-0267_fig1 — ProSpero: Active Learning for Robust Protein Design Beyond Wild-Type Neighborhoods
+     NeurIPS 2025. Khung, kiểu chữ hoặc phối màu quá nặng. Luồng chính khó theo dõi do đường nối hoặc các cụm nội dung chen nhau.
+
+235. neurips25-0288_g1 — ZEUS: Zero-shot Embeddings for Unsupervised Separation of Tabular Data
+     NeurIPS 2025. Khung, kiểu chữ hoặc phối màu quá nặng.
+
+236. neurips25-0293_g1 — High-Performance Arithmetic Circuit Optimization via Differentiable Architecture Search
+     NeurIPS 2025. Ảnh tham chiếu bị cắt nội dung hoặc lẫn phần ngoài hình.
+
+237. neurips25-0300_g1 — Not All Data are Good Labels: On the Self-supervised Labeling for Time Series Forecasting
+     NeurIPS 2025. Ảnh tham chiếu bị cắt nội dung hoặc lẫn phần ngoài hình.
+
+238. neurips25-0301_fig1 — ARIA: Training Language Agents with Intention-driven Reward Aggregation
+     NeurIPS 2025. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Khung, kiểu chữ hoặc phối màu quá nặng. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+239. neurips25-0310_fig1 — A Implies B: Circuit Analysis in LLMs for Propositional Logical Reasoning
+     NeurIPS 2025. Minh họa, biểu tượng hoặc đoạn văn lấn át phần sơ đồ. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+240. neurips25-0318_fig1 — InfMasking: Unleashing Synergistic Information by Contrastive Multimodal Interactions
+     NeurIPS 2025. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày. Chữ, nét hoặc vùng chính có độ tương phản thấp.
+
+241. neurips25-0353_g1 — Theory-Driven Label-Specific Representation for Incomplete Multi-View Multi-Label Learning
+     NeurIPS 2025. Ảnh tham chiếu bị cắt nội dung hoặc lẫn phần ngoài hình. Mật độ nhãn và chi tiết quá cao ở kích thước trình bày.
+
+242. neurips25-0358_g1 — TransferTraj: A Vehicle Trajectory Learning Model for Region and Task Transferability
+     NeurIPS 2025. Ảnh tham chiếu bị cắt nội dung hoặc lẫn phần ngoài hình.
+

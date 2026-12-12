@@ -1,0 +1,3 @@
+{"charmap": {"AAAAAG+CambriaMath": {"!": "𝐤", "\"": "𝐣", "#": "𝐚", "$": "𝐝", "%": "𝐯"}},
+ "print_crops": [{"box": [612, 8, 671, 39], "note": "Biểu tượng sóng âm cạnh 'Original Audio Query' không có trong SVG tham chiếu"}],
+ "notes": ["Subset Cambria Math không có bảng Unicode: chỉ số k, j của c và 'adv' của r đã đọc lại theo bản in."]}

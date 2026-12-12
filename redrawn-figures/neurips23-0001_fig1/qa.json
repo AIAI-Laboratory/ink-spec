@@ -1,0 +1,1238 @@
+{
+  "id": "neurips23-0001_fig1",
+  "title": "A Deep Instance Generative Framework for MILP Solvers Under Limited Data Availability",
+  "paper_url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/5297e56ac65ba2bfa70ee9fc4818c042-Abstract-Conference.html",
+  "sources": {
+    "reference_svg": "figgenie-references/ung-vien-dung-truc-tiep/neurips23-0001_fig1.svg",
+    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/neurips23-0001_fig1.webp",
+    "image_version": "print",
+    "style_template": "DiagramSkills/draw.py (mẫu dựng SVG bằng xml.etree)",
+    "paper_pdf": "không dùng — SVG vector trích từ PDF đã có sẵn"
+  },
+  "method": "Dựng lại toàn bộ phần tử vector của hình (khối, đường, mũi tên, chữ, ký hiệu) bằng phần tử SVG chỉnh sửa được; ảnh raster chỉ dùng cho vùng hình gốc vốn là ảnh.",
+  "checks": {
+    "draw_py_rerun": {
+      "ok": true,
+      "seconds": 0.86,
+      "renderer": "chrome",
+      "stdout": "wrote fig.svg, fig.pdf, fig.png (300 dpi) bằng chrome\n",
+      "stderr": ""
+    },
+    "pixel_same_conditions": {
+      "renderer": "Chrome headless",
+      "size": [
+        821,
+        458
+      ],
+      "device_scale": 2.0833,
+      "background": "white",
+      "fonts": "cùng chồng font (fonts.py) cho cả hai",
+      "same_size": true,
+      "differing_pixels": 5593,
+      "max_channel_diff": 255,
+      "diff_confined_to_corrections": true
+    },
+    "pixel_cross_check_rsvg": {
+      "differing_pixels": 6070,
+      "max_channel_diff": 255
+    },
+    "text_content": {
+      "identical": true,
+      "n_text_runs": 246,
+      "sample": [
+        "Masking",
+        "Process",
+        "𝒢",
+        "variables",
+        "constraints",
+        "𝑤",
+        "1",
+        "𝑤",
+        "2",
+        "𝑣",
+        "1",
+        "𝑤",
+        "𝑚",
+        "𝑣",
+        "𝑛",
+        "<corrected>",
+        "<corrected>",
+        "<corrected>",
+        "<corrected>",
+        "(",
+        "<corrected>",
+        "<corrected>",
+        "|",
+        "𝒢",
+        ")",
+        "variables",
+        "constraints",
+        "𝑤",
+        "1",
+        "𝑤",
+        "2",
+        "<corrected>",
+        "<corrected>",
+        "𝑤",
+        "𝑚",
+        "𝑣",
+        "𝑛",
+        "[mask]",
+        "𝐆𝐍𝐍",
+        "𝝓"
+      ],
+      "mismatches": []
+    },
+    "element_counts": {
+      "identical": true,
+      "counts": {
+        "svg": 1,
+        "style": 1,
+        "defs": 1,
+        "clipPath": 244,
+        "path": 461,
+        "g": 246,
+        "text": 246,
+        "tspan": 246
+      }
+    },
+    "colors": {
+      "identical": true,
+      "n": 18
+    },
+    "embedded_images": {
+      "identical": true,
+      "n": 0
+    },
+    "geometry_layer_order": {
+      "identical": true,
+      "n_elements": 1446,
+      "first_mismatch": null,
+      "note": "So từng phần tử theo thứ tự chồng lớp: thẻ, path/toạ độ, transform, clip, màu, nét, chữ, điểm đầu/cuối mũi tên. Riêng font-family được so sau khi áp cùng chồng font."
+    },
+    "text_runs_vs_print": {
+      "n_checked": 246,
+      "n_suspect": 12,
+      "suspects": [
+        {
+          "run": 91,
+          "label": "t0091",
+          "text": "①",
+          "mismatch": 0.117,
+          "box_print_px": [
+            496,
+            11,
+            522,
+            39
+          ]
+        },
+        {
+          "run": 92,
+          "label": "t0092",
+          "text": "①",
+          "mismatch": 0.117,
+          "box_print_px": [
+            496,
+            11,
+            522,
+            39
+          ]
+        },
+        {
+          "run": 113,
+          "label": "t0113",
+          "text": "②",
+          "mismatch": 0.114,
+          "box_print_px": [
+            496,
+            122,
+            522,
+            150
+          ]
+        },
+        {
+          "run": 114,
+          "label": "t0114",
+          "text": "②",
+          "mismatch": 0.114,
+          "box_print_px": [
+            496,
+            122,
+            522,
+            150
+          ]
+        },
+        {
+          "run": 167,
+          "label": "t0167",
+          "text": "④",
+          "mismatch": 0.11,
+          "box_print_px": [
+            497,
+            347,
+            523,
+            375
+          ]
+        },
+        {
+          "run": 168,
+          "label": "t0168",
+          "text": "④",
+          "mismatch": 0.11,
+          "box_print_px": [
+            497,
+            347,
+            523,
+            375
+          ]
+        },
+        {
+          "run": 136,
+          "label": "t0136",
+          "text": "③",
+          "mismatch": 0.106,
+          "box_print_px": [
+            497,
+            234,
+            523,
+            262
+          ]
+        },
+        {
+          "run": 137,
+          "label": "t0137",
+          "text": "③",
+          "mismatch": 0.106,
+          "box_print_px": [
+            497,
+            234,
+            523,
+            262
+          ]
+        },
+        {
+          "run": 179,
+          "label": "t0179",
+          "text": "|",
+          "mismatch": 0.085,
+          "box_print_px": [
+            564,
+            371,
+            572,
+            393
+          ]
+        },
+        {
+          "run": 100,
+          "label": "t0100",
+          "text": "|",
+          "mismatch": 0.08,
+          "box_print_px": [
+            553,
+            35,
+            561,
+            57
+          ]
+        },
+        {
+          "run": 181,
+          "label": "t0181",
+          "text": "𝒢̃",
+          "mismatch": 0.073,
+          "box_print_px": [
+            569,
+            371,
+            584,
+            393
+          ]
+        },
+        {
+          "run": 17,
+          "label": "t0017",
+          "text": "𝒢̃",
+          "mismatch": 0.064,
+          "box_print_px": [
+            12,
+            339,
+            30,
+            365
+          ]
+        }
+      ],
+      "threshold": ">6% pixel lệch trong khung chữ (dung sai 2px)"
+    },
+    "vs_print_image_missing_regions": [],
+    "vs_print_image": {
+      "size": [
+        822,
+        459
+      ],
+      "missing_in_redraw_pct": 0.074,
+      "extra_in_redraw_pct": 0.089,
+      "strict_pct_pixels_diff_gt64": 6.79,
+      "tolerance": "2px, ngưỡng xám 60",
+      "lowres_embedded_images": [],
+      "note": "SVG tham chiếu render trong cùng điều kiện cho đúng các con số này (bản dựng trùng pixel với tham chiếu)."
+    }
+  },
+  "remaining_differences": [
+    "Khác SVG tham chiếu có chủ ý ở các mục trong corrections_vs_reference_svg (đã đối chiếu bản in).",
+    "Kiểm tra chéo rsvg-convert: {\"differing_pixels\": 6070, \"max_channel_diff\": 255}",
+    "Sai khác còn lại so với bản in: font nhúng trong PDF gốc không đi kèm SVG nên chữ được vẽ bằng font cùng loại (Times→Liberation Serif/Times New Roman, Arial→Liberation Sans, Calibri→Carlito, Cambria→Caladea, CM→Latin Modern); hình dáng nét chữ và khử răng cưa khác nhẹ, vị trí từng ký tự giữ nguyên theo PDF."
+  ],
+  "files": {
+    "diff_vs_reference_svg": "qa_diff_vs_reference_svg.png (đỏ = pixel khác; toàn xám nhạt = trùng khớp)",
+    "overlay_vs_print": "qa_overlay_vs_print.png (đen = trùng, xanh dương = chỉ có ở bản in, đỏ = chỉ có ở bản dựng)",
+    "compare_print": "qa_compare_print.png (trên: bản in; giữa: bản dựng; dưới: vùng lệch có dung sai)"
+  },
+  "checked_at": "2026-12-12T19:25:25",
+  "transpile": {
+    "corrections": [
+      {
+        "label": "t0091",
+        "font": "serif",
+        "reference": "",
+        "corrected": "①"
+      },
+      {
+        "label": "t0092",
+        "font": "serif",
+        "reference": "",
+        "corrected": "①"
+      },
+      {
+        "label": "t0113",
+        "font": "serif",
+        "reference": "",
+        "corrected": "②"
+      },
+      {
+        "label": "t0114",
+        "font": "serif",
+        "reference": "",
+        "corrected": "②"
+      },
+      {
+        "label": "t0136",
+        "font": "serif",
+        "reference": "●",
+        "corrected": "③"
+      },
+      {
+        "label": "t0137",
+        "font": "serif",
+        "reference": "●",
+        "corrected": "③"
+      },
+      {
+        "label": "t0167",
+        "font": "serif",
+        "reference": "",
+        "corrected": "④"
+      },
+      {
+        "label": "t0168",
+        "font": "serif",
+        "reference": "",
+        "corrected": "④"
+      },
+      {
+        "label": "t0016",
+        "reference": "෩",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0017",
+        "reference": "𝒢",
+        "corrected": "𝒢̃",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0018",
+        "reference": "෤",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0019",
+        "reference": "𝑝",
+        "corrected": "𝑝̃",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0021",
+        "reference": "ሚ",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0022",
+        "reference": "𝒢",
+        "corrected": "𝒢̃",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0032",
+        "reference": "෤",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0033",
+        "reference": "𝑣",
+        "corrected": "𝑣̃",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0074",
+        "reference": "෤",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0075",
+        "reference": "𝑣",
+        "corrected": "𝑣̃",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0084",
+        "reference": "෤",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0085",
+        "reference": "𝑣",
+        "corrected": "𝑣̃",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0098",
+        "reference": "෤",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0099",
+        "reference": "𝑣",
+        "corrected": "𝑣̃",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0101",
+        "reference": "ሚ",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0102",
+        "reference": "𝒢",
+        "corrected": "𝒢̃",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0109",
+        "reference": "෠",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0110",
+        "reference": "𝑏",
+        "corrected": "𝑏̂",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0111",
+        "reference": "෤",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0112",
+        "reference": "𝑣",
+        "corrected": "𝑣̃",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0121",
+        "reference": "෤",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0122",
+        "reference": "𝑣",
+        "corrected": "𝑣̃",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0124",
+        "reference": "ሚ",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0125",
+        "reference": "𝒢",
+        "corrected": "𝒢̃",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0132",
+        "reference": "መ",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0133",
+        "reference": "𝑑",
+        "corrected": "𝑑̂",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0134",
+        "reference": "෤",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0135",
+        "reference": "𝑣",
+        "corrected": "𝑣̃",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0144",
+        "reference": "෤",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0145",
+        "reference": "𝑣",
+        "corrected": "𝑣̃",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0149",
+        "reference": "ሚ",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0150",
+        "reference": "𝒢",
+        "corrected": "𝒢̃",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0155",
+        "reference": "෤",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0156",
+        "reference": "𝑣",
+        "corrected": "𝑣̃",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0161",
+        "reference": "መ",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0162",
+        "reference": "𝛿",
+        "corrected": "𝛿̂",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0163",
+        "reference": "෤",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0164",
+        "reference": "𝑣",
+        "corrected": "𝑣̃",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0175",
+        "reference": "෤",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0176",
+        "reference": "𝑣",
+        "corrected": "𝑣̃",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0180",
+        "reference": "ሚ",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0181",
+        "reference": "𝒢",
+        "corrected": "𝒢̃",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0186",
+        "reference": "෤",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0187",
+        "reference": "𝑣",
+        "corrected": "𝑣̃",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0192",
+        "reference": "Ƹ",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0193",
+        "reference": "𝑒",
+        "corrected": "𝑒̂",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0194",
+        "reference": "෤",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0195",
+        "reference": "𝑣",
+        "corrected": "𝑣̃",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0198",
+        "reference": "෠",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0199",
+        "reference": "𝑏",
+        "corrected": "𝑏̂",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0200",
+        "reference": "෤",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0201",
+        "reference": "𝑣",
+        "corrected": "𝑣̃",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0202",
+        "reference": "෠",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0203",
+        "reference": "𝑏",
+        "corrected": "𝑏̂",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0204",
+        "reference": "෤",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0205",
+        "reference": "𝑣",
+        "corrected": "𝑣̃",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0206",
+        "reference": "Ƹ",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0207",
+        "reference": "𝑒",
+        "corrected": "𝑒̂",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0208",
+        "reference": "෤",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0209",
+        "reference": "𝑣",
+        "corrected": "𝑣̃",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0213",
+        "reference": "Ƹ",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0214",
+        "reference": "𝑒",
+        "corrected": "𝑒̂",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0215",
+        "reference": "෤",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0216",
+        "reference": "𝑣",
+        "corrected": "𝑣̃",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0220",
+        "reference": "෠",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0221",
+        "reference": "𝑏",
+        "corrected": "𝑏̂",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0222",
+        "reference": "෤",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0223",
+        "reference": "𝑣",
+        "corrected": "𝑣̃",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0242",
+        "reference": "ሚ",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0243",
+        "reference": "𝒢",
+        "corrected": "𝒢̃",
+        "note": "gắn dấu mũ/ngã"
+      }
+    ],
+    "n_labels": 246,
+    "n_colors": 18,
+    "n_fonts": 4,
+    "n_assets": 0,
+    "n_lines": 1445
+  },
+  "corrections_vs_reference_svg": [
+    {
+      "label": "t0091",
+      "font": "serif",
+      "reference": "",
+      "corrected": "①"
+    },
+    {
+      "label": "t0092",
+      "font": "serif",
+      "reference": "",
+      "corrected": "①"
+    },
+    {
+      "label": "t0113",
+      "font": "serif",
+      "reference": "",
+      "corrected": "②"
+    },
+    {
+      "label": "t0114",
+      "font": "serif",
+      "reference": "",
+      "corrected": "②"
+    },
+    {
+      "label": "t0136",
+      "font": "serif",
+      "reference": "●",
+      "corrected": "③"
+    },
+    {
+      "label": "t0137",
+      "font": "serif",
+      "reference": "●",
+      "corrected": "③"
+    },
+    {
+      "label": "t0167",
+      "font": "serif",
+      "reference": "",
+      "corrected": "④"
+    },
+    {
+      "label": "t0168",
+      "font": "serif",
+      "reference": "",
+      "corrected": "④"
+    },
+    {
+      "label": "t0016",
+      "reference": "෩",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0017",
+      "reference": "𝒢",
+      "corrected": "𝒢̃",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0018",
+      "reference": "෤",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0019",
+      "reference": "𝑝",
+      "corrected": "𝑝̃",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0021",
+      "reference": "ሚ",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0022",
+      "reference": "𝒢",
+      "corrected": "𝒢̃",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0032",
+      "reference": "෤",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0033",
+      "reference": "𝑣",
+      "corrected": "𝑣̃",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0074",
+      "reference": "෤",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0075",
+      "reference": "𝑣",
+      "corrected": "𝑣̃",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0084",
+      "reference": "෤",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0085",
+      "reference": "𝑣",
+      "corrected": "𝑣̃",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0098",
+      "reference": "෤",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0099",
+      "reference": "𝑣",
+      "corrected": "𝑣̃",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0101",
+      "reference": "ሚ",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0102",
+      "reference": "𝒢",
+      "corrected": "𝒢̃",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0109",
+      "reference": "෠",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0110",
+      "reference": "𝑏",
+      "corrected": "𝑏̂",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0111",
+      "reference": "෤",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0112",
+      "reference": "𝑣",
+      "corrected": "𝑣̃",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0121",
+      "reference": "෤",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0122",
+      "reference": "𝑣",
+      "corrected": "𝑣̃",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0124",
+      "reference": "ሚ",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0125",
+      "reference": "𝒢",
+      "corrected": "𝒢̃",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0132",
+      "reference": "መ",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0133",
+      "reference": "𝑑",
+      "corrected": "𝑑̂",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0134",
+      "reference": "෤",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0135",
+      "reference": "𝑣",
+      "corrected": "𝑣̃",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0144",
+      "reference": "෤",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0145",
+      "reference": "𝑣",
+      "corrected": "𝑣̃",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0149",
+      "reference": "ሚ",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0150",
+      "reference": "𝒢",
+      "corrected": "𝒢̃",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0155",
+      "reference": "෤",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0156",
+      "reference": "𝑣",
+      "corrected": "𝑣̃",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0161",
+      "reference": "መ",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0162",
+      "reference": "𝛿",
+      "corrected": "𝛿̂",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0163",
+      "reference": "෤",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0164",
+      "reference": "𝑣",
+      "corrected": "𝑣̃",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0175",
+      "reference": "෤",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0176",
+      "reference": "𝑣",
+      "corrected": "𝑣̃",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0180",
+      "reference": "ሚ",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0181",
+      "reference": "𝒢",
+      "corrected": "𝒢̃",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0186",
+      "reference": "෤",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0187",
+      "reference": "𝑣",
+      "corrected": "𝑣̃",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0192",
+      "reference": "Ƹ",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0193",
+      "reference": "𝑒",
+      "corrected": "𝑒̂",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0194",
+      "reference": "෤",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0195",
+      "reference": "𝑣",
+      "corrected": "𝑣̃",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0198",
+      "reference": "෠",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0199",
+      "reference": "𝑏",
+      "corrected": "𝑏̂",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0200",
+      "reference": "෤",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0201",
+      "reference": "𝑣",
+      "corrected": "𝑣̃",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0202",
+      "reference": "෠",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0203",
+      "reference": "𝑏",
+      "corrected": "𝑏̂",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0204",
+      "reference": "෤",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0205",
+      "reference": "𝑣",
+      "corrected": "𝑣̃",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0206",
+      "reference": "Ƹ",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0207",
+      "reference": "𝑒",
+      "corrected": "𝑒̂",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0208",
+      "reference": "෤",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0209",
+      "reference": "𝑣",
+      "corrected": "𝑣̃",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0213",
+      "reference": "Ƹ",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0214",
+      "reference": "𝑒",
+      "corrected": "𝑒̂",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0215",
+      "reference": "෤",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0216",
+      "reference": "𝑣",
+      "corrected": "𝑣̃",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0220",
+      "reference": "෠",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0221",
+      "reference": "𝑏",
+      "corrected": "𝑏̂",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0222",
+      "reference": "෤",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0223",
+      "reference": "𝑣",
+      "corrected": "𝑣̃",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0242",
+      "reference": "ሚ",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0243",
+      "reference": "𝒢",
+      "corrected": "𝒢̃",
+      "note": "gắn dấu mũ/ngã"
+    }
+  ],
+  "status": "VISUAL_MATCH",
+  "status_reason": "Bố cục, hình học, màu và thứ tự lớp trùng SVG tham chiếu; 78 chỗ đã sửa theo bản in vì SVG tham chiếu sai/thiếu (mã hoá font, ký hiệu, ảnh bị mất); so với bản in còn 0.16% pixel lệch sau dung sai 2px."
+}

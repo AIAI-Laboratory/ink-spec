@@ -1,0 +1,18 @@
+{
+ "charmap": {
+  "AAAAAG+CambriaMath": {
+   "!": "0",
+   "\"": "Q",
+   "#": "K",
+   "$": "V",
+   "%": "𝜑",
+   "&": "E",
+   "'": "2",
+   ")": "A",
+   "*": "𝜃"
+  }
+ },
+ "notes": [
+  "Chỉ số 0, Q, K, V, E, A, φ, mũ 2 và θ bị ghi thành ký hiệu (subset Cambria Math không có bảng Unicode); đã sửa theo bản in."
+ ]
+}

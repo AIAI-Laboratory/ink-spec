@@ -1,0 +1,152 @@
+{
+  "id": "acl25-0004_fig1",
+  "title": "OZS peech: One-step Zero-shot Speech Synthesis with Learned-Prior-Conditioned Flow Matching",
+  "paper_url": "https://aclanthology.org/2025.acl-long.1043/",
+  "sources": {
+    "reference_svg": "figgenie-references/ung-vien-dung-truc-tiep/acl25-0004_fig1.svg",
+    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/acl25-0004_fig1.webp",
+    "image_version": "print",
+    "style_template": "DiagramSkills/draw.py (mẫu dựng SVG bằng xml.etree)",
+    "paper_pdf": "không dùng — SVG vector trích từ PDF đã có sẵn"
+  },
+  "method": "Dựng lại toàn bộ phần tử vector của hình (khối, đường, mũi tên, chữ, ký hiệu) bằng phần tử SVG chỉnh sửa được; ảnh raster chỉ dùng cho vùng hình gốc vốn là ảnh.",
+  "checks": {
+    "draw_py_rerun": {
+      "ok": true,
+      "seconds": 0.82,
+      "renderer": "chrome",
+      "stdout": "wrote fig.svg, fig.pdf, fig.png (300 dpi) bằng chrome\n",
+      "stderr": ""
+    },
+    "pixel_same_conditions": {
+      "renderer": "Chrome headless",
+      "size": [
+        910,
+        342
+      ],
+      "device_scale": 2.0833,
+      "background": "white",
+      "fonts": "cùng chồng font (fonts.py) cho cả hai",
+      "same_size": true,
+      "differing_pixels": 0,
+      "max_channel_diff": 0
+    },
+    "pixel_cross_check_rsvg": {
+      "differing_pixels": 0,
+      "max_channel_diff": 0
+    },
+    "text_content": {
+      "identical": true,
+      "n_text_runs": 62,
+      "sample": [
+        "Duration Predictor",
+        "Phoneme Encoder",
+        "Shared Decoder",
+        "FFT Block",
+        "FFT Block",
+        "...",
+        "6 Sequences of Prior Codes",
+        "...",
+        "FFT Block",
+        "Phonemes",
+        "Prior Codes ",
+        "Generator",
+        "Phoneme",
+        "Codec ",
+        "Encoder",
+        "Acoustic Prompt",
+        "Timbre",
+        "Codec ",
+        "Decoder",
+        "\"",
+        "HELLO WORLD",
+        "!\"",
+        "Non-Trainable",
+        "Trainable",
+        "Data",
+        "Module",
+        "Output Speech",
+        "Prior codes",
+        "Synthesized",
+        "codes",
+        "Vector Field Estimator",
+        "OT-CFM",
+        "Prompt codes",
+        "Concatenation",
+        "Transformer",
+        "x",
+        "x",
+        "x",
+        "x",
+        "Prompt"
+      ],
+      "mismatches": []
+    },
+    "element_counts": {
+      "identical": true,
+      "counts": {
+        "svg": 1,
+        "defs": 1,
+        "clipPath": 9,
+        "path": 455,
+        "mask": 8,
+        "g": 34,
+        "image": 9,
+        "use": 8,
+        "text": 62,
+        "tspan": 62
+      }
+    },
+    "colors": {
+      "identical": true,
+      "n": 43
+    },
+    "embedded_images": {
+      "identical": true,
+      "n": 9
+    },
+    "geometry_layer_order": {
+      "identical": true,
+      "n_elements": 649,
+      "first_mismatch": null,
+      "note": "So từng phần tử theo thứ tự chồng lớp: thẻ, path/toạ độ, transform, clip, màu, nét, chữ, điểm đầu/cuối mũi tên. Riêng font-family được so sau khi áp cùng chồng font."
+    },
+    "text_runs_vs_print": {
+      "n_checked": 62,
+      "n_suspect": 0,
+      "suspects": [],
+      "threshold": ">6% pixel lệch trong khung chữ (dung sai 2px)"
+    },
+    "vs_print_image_missing_regions": [],
+    "vs_print_image": {
+      "size": [
+        912,
+        342
+      ],
+      "missing_in_redraw_pct": 0.072,
+      "extra_in_redraw_pct": 0.005,
+      "strict_pct_pixels_diff_gt64": 5.417,
+      "tolerance": "2px, ngưỡng xám 60",
+      "lowres_embedded_images": [],
+      "note": "SVG tham chiếu render trong cùng điều kiện cho đúng các con số này (bản dựng trùng pixel với tham chiếu)."
+    }
+  },
+  "remaining_differences": [],
+  "files": {
+    "diff_vs_reference_svg": "qa_diff_vs_reference_svg.png (đỏ = pixel khác; toàn xám nhạt = trùng khớp)",
+    "overlay_vs_print": "qa_overlay_vs_print.png (đen = trùng, xanh dương = chỉ có ở bản in, đỏ = chỉ có ở bản dựng)",
+    "compare_print": "qa_compare_print.png (trên: bản in; giữa: bản dựng; dưới: vùng lệch có dung sai)"
+  },
+  "checked_at": "2026-12-12T19:24:18",
+  "transpile": {
+    "corrections": [],
+    "n_labels": 62,
+    "n_colors": 43,
+    "n_fonts": 2,
+    "n_assets": 9,
+    "n_lines": 648
+  },
+  "corrections_vs_reference_svg": [],
+  "status": "EXACT",
+  "status_reason": "draw.py chạy lại được; trùng từng pixel với SVG tham chiếu (Chrome, cùng kích thước/nền/font; kiểm tra chéo rsvg); chữ, phần tử, màu, ảnh, thứ tự lớp trùng hoàn toàn; so với bản in chỉ lệch 0.08% pixel sau dung sai 2px."
+}

@@ -1,0 +1,2 @@
+{"labels": {"t0058": "", "t0063": "", "t0068": "", "t0059": "ŷ", "t0064": "ŷ", "t0069": "ŷ"},
+ "notes": ["Dấu mũ rộng (widehat) trên y_test là ký tự Euler không giải mã được (U+FFFD); thay bằng ŷ (mũ chỉ phủ chữ y thay vì phủ cả 'y_test,i' như bản in)."]}

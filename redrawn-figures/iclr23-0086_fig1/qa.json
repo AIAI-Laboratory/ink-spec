@@ -1,0 +1,420 @@
+{
+  "id": "iclr23-0086_fig1",
+  "title": "Guiding Energy-based Models via Contrastive Latent Variables",
+  "paper_url": "https://openreview.net/forum?id=CZmHHj9MgkP",
+  "sources": {
+    "reference_svg": "figgenie-references/ung-vien-dung-truc-tiep/iclr23-0086_fig1.svg",
+    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/iclr23-0086_fig1.webp",
+    "image_version": "print",
+    "style_template": "DiagramSkills/draw.py (mẫu dựng SVG bằng xml.etree)",
+    "paper_pdf": "không dùng — SVG vector trích từ PDF đã có sẵn"
+  },
+  "method": "Dựng lại toàn bộ phần tử vector của hình (khối, đường, mũi tên, chữ, ký hiệu) bằng phần tử SVG chỉnh sửa được; ảnh raster chỉ dùng cho vùng hình gốc vốn là ảnh.",
+  "checks": {
+    "draw_py_rerun": {
+      "ok": true,
+      "seconds": 1.03,
+      "renderer": "chrome",
+      "stdout": "wrote fig.svg, fig.pdf, fig.png (300 dpi) bằng chrome\n",
+      "stderr": ""
+    },
+    "pixel_same_conditions": {
+      "renderer": "Chrome headless",
+      "size": [
+        750,
+        327
+      ],
+      "device_scale": 2.0833,
+      "background": "white",
+      "fonts": "cùng chồng font (fonts.py) cho cả hai",
+      "same_size": true,
+      "differing_pixels": 1206,
+      "max_channel_diff": 255,
+      "diff_confined_to_corrections": true
+    },
+    "pixel_cross_check_rsvg": {
+      "differing_pixels": 1303,
+      "max_channel_diff": 255
+    },
+    "text_content": {
+      "identical": true,
+      "n_text_runs": 132,
+      "sample": [
+        "f",
+        "<corrected>",
+        "<latexit sha1_base64=\"Iu6G5AuTNkTnM47/+QYBB7akgRg=\">AAACUHicfVBNa9tAEB05TeIoH43TYy+iphByMFJwaI6B9NBLaQpxYoiMGa1H9pLdldgdhRjhP5Fr+6t66z/prV1/FFqndGCZx5s3vNmXlUo6juPvQWPjxebWdnMn3N3bP3h52Dq6cUVlBfVEoQrbz9CRkoZ6LFlRv7SEOlN0m91fzue3D2SdLMw1T0saaBwbmUuB7Kl+Pkx5QozDw3bciRcVPQfJCrRhVVfDVnCajgpRaTIsFDp3l8QlD2q0LIWiWZhWjkoU9zimOw8NanKDenHwLHrrmVGUF9Y/w9GC/XOjRu3cVGdeqZEnbn02J/85yzK9Zs35+aCWpqyYjFg655WKuIjmcUQjaUmwmnqAwkp/fCQmaFGwDy0M0/fkf2fpo3f6VJJFLuxJnaIda3yc1av+P5k0S5nvoU85Wc/0Obg57STdztnnbvuiu8q7Ca/hDRxDAu/gAj7AFfRAgIIn+AJfg2/Bj+BnI1hKf3d4BX9VI/wFZgS0tg==</latexit>",
+        "g",
+        "<corrected>",
+        "<latexit sha1_base64=\"OBXjERJToN/DLwNmZ01rxQMPmRE=\">AAACUHicfVBNSxxBEK1ZvyfRqDnmMrgIIYdlRlbiUdCDlxADri44y1LTW7vb2N0zdNeIy7B/wqv+qtzyT3JLej8EXcWCph6vXvGqX1Yo6TiO/wS1peWV1bX1jfDDx82tT9s7u5cuL62glshVbtsZOlLSUIslK2oXllBniq6ym5PJ/OqWrJO5ueBRQR2NAyP7UiB7qj3opjwkxu52PW7E04peg2QO6jCv8+5OcJD2clFqMiwUOnedxAV3KrQshaJxmJaOChQ3OKBrDw1qcp1qevA42vdML+rn1j/D0ZR9vlGhdm6kM6/UyEO3OJuQb86yTC9Yc/+oU0lTlExGzJz7pYo4jyZxRD1pSbAaeYDCSn98JIZoUbAPLQzTU/K/s/TDO/0syCLn9luVoh1ovBtX8/6eTJqZzPfQp5wsZvoaXB40kmbj8Fezftyc570OX2APvkIC3+EYzuAcWiBAwT08wGPwO/gb/KsFM+lTh8/womrhf2fwtLc=</latexit>",
+        "Spherical Latent",
+        "-",
+        "Variable EBM",
+        "Contrastive ",
+        "Latent Encoder",
+        "x",
+        "<corrected>",
+        "p",
+        "data",
+        "<latexit sha1_base64=\"2XGl/+sCuMyiyaejKhU1Gm6bnQY=\">AAACzHicfVHfi9NAEN7EX2fUs6cPCoIslkJPuJKUij4e6IMv6om2d3Dphc1m0i6XTZbdibQsefHB/9H/wD/DTRtQe4cDy3x83zfM7EyqCmEwDH96/o2bt27f2bsb3Lv/YP9h7+DRzFS15jDlVVHps5QZKEQJUxRYwJnSwGRawGl6+bbVT7+BNqIqv+JawVyyRSlywRk6Kul9jyXDZZrbVRMbIalKYoQV2owha4LBVk3tl+bCZkeRY1rDEpAN/xQexkpXCqsYVmp4FBcz0Ejz63y6lZLxxfgwGCw7w/Ok1w9H4SboVRB1oE+6OEkOvHGcVbyWUCIvmDHnUahwbplGwQtogrg2oBi/ZAs4d7BkEszcbpbV0IFjMppX2r0S6Yb9u8Iyacxaps7ZTm52tZa8VktTudMa8zdzK0pVI5R82zmvC4oVbU9BM6GBY7F2gHEt3PCUL5lmHN3BgiB+B+53Gj64Tp8UaIaVfmljpheSrRrb5f/ZRLm1uRy4LUe7O70KZuNRNBm9+jzpH0+6fe+RZ+QFGZKIvCbH5D05IVPCyS9v33viPfU/+uhbv9lafa+reUz+Cf/Hby+h4OY=</latexit>",
+        "˜",
+        "x",
+        "<corrected>",
+        "p",
+        "<corrected>",
+        "<latexit sha1_base64=\"vzdirIWb8hdwljpBEIzy7l28g+A=\">AAACz3icfVFNb9NAEF2br2I+msCNSsgiipQiNbKjoHKsBAcuiFaQtFI3tdbrcbLq2l7tjksiy4gLB34iv4E/wToxAtKKkVbz9N4bzexMrKQwGAQ/HPfW7Tt37+3c9x48fPR4t9N9MjVFqTlMeCELfRYzA1LkMEGBEs6UBpbFEk7jyzeNfnoF2ogi/4QrBbOMzXORCs7QUlHnG0UhE6hoxnARp9WyrqkRma8iigtA5vU3Slx9rC+q5CCsvf5vbfCnaJ8qXSgsKCzV4IDKKWj005t8upGi0cVo3+svWsPzqNMLhsE6/OsgbEGPtHEcdZ0RTQpeZpAjl8yY8zBQOKuYRsEl1B4tDSjGL9kczi3MWQZmVq33Vft9yyR+Wmj7cvTX7N8VFcuMWWWxdTaTm22tIW/U4jjbao3p61klclUi5HzTOS2lj4XfXMNPhAaOcmUB41rY4X2+YJpxtDfzPPoW7O80vLedPijQDAv9sqJMzzO2rKs2/88m8o3NZs9uOdze6XUwHQ3D8fDVybh3NG73vUP2yAsyICE5JEfkHTkmE8LJT6frPHP23BP3s/vF/bqxuk5b85T8E+73X2iO4ik=</latexit>",
+        "h",
+        "<corrected>",
+        "<latexit sha1_base64=\"LUJKuG+18FFXxLJnk9SQe0t0Cmk=\">AAACzHicfVFNb9NAEF2br2KgpHAAiYtFFClFamRHQXCsBAcuQBEkrdRNrfVmHK+6tle7Y5Ro5QsH/iP/gJ/BOjEC0oqRVvP03hvN7EyqpDAYRT88/8bNW7fv7N0N7t1/sP+wd/BoZqpac5jySlb6LGUGpChhigIlnCkNrEglnKaXb1r99CtoI6ryC64VzAu2LEUmOENHJb1vA4pCLsDSgmGeZnbVNNSIIlQJxRyQBYOtktrPzYVdHMVNMPitDf8UHVKlK4UVhZUaHlE5A41hdp1Pt1IyvhgfBnlCVS6SXj8aRZsIr4K4A33SxUly4I3pouJ1ASVyyYw5jyOFc8s0Ci6hCWhtQDF+yZZw7mDJCjBzu1lWEw4cswizSrtXYrhh/66wrDBmXaTO2U5tdrWWvFZL02KnNWav51aUqkYo+bZzVssQq7A9RbgQGjjKtQOMa+GGD3nONOPoDhYE9C2432l47zp9VKAZVvqFpUwvC7ZqbJf/ZxPl1uZy4LYc7+70KpiNR/Fk9PLTpH886fa9R56R52RIYvKKHJN35IRMCSc/vX3viffU/+Cjb/1ma/W9ruYx+Sf8778AeVHhGA==</latexit>",
+        "Projection",
+        "(a) Learning joint density",
+        "x",
+        "<corrected>",
+        "p",
+        "data",
+        "<latexit sha1_base64=\"cMK+Y2GZz91wbSs1q5uhjMVY5og=\">AAAC8HicfVFda9RAFJ3ErxqrbvXRl+CysIosm7CiqIWCPvgiVui2hWYJN7M326EzSZi5KbvG/A/fxBcf/Ef+Gye7KXa30gvDHM4592PuJIUUhobDP4574+at23e27nr3tu8/eNjZeXRo8lJzHPNc5vo4AYNSZDgmQRKPC42gEolHydn7Rj86R21Enh3QosCJglkmUsGBLBV3fkUK6DRJq3kdGaH8Io4I51RNgaD2ehfqeR2HXm9N7F9oX+tv/4o883oUBy8oDptyS56DrA5srd03l6oFu9bWX8u7bpK40x0Ohsvwr4KgBV3Wxn6844TRNOelwoy4BGNOgmFBkwo0CS6x9qLSYAH8DGZ4YmEGCs2kWi609nuWmfppru3JyF+ylzMqUMYsVGKdzdBmU2vI/2pJojZaU/p6UomsKAkzvuqcltKn3G++y58KjZzkwgLgWtjhfX4KGjjZT/W86APa12n8ZDt9LlAD5fp5FYGeKZjXVXtfZxPZymZvz2452NzpVXAYDoLR4OWXUXdv1O57iz1hT1mfBewV22Mf2T4bM+5sO6Hz1nnnave7+8P9ubK6TpvzmK2F+/sv7ZPv4Q==</latexit>",
+        "t",
+        "1",
+        ",t",
+        "2",
+        "<latexit sha1_base64=\"3eNtNH0utTxV4VUllBNnBe/js7I=\">AAADCHicfVHditNAFJ7EvzX+bFcvvQnWQhUpSansIiws6IUI4ort7sKmhJPppDvsTBJmTpbWMS/g03gn3njhW/g2TtqIbVf3wHC+Od93fuZMUgiuMQh+Oe616zdu3tq67d25e+/+dmvnwZHOS0XZiOYiVycJaCZ4xkbIUbCTQjGQiWDHyfmrmj++YErzPBvivGBjCdOMp5wC2lDc+oFx+BzjfqS5jCTgGQVhhpXXWVyS1MyqmvKLOEI2QzMBhBX2oor7XmeN7P7hPlWf/xZ56nX+12n/5Uq1cN/Kumt5V00St9pBL1iYfxmEDWiTxg7jHacfTXJaSpYhFaD1aRgUODagkFPBKi8qNSuAnsOUnVqYgWR6bBaLrvyOjUz8NFf2ZOgvoqsZBqTWc5lYZT203uTq4D+5JJEbrTHdGxueFSWyjC47p6XwMffrb/QnXDGKYm4BUMXt8D49AwUU7Wd7XvSa2dcp9s52el8wBZirZyYCNZUwq0zjr5LxbCmz3rNbDjd3ehkc9XvhoPfiw6B9MGj2vUUekcekS0KySw7IG3JIRoQ6T5y3zkdn6H5xv7rf3O9Lqes0OQ/Jmrk/fwOulflc</latexit>",
+        "v",
+        "1",
+        "="
+      ],
+      "mismatches": []
+    },
+    "element_counts": {
+      "identical": true,
+      "counts": {
+        "svg": 1,
+        "style": 1,
+        "defs": 1,
+        "clipPath": 22,
+        "path": 149,
+        "g": 22,
+        "text": 132,
+        "tspan": 132
+      }
+    },
+    "colors": {
+      "identical": true,
+      "n": 7
+    },
+    "embedded_images": {
+      "identical": true,
+      "n": 0
+    },
+    "geometry_layer_order": {
+      "identical": true,
+      "n_elements": 460,
+      "first_mismatch": null,
+      "note": "So từng phần tử theo thứ tự chồng lớp: thẻ, path/toạ độ, transform, clip, màu, nét, chữ, điểm đầu/cuối mũi tên. Riêng font-family được so sau khi áp cùng chồng font."
+    },
+    "text_runs_vs_print": {
+      "n_checked": 133,
+      "n_suspect": 2,
+      "suspects": [
+        {
+          "run": 133,
+          "label": "t0133",
+          "text": "∼ 𝒯",
+          "mismatch": 0.113,
+          "box_print_px": [
+            113,
+            306,
+            148,
+            329
+          ]
+        },
+        {
+          "run": 87,
+          "label": "t0087",
+          "text": "∪",
+          "mismatch": 0.063,
+          "box_print_px": [
+            697,
+            251,
+            714,
+            279
+          ]
+        }
+      ],
+      "threshold": ">6% pixel lệch trong khung chữ (dung sai 2px)"
+    },
+    "vs_print_image_missing_regions": [],
+    "vs_print_image": {
+      "size": [
+        751,
+        329
+      ],
+      "missing_in_redraw_pct": 0.056,
+      "extra_in_redraw_pct": 0.04,
+      "strict_pct_pixels_diff_gt64": 3.564,
+      "tolerance": "2px, ngưỡng xám 60",
+      "lowres_embedded_images": [],
+      "note": "SVG tham chiếu render trong cùng điều kiện cho đúng các con số này (bản dựng trùng pixel với tham chiếu)."
+    }
+  },
+  "remaining_differences": [
+    "Khác SVG tham chiếu có chủ ý ở các mục trong corrections_vs_reference_svg (đã đối chiếu bản in).",
+    "Kiểm tra chéo rsvg-convert: {\"differing_pixels\": 1303, \"max_channel_diff\": 255}",
+    "Sai khác còn lại so với bản in: font nhúng trong PDF gốc không đi kèm SVG nên chữ được vẽ bằng font cùng loại (Times→Liberation Serif/Times New Roman, Arial→Liberation Sans, Calibri→Carlito, Cambria→Caladea, CM→Latin Modern); hình dáng nét chữ và khử răng cưa khác nhẹ, vị trí từng ký tự giữ nguyên theo PDF."
+  ],
+  "files": {
+    "diff_vs_reference_svg": "qa_diff_vs_reference_svg.png (đỏ = pixel khác; toàn xám nhạt = trùng khớp)",
+    "overlay_vs_print": "qa_overlay_vs_print.png (đen = trùng, xanh dương = chỉ có ở bản in, đỏ = chỉ có ở bản dựng)",
+    "compare_print": "qa_compare_print.png (trên: bản in; giữa: bản dựng; dưới: vùng lệch có dung sai)"
+  },
+  "checked_at": "2026-12-12T19:24:40",
+  "transpile": {
+    "corrections": [
+      {
+        "label": "t0002",
+        "font": "Computer Modern",
+        "reference": "✓",
+        "corrected": "θ"
+      },
+      {
+        "label": "t0005",
+        "font": "Computer Modern",
+        "reference": "✓",
+        "corrected": "θ"
+      },
+      {
+        "label": "t0013",
+        "font": "Computer Modern",
+        "reference": "⇠",
+        "corrected": "∼"
+      },
+      {
+        "label": "t0019",
+        "font": "Computer Modern",
+        "reference": "⇠",
+        "corrected": "∼"
+      },
+      {
+        "label": "t0021",
+        "font": "Computer Modern",
+        "reference": "✓",
+        "corrected": "θ"
+      },
+      {
+        "label": "t0024",
+        "font": "Computer Modern",
+        "reference": "φ",
+        "corrected": "ϕ"
+      },
+      {
+        "label": "t0029",
+        "font": "Computer Modern",
+        "reference": "⇠",
+        "corrected": "∼"
+      },
+      {
+        "label": "t0067",
+        "font": "Computer Modern",
+        "reference": "✓",
+        "corrected": "θ"
+      },
+      {
+        "label": "t0074",
+        "font": "Computer Modern",
+        "reference": "L",
+        "corrected": "ℒ"
+      },
+      {
+        "label": "t0085",
+        "font": "Computer Modern",
+        "reference": "0",
+        "corrected": "′"
+      },
+      {
+        "label": "t0087",
+        "font": "Computer Modern",
+        "reference": "[",
+        "corrected": "∪"
+      },
+      {
+        "label": "t0094",
+        "font": "Computer Modern",
+        "reference": "D",
+        "corrected": "𝒟"
+      },
+      {
+        "label": "t0104",
+        "font": "Computer Modern",
+        "reference": "k",
+        "corrected": "∥"
+      },
+      {
+        "label": "t0106",
+        "font": "Computer Modern",
+        "reference": "✓",
+        "corrected": "θ"
+      },
+      {
+        "label": "t0116",
+        "font": "Computer Modern",
+        "reference": "·",
+        "corrected": "⋅"
+      },
+      {
+        "label": "t0121",
+        "font": "Computer Modern",
+        "reference": "·",
+        "corrected": "⋅"
+      },
+      {
+        "label": "t0126",
+        "font": "Computer Modern",
+        "reference": "⇠",
+        "corrected": "∼"
+      },
+      {
+        "label": "t0128",
+        "font": "Computer Modern",
+        "reference": "✓",
+        "corrected": "θ"
+      },
+      {
+        "added_text": "∼ 𝒯",
+        "label": "t0133",
+        "box_print_px": [
+          69,
+          307,
+          159,
+          326
+        ],
+        "note": "'∼ 𝒯' sau t1, t2 có trong bản in nhưng không có trong SVG tham chiếu"
+      }
+    ],
+    "n_labels": 133,
+    "n_colors": 7,
+    "n_fonts": 19,
+    "n_assets": 0,
+    "n_lines": 463
+  },
+  "corrections_vs_reference_svg": [
+    {
+      "label": "t0002",
+      "font": "Computer Modern",
+      "reference": "✓",
+      "corrected": "θ"
+    },
+    {
+      "label": "t0005",
+      "font": "Computer Modern",
+      "reference": "✓",
+      "corrected": "θ"
+    },
+    {
+      "label": "t0013",
+      "font": "Computer Modern",
+      "reference": "⇠",
+      "corrected": "∼"
+    },
+    {
+      "label": "t0019",
+      "font": "Computer Modern",
+      "reference": "⇠",
+      "corrected": "∼"
+    },
+    {
+      "label": "t0021",
+      "font": "Computer Modern",
+      "reference": "✓",
+      "corrected": "θ"
+    },
+    {
+      "label": "t0024",
+      "font": "Computer Modern",
+      "reference": "φ",
+      "corrected": "ϕ"
+    },
+    {
+      "label": "t0029",
+      "font": "Computer Modern",
+      "reference": "⇠",
+      "corrected": "∼"
+    },
+    {
+      "label": "t0067",
+      "font": "Computer Modern",
+      "reference": "✓",
+      "corrected": "θ"
+    },
+    {
+      "label": "t0074",
+      "font": "Computer Modern",
+      "reference": "L",
+      "corrected": "ℒ"
+    },
+    {
+      "label": "t0085",
+      "font": "Computer Modern",
+      "reference": "0",
+      "corrected": "′"
+    },
+    {
+      "label": "t0087",
+      "font": "Computer Modern",
+      "reference": "[",
+      "corrected": "∪"
+    },
+    {
+      "label": "t0094",
+      "font": "Computer Modern",
+      "reference": "D",
+      "corrected": "𝒟"
+    },
+    {
+      "label": "t0104",
+      "font": "Computer Modern",
+      "reference": "k",
+      "corrected": "∥"
+    },
+    {
+      "label": "t0106",
+      "font": "Computer Modern",
+      "reference": "✓",
+      "corrected": "θ"
+    },
+    {
+      "label": "t0116",
+      "font": "Computer Modern",
+      "reference": "·",
+      "corrected": "⋅"
+    },
+    {
+      "label": "t0121",
+      "font": "Computer Modern",
+      "reference": "·",
+      "corrected": "⋅"
+    },
+    {
+      "label": "t0126",
+      "font": "Computer Modern",
+      "reference": "⇠",
+      "corrected": "∼"
+    },
+    {
+      "label": "t0128",
+      "font": "Computer Modern",
+      "reference": "✓",
+      "corrected": "θ"
+    },
+    {
+      "added_text": "∼ 𝒯",
+      "label": "t0133",
+      "box_print_px": [
+        69,
+        307,
+        159,
+        326
+      ],
+      "note": "'∼ 𝒯' sau t1, t2 có trong bản in nhưng không có trong SVG tham chiếu"
+    }
+  ],
+  "status": "VISUAL_MATCH",
+  "status_reason": "Bố cục, hình học, màu và thứ tự lớp trùng SVG tham chiếu; 19 chỗ đã sửa theo bản in vì SVG tham chiếu sai/thiếu (mã hoá font, ký hiệu, ảnh bị mất); so với bản in còn 0.10% pixel lệch sau dung sai 2px."
+}

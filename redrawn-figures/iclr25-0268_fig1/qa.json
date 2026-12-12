@@ -1,0 +1,493 @@
+{
+  "id": "iclr25-0268_fig1",
+  "title": "Student-Informed Teacher Training",
+  "paper_url": "https://openreview.net/forum?id=Dzh0hQPpuf",
+  "sources": {
+    "reference_svg": "figgenie-references/ung-vien-dung-truc-tiep/iclr25-0268_fig1.svg",
+    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/iclr25-0268_fig1.webp",
+    "image_version": "print",
+    "style_template": "DiagramSkills/draw.py (mẫu dựng SVG bằng xml.etree)",
+    "paper_pdf": "không dùng — SVG vector trích từ PDF đã có sẵn"
+  },
+  "method": "Dựng lại toàn bộ phần tử vector của hình (khối, đường, mũi tên, chữ, ký hiệu) bằng phần tử SVG chỉnh sửa được; ảnh raster chỉ dùng cho vùng hình gốc vốn là ảnh.",
+  "checks": {
+    "draw_py_rerun": {
+      "ok": true,
+      "seconds": 0.85,
+      "renderer": "chrome",
+      "stdout": "wrote fig.svg, fig.pdf, fig.png (300 dpi) bằng chrome\n",
+      "stderr": ""
+    },
+    "pixel_same_conditions": {
+      "renderer": "Chrome headless",
+      "size": [
+        752,
+        254
+      ],
+      "device_scale": 2.0833,
+      "background": "white",
+      "fonts": "cùng chồng font (fonts.py) cho cả hai",
+      "same_size": true,
+      "differing_pixels": 1236,
+      "max_channel_diff": 255,
+      "diff_confined_to_corrections": true
+    },
+    "pixel_cross_check_rsvg": {
+      "differing_pixels": 1324,
+      "max_channel_diff": 255
+    },
+    "text_content": {
+      "identical": true,
+      "n_text_runs": 103,
+      "sample": [
+        "𝐴",
+        "𝐴",
+        "𝐴",
+        "𝐴",
+        "𝐴",
+        "𝐴",
+        "𝐴",
+        "Teacher ",
+        "Obs",
+        "Teacher ",
+        "Obs",
+        "𝑎",
+        "𝑇",
+        "𝑎",
+        "𝑆",
+        "Student ",
+        "Obs",
+        "<corrected>",
+        "<corrected>",
+        "𝑆",
+        "<corrected>",
+        "<corrected>",
+        "𝑆",
+        "Teacher ",
+        "Obs",
+        "<corrected>",
+        "<corrected>",
+        "𝑆",
+        "ℎ",
+        "𝑇",
+        "<corrected>",
+        "<corrected>",
+        "𝑆",
+        "𝑎",
+        "𝑇",
+        "KL",
+        "-",
+        "Div Penalty",
+        "R",
+        "oll"
+      ],
+      "mismatches": []
+    },
+    "element_counts": {
+      "identical": true,
+      "counts": {
+        "svg": 1,
+        "defs": 1,
+        "clipPath": 136,
+        "path": 245,
+        "g": 138,
+        "text": 102,
+        "tspan": 103
+      }
+    },
+    "colors": {
+      "identical": true,
+      "n": 7
+    },
+    "embedded_images": {
+      "identical": true,
+      "n": 0
+    },
+    "geometry_layer_order": {
+      "identical": true,
+      "n_elements": 726,
+      "first_mismatch": null,
+      "note": "So từng phần tử theo thứ tự chồng lớp: thẻ, path/toạ độ, transform, clip, màu, nét, chữ, điểm đầu/cuối mũi tên. Riêng font-family được so sau khi áp cùng chồng font."
+    },
+    "text_runs_vs_print": {
+      "n_checked": 103,
+      "n_suspect": 6,
+      "suspects": [
+        {
+          "run": 59,
+          "label": "t0059",
+          "text": "Obs",
+          "mismatch": 0.081,
+          "box_print_px": [
+            579,
+            59,
+            603,
+            75
+          ]
+        },
+        {
+          "run": 85,
+          "label": "t0085",
+          "text": "Teacher ",
+          "mismatch": 0.07,
+          "box_print_px": [
+            676,
+            59,
+            720,
+            75
+          ]
+        },
+        {
+          "run": 58,
+          "label": "t0058",
+          "text": "Teacher ",
+          "mismatch": 0.067,
+          "box_print_px": [
+            538,
+            59,
+            582,
+            75
+          ]
+        },
+        {
+          "run": 25,
+          "label": "t0025",
+          "text": "Obs",
+          "mismatch": 0.065,
+          "box_print_px": [
+            321,
+            44,
+            345,
+            62
+          ]
+        },
+        {
+          "run": 24,
+          "label": "t0024",
+          "text": "Teacher ",
+          "mismatch": 0.064,
+          "box_print_px": [
+            280,
+            44,
+            324,
+            62
+          ]
+        },
+        {
+          "run": 86,
+          "label": "t0086",
+          "text": "Obs",
+          "mismatch": 0.062,
+          "box_print_px": [
+            717,
+            59,
+            741,
+            75
+          ]
+        }
+      ],
+      "threshold": ">6% pixel lệch trong khung chữ (dung sai 2px)"
+    },
+    "vs_print_image_missing_regions": [],
+    "vs_print_image": {
+      "size": [
+        753,
+        256
+      ],
+      "missing_in_redraw_pct": 0.313,
+      "extra_in_redraw_pct": 0.033,
+      "strict_pct_pixels_diff_gt64": 9.947,
+      "tolerance": "2px, ngưỡng xám 60",
+      "lowres_embedded_images": [],
+      "note": "SVG tham chiếu render trong cùng điều kiện cho đúng các con số này (bản dựng trùng pixel với tham chiếu)."
+    }
+  },
+  "remaining_differences": [
+    "Khác SVG tham chiếu có chủ ý ở các mục trong corrections_vs_reference_svg (đã đối chiếu bản in).",
+    "Kiểm tra chéo rsvg-convert: {\"differing_pixels\": 1324, \"max_channel_diff\": 255}",
+    "Sai khác còn lại so với bản in: font nhúng trong PDF gốc không đi kèm SVG nên chữ được vẽ bằng font cùng loại (Times→Liberation Serif/Times New Roman, Arial→Liberation Sans, Calibri→Carlito, Cambria→Caladea, CM→Latin Modern); hình dáng nét chữ và khử răng cưa khác nhẹ, vị trí từng ký tự giữ nguyên theo PDF."
+  ],
+  "files": {
+    "diff_vs_reference_svg": "qa_diff_vs_reference_svg.png (đỏ = pixel khác; toàn xám nhạt = trùng khớp)",
+    "overlay_vs_print": "qa_overlay_vs_print.png (đen = trùng, xanh dương = chỉ có ở bản in, đỏ = chỉ có ở bản dựng)",
+    "compare_print": "qa_compare_print.png (trên: bản in; giữa: bản dựng; dưới: vùng lệch có dung sai)"
+  },
+  "checked_at": "2026-12-12T19:23:55",
+  "transpile": {
+    "corrections": [
+      {
+        "label": "t0018",
+        "reference": "෠",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0019",
+        "reference": "𝐹",
+        "corrected": "𝐹̂",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0021",
+        "reference": "ො",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0022",
+        "reference": "𝑎",
+        "corrected": "𝑎̂",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0026",
+        "reference": "෠",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0027",
+        "reference": "𝐹",
+        "corrected": "𝐹̂",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0031",
+        "reference": "෠",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0032",
+        "reference": "ℎ",
+        "corrected": "ℎ̂",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0046",
+        "reference": "෠",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0047",
+        "reference": "𝐹",
+        "corrected": "𝐹̂",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0051",
+        "reference": "෠",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0052",
+        "reference": "ℎ",
+        "corrected": "ℎ̂",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0060",
+        "reference": "෠",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0061",
+        "reference": "𝐹",
+        "corrected": "𝐹̂",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0065",
+        "reference": "෠",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0066",
+        "reference": "ℎ",
+        "corrected": "ℎ̂",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0071",
+        "reference": "ො",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0072",
+        "reference": "𝑎",
+        "corrected": "𝑎̂",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0092",
+        "reference": "ො",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0093",
+        "reference": "𝑎",
+        "corrected": "𝑎̂",
+        "note": "gắn dấu mũ/ngã"
+      },
+      {
+        "label": "t0097",
+        "reference": "ො",
+        "corrected": "",
+        "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+      },
+      {
+        "label": "t0098",
+        "reference": "𝑎",
+        "corrected": "𝑎̂",
+        "note": "gắn dấu mũ/ngã"
+      }
+    ],
+    "n_labels": 103,
+    "n_colors": 7,
+    "n_fonts": 2,
+    "n_assets": 0,
+    "n_lines": 725
+  },
+  "corrections_vs_reference_svg": [
+    {
+      "label": "t0018",
+      "reference": "෠",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0019",
+      "reference": "𝐹",
+      "corrected": "𝐹̂",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0021",
+      "reference": "ො",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0022",
+      "reference": "𝑎",
+      "corrected": "𝑎̂",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0026",
+      "reference": "෠",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0027",
+      "reference": "𝐹",
+      "corrected": "𝐹̂",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0031",
+      "reference": "෠",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0032",
+      "reference": "ℎ",
+      "corrected": "ℎ̂",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0046",
+      "reference": "෠",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0047",
+      "reference": "𝐹",
+      "corrected": "𝐹̂",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0051",
+      "reference": "෠",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0052",
+      "reference": "ℎ",
+      "corrected": "ℎ̂",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0060",
+      "reference": "෠",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0061",
+      "reference": "𝐹",
+      "corrected": "𝐹̂",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0065",
+      "reference": "෠",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0066",
+      "reference": "ℎ",
+      "corrected": "ℎ̂",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0071",
+      "reference": "ො",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0072",
+      "reference": "𝑎",
+      "corrected": "𝑎̂",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0092",
+      "reference": "ො",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0093",
+      "reference": "𝑎",
+      "corrected": "𝑎̂",
+      "note": "gắn dấu mũ/ngã"
+    },
+    {
+      "label": "t0097",
+      "reference": "ො",
+      "corrected": "",
+      "note": "dấu mũ/ngã bị ghi thành ký tự lạ"
+    },
+    {
+      "label": "t0098",
+      "reference": "𝑎",
+      "corrected": "𝑎̂",
+      "note": "gắn dấu mũ/ngã"
+    }
+  ],
+  "status": "VISUAL_MATCH",
+  "status_reason": "Bố cục, hình học, màu và thứ tự lớp trùng SVG tham chiếu; 22 chỗ đã sửa theo bản in vì SVG tham chiếu sai/thiếu (mã hoá font, ký hiệu, ảnh bị mất); so với bản in còn 0.35% pixel lệch sau dung sai 2px."
+}

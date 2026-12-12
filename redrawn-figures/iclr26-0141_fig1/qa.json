@@ -1,0 +1,189 @@
+{
+  "id": "iclr26-0141_fig1",
+  "title": "WAVE: Learning Unified & Versatile Audio-Visual Embeddings with Multimodal LLM",
+  "paper_url": "https://openreview.net/forum?id=MiV3WXDYJb",
+  "sources": {
+    "reference_svg": "figgenie-references/ung-vien-dung-truc-tiep/iclr26-0141_fig1.svg",
+    "reference_image": "figgenie-references/ung-vien-dung-truc-tiep/iclr26-0141_fig1.webp",
+    "image_version": "print",
+    "style_template": "DiagramSkills/draw.py (mẫu dựng SVG bằng xml.etree)",
+    "paper_pdf": "không dùng — SVG vector trích từ PDF đã có sẵn"
+  },
+  "method": "Dựng lại toàn bộ phần tử vector của hình (khối, đường, mũi tên, chữ, ký hiệu) bằng phần tử SVG chỉnh sửa được; ảnh raster chỉ dùng cho vùng hình gốc vốn là ảnh.",
+  "checks": {
+    "draw_py_rerun": {
+      "ok": true,
+      "seconds": 0.79,
+      "renderer": "chrome",
+      "stdout": "wrote fig.svg, fig.pdf, fig.png (300 dpi) bằng chrome\n",
+      "stderr": ""
+    },
+    "pixel_same_conditions": {
+      "renderer": "Chrome headless",
+      "size": [
+        821,
+        410
+      ],
+      "device_scale": 2.0833,
+      "background": "white",
+      "fonts": "cùng chồng font (fonts.py) cho cả hai",
+      "same_size": true,
+      "differing_pixels": 0,
+      "max_channel_diff": 0
+    },
+    "pixel_cross_check_rsvg": {
+      "differing_pixels": 0,
+      "max_channel_diff": 0
+    },
+    "text_content": {
+      "identical": true,
+      "n_text_runs": 66,
+      "sample": [
+        "……",
+        "LLM Layer N",
+        "Visual ",
+        "Encoder",
+        "Speech",
+        "Encoder",
+        "Text",
+        "Embedding",
+        "Video",
+        "N",
+        "2",
+        "1",
+        "…",
+        "Last Token",
+        "Last Token",
+        "Fusion",
+        "Modul",
+        "e",
+        "Classification",
+        "Retrieval",
+        "QA",
+        "……",
+        "Audio",
+        "Encoder",
+        "LLM Layer 2",
+        "LLM Layer 1",
+        "Last Token",
+        "Visual input",
+        "token",
+        "Speech input",
+        "token",
+        "Audio input token",
+        "Text input token",
+        "Multimodal embedding",
+        "i",
+        "LLM ",
+        "i",
+        "th",
+        "layer output token",
+        "/"
+      ],
+      "mismatches": []
+    },
+    "element_counts": {
+      "identical": true,
+      "counts": {
+        "svg": 1,
+        "style": 1,
+        "defs": 1,
+        "clipPath": 9,
+        "path": 111,
+        "mask": 3,
+        "g": 19,
+        "image": 6,
+        "text": 66,
+        "tspan": 66
+      }
+    },
+    "colors": {
+      "identical": true,
+      "n": 10
+    },
+    "embedded_images": {
+      "identical": true,
+      "n": 6
+    },
+    "geometry_layer_order": {
+      "identical": true,
+      "n_elements": 283,
+      "first_mismatch": null,
+      "note": "So từng phần tử theo thứ tự chồng lớp: thẻ, path/toạ độ, transform, clip, màu, nét, chữ, điểm đầu/cuối mũi tên. Riêng font-family được so sau khi áp cùng chồng font."
+    },
+    "text_runs_vs_print": {
+      "n_checked": 66,
+      "n_suspect": 3,
+      "suspects": [
+        {
+          "run": 42,
+          "label": "t0042",
+          "text": "Prompt (Text)",
+          "mismatch": 0.083,
+          "box_print_px": [
+            373,
+            381,
+            476,
+            405
+          ]
+        },
+        {
+          "run": 41,
+          "label": "t0041",
+          "text": "Speech / Audio Event",
+          "mismatch": 0.081,
+          "box_print_px": [
+            166,
+            381,
+            325,
+            405
+          ]
+        },
+        {
+          "run": 9,
+          "label": "t0009",
+          "text": "Video",
+          "mismatch": 0.078,
+          "box_print_px": [
+            53,
+            381,
+            98,
+            405
+          ]
+        }
+      ],
+      "threshold": ">6% pixel lệch trong khung chữ (dung sai 2px)"
+    },
+    "vs_print_image_missing_regions": [],
+    "vs_print_image": {
+      "size": [
+        822,
+        412
+      ],
+      "missing_in_redraw_pct": 0.365,
+      "extra_in_redraw_pct": 0.446,
+      "strict_pct_pixels_diff_gt64": 10.785,
+      "tolerance": "2px, ngưỡng xám 60",
+      "lowres_embedded_images": [],
+      "note": "SVG tham chiếu render trong cùng điều kiện cho đúng các con số này (bản dựng trùng pixel với tham chiếu)."
+    }
+  },
+  "remaining_differences": [],
+  "files": {
+    "diff_vs_reference_svg": "qa_diff_vs_reference_svg.png (đỏ = pixel khác; toàn xám nhạt = trùng khớp)",
+    "overlay_vs_print": "qa_overlay_vs_print.png (đen = trùng, xanh dương = chỉ có ở bản in, đỏ = chỉ có ở bản dựng)",
+    "compare_print": "qa_compare_print.png (trên: bản in; giữa: bản dựng; dưới: vùng lệch có dung sai)"
+  },
+  "checked_at": "2026-12-12T19:24:29",
+  "transpile": {
+    "corrections": [],
+    "n_labels": 66,
+    "n_colors": 10,
+    "n_fonts": 10,
+    "n_assets": 5,
+    "n_lines": 282
+  },
+  "corrections_vs_reference_svg": [],
+  "status": "EXACT",
+  "status_reason": "draw.py chạy lại được; trùng từng pixel với SVG tham chiếu (Chrome, cùng kích thước/nền/font; kiểm tra chéo rsvg); chữ, phần tử, màu, ảnh, thứ tự lớp trùng hoàn toàn; so với bản in chỉ lệch 0.81% pixel sau dung sai 2px."
+}

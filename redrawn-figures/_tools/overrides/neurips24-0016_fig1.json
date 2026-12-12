@@ -1,0 +1,3 @@
+{"charmap": {"AAAAAK+CambriaMath": {"!": "𝒐", "\"": "𝒄"}, "AAAAAU+CambriaMath": {"!": "𝒐", "\"": "𝒄"},
+             "AAAAAI+CambriaMath": {"#": "𝒄", "$": "𝒐", "%": "′"}},
+ "notes": ["Chỉ số c, o của y và dấu phẩy trên x′ bị ghi thành ký hiệu ! \" # $ % (subset Cambria Math không có bảng Unicode); đã sửa theo bản in."]}
