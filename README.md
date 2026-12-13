@@ -166,7 +166,10 @@ ink-spec/
     ├── .claude-plugin/plugin.json        # Claude Code manifest
     ├── skills/draw-paper-diagram/
     │   ├── SKILL.md                      # End-to-end diagram drawing workflow
-    │   ├── references/content-template.md
+    │   ├── references/
+    │   │   ├── content-template.md
+    │   │   ├── agent-gemini.md           # Gemini / Antigravity optimization profile
+    │   │   └── agent-gpt.md              # GPT / Codex optimization profile
     │   └── scripts/
     │       ├── find_templates.py         # Bundled template search CLI (plugin-scoped)
     │       └── lint_svg.py               # Automated Playwright SVG geometry linter

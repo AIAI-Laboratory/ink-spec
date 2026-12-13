@@ -7,6 +7,10 @@ description: Draw or revise editable research architecture diagrams, method pipe
 
 Accept a description, a methodology section, or an existing figure with revision instructions. Produce a clean, publication-ready diagram that accurately represents the research alongside an editable Python script (`draw.py`).
 
+**Agent-specific optimization profile (read before Step 1):**
+- If you are running as **Gemini / Antigravity**, also read and apply [references/agent-gemini.md](references/agent-gemini.md).
+- If you are running as **GPT / Codex**, also read and apply [references/agent-gpt.md](references/agent-gpt.md).
+
 Use the output directory the user specifies. By default, create a new figure directory under `diagram-output/` in the workspace. For revisions, work in the existing figure directory.
 
 ## 1. Define content, text budget, and visual forms
